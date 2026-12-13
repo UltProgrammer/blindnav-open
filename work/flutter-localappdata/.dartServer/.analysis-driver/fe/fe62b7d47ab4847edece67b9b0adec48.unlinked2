@@ -1,0 +1,1848 @@
+_startstart_extentextent==hashCodetoStringlerpborderAnimationbordergapAnimationgaptextDirection	fillColorhoverColorTweenhoverAnimationblendedColorpaintshouldRepaint
+hoverColor
+isHoveringcreateState_kHoverDuration_controller_hoverColorController_borderAnimation_border_hoverAnimation_hoverColorTween	initStatedisposedidUpdateWidgetbuild	textAlignhelper
+helperTexthelperStylehelperMaxLineserror	errorText
+errorStyleerrorMaxLinesempty_helper_error
+_hasHelper	_hasError_handleChange_buildHelper_buildErrorneverautoalways_xcenter
+_stringifyiconinputlabelhintprefixsuffix
+prefixIcon
+suffixIconhelperErrorcounter	containercontentPaddingisCollapsedfloatingLabelHeightfloatingLabelProgressfloatingLabelAlignment	borderGapalignLabelWithHintisDenseisEmptyvisualDensityinputGapmaintainHintSizemaintainLabelSizesupportingTextPaddinginputConstraintsbaselinecontainerHeightsupportingTextSizesizesupportingTextGapprefixToInputGapinputToSuffixGapchildren
+decoration_decoration_textDirectiontextBaseline_textBaseline_defaultTextAlignVerticaltextAlignVertical_textAlignVertical	isFocused
+_isFocusedexpands_expands	material3
+_material3_isOutlineAligned_densityOffsetvisitChildrenForSemantics	_minWidth	_maxWidth
+_minHeight_boxSize_getBaseline_getDryBaseline_boxParentData_computeSupportingTextSizes_layout_interpolateThreecomputeMinIntrinsicWidthcomputeMaxIntrinsicWidth_lineHeightcomputeMinIntrinsicHeightcomputeMaxIntrinsicHeightcomputeDistanceToActualBaseline_labelTransformcomputeDryBaselinecomputeDryLayoutperformLayout_paintLabelapplyPaintTransformhitTestSelfhitTestChildren$_childSemanticsConfigurationDelegatedescribeSemanticsConfigurationslotschildForSlotcreateRenderObjectupdateRenderObjectlabelIsFloatingtextstylechildsemanticsSortKeysemanticsTag	baseStyle_labelShouldWithdrawcontainerOfdebugFillProperties_floatingLabelController_floatingLabelAnimation_shakingLabelController
+_borderGap_prefixSemanticsSortOrder_inputSemanticsSortOrder_suffixSemanticsSortOrder_kPrefixSemanticsTag_kPrefixIconSemanticsTag_kSuffixSemanticsTag_kSuffixIconSemanticsTagdidChangeDependencies_effectiveDecoration_floatingLabelEnabledlabelShouldWithdraw_getDefaultM2BorderColor_getFillColor_getHoverColor_getIconColor_getPrefixIconColor_getSuffixIconColor_hasInlineLabel_shouldShowLabel_getInlineLabelStyle_getInlineHintStyle_getFloatingLabelStyle_getHelperStyle_getErrorStylewidgetState_getDefaultBorder_curvedAnimation_buildTransition_topStartLayout	iconColor	labelText
+labelStylefloatingLabelStylelabelTextDirectionhintText	hintStylehintTextDirectionhintMaxLineshintFadeDurationmaintainHintHeightfloatingLabelBehaviorprefixIconConstraints
+prefixTextprefixStyleprefixIconColor
+suffixTextsuffixStylesuffixIconColorsuffixIconConstraintscounterTextcounterStylefilled
+focusColorerrorBorderfocusedBorderfocusedErrorBorderdisabledBorderenabledBorderenabledsemanticCounterTextconstraintscopyWithapplyDefaults_data_labelStyle_floatingLabelStyle_helperStyle_helperMaxLines
+_hintStyle_hintFadeDuration_hintMaxLines_errorStyle_errorMaxLines_floatingLabelBehavior_floatingLabelAlignment_isDense_contentPadding_isCollapsed
+_iconColor_prefixStyle_prefixIconColor_prefixIconConstraints_suffixStyle_suffixIconColor_suffixIconConstraints_counterStyle_filled
+_fillColor_activeIndicatorBorder_outlineBorder_focusColor_hoverColor_errorBorder_focusedBorder_focusedErrorBorder_disabledBorder_enabledBorder_alignLabelWithHint_constraints_visualDensityactiveIndicatorBorderoutlineBorderdataofmergeupdateShouldNotifywrapcontext_kTransitionDuration_kTransitionCurve_kFinalLabelScale_kInputExtraPadding_kSupportingTextCounterPadding_SupportingTextSize_ChildBaselineGetter_kHintFadeTransitionDuration_InputBorderGap_InputBorderTween_InputBorderPainter_BorderContainer_BorderContainerState_HelperError_HelperErrorStateFloatingLabelBehaviorFloatingLabelAlignment_DecorationSlot_Decoration_RenderDecorationLayout_RenderDecoration
+_Decorator
+_AffixTextInputDecorator_InputDecoratorStateInputDecorationInputDecorationThemeInputDecorationThemeData_InputDecoratorDefaultsM2Ë
+lerpDoubleDurationmillisecondsCurvefastOutSlowInCurvesdouble	RenderBoxBoxConstraintsChangeNotifiernotifyListenersoverrideboolObject	identicalruntimeTypestartextentinthashStringdescribeIdentityTweenInputBorderbeginendlerpShapeBorderCustomPainterrepaint	AnimationTextDirectionColor
+ColorTween
+alphaBlendevaluatevoidCanvasSizeRectzeroOffsetalphaPaintcolorstylefillPaintingStylepreferPaintInteriorpaintInteriortextDirectiondrawPathgetOuterPathpaintgapStart	gapExtentgapPercentagevalueborderAnimationhoverAnimationgapAnimationbordergapStatefulWidgetStateTickerProviderStateMixinAnimationControllerCurvedAnimation	initStateduration
+isHoveringwidgetvsyncparentcurvereverseCurveflippedlinear	withAlpha
+hoverColordisposedidUpdateWidgetforwardreverseWidgetBuildContextCustomPaintforegroundPaintermerge
+ListenableofDirectionality	fillColorhoverColorTween	TextAlign	TextStyleSingleTickerProviderStateMixinshrinkSizedBox
+helperTexthelper	errorTexterroraddListenersetState	Semantics	containerchildFadeTransitionopacityanimateTexthelperStyle	textAlignoverflowellipsisTextOverflowmaxLineshelperMaxLines
+errorStyleDefaultTextStyleBuilderbuilder
+liveRegionsupportsAnnounceOf
+MediaQuerycontextFractionalTranslationtranslationviewerrorMaxLinesisDismissedisCompletedStackchildrenfloatingLabelBehaviorlabel	labelTextfloatingLabelAlignment	immutableltrrtl_hashCode_xtoStringAsFixedEdgeInsetsDirectionalVisualDensitycontentPaddingisCollapsedfloatingLabelHeightfloatingLabelProgress	borderGapalignLabelWithHintisDenseisEmptyvisualDensityinputGapmaintainHintSizemaintainLabelSizeiconinputhintprefixsuffix
+prefixIcon
+suffixIconhelperErrorcountersupportingTextPadding!SlottedContainerRenderObjectMixinchildForSlotIterablemarkNeedsLayoutTextBaselineTextAlignVerticalcentertopymarkNeedsSemanticsUpdate	isOutlinebaseSizeAdjustmentRenderObjectVisitorgetMinIntrinsicWidthgetMaxIntrinsicWidthgetMinIntrinsicHeightsizegetBaselineChildLayoutHelper
+alphabeticheightgetDryBaselinedryLayoutChildBoxParentData
+parentDataChildLayouterboxdeflateonly
+EdgeInsetsleftwidthcounterSizebottommaxcounterAscentmaxWidthinfinityloosenconstraintslayoutChild
+horizontalcopyWithbottomHeighttightenverticaldykMinInteractiveDimension	maxHeightmininputConstraintscontainerHeightbaselinesupportingTextSizesupportingTextHeightList+reduceoffsetgetDistanceToActualBaselineMatrix4ideographicgetDryLayout	constrainconstrainWidthconstrainHeighttightForlayoutparentUsesSizeascentgetDistanceToBaseline-dxoffsetToPrefixIconPaintingContext
+paintChild
+BorderSide
+borderSidestrokeOffsetidentitytranslateByDoublescaleByDoublelayerpushTransformneedsCompositingoldLayerTransformLayerRenderObjectmultiplyapplyPaintTransformBoxHitTestResultaddWithPaintTransform	transformpositionhitTesttransformedaddWithPaintOffset"ChildSemanticsConfigurationsResultSemanticsConfiguration)ChildSemanticsConfigurationsResultBuilderSemanticsTag_kPrefixSemanticsTag_kPrefixIconSemanticsTag_kSuffixSemanticsTag_kSuffixIconSemanticsTagfirstWhereOrNulltagsChildrenWithchildConfigaddputIfAbsentmarkAsMergeUpforEachvaluesmarkAsSiblingMergeGroupbuildchildConfigurationsDelegate#SlottedMultiChildRenderObjectWidget
+decorationtextBaselinetextAlignVertical	isFocusedexpands	material3useMaterial3ThemeStatelessWidgetSemanticsSortKeyIgnorePointerignoringAnimatedOpacitysortKeytagForChildren	TextFieldEditableTextMaterial
+DecorationDecoratedBoxkey	ThemeData	textThememinLinesDropdownButtonInkWellenabledfilledcounterTextfindAncestorRenderObjectOfTypeDiagnosticPropertiesBuilderdebugFillPropertiesDiagnosticsPropertydefaultValueOrdinalSortKeynametoStringdidChangeDependenciesneverapplyDefaults_labelShouldWithdrawalwaystransparentColorsdisabledColorcolorSchemeprimary	hintColorwithOpacity	onSurface	resolveAsWidgetStateProperty	iconColorIconButtonThemeDataprefixIconColorresolveforegroundColorsuffixIconColor
+labelStyletitleMedium	baseStyle	hintStyle	bodyLargefloatingLabelStyleSetWidgetStatedisabledfocusedhoveredUnderlineInputBordernoneactiveIndicatorBorderoutlineBorder_InputDecoratorDefaultsM3IconButtonThemehintTexthintTextDirectionhintMaxLineshintFadeDurationAnimatedSwitchertransitionBuilderlayoutBuildererrorBorderdisabledBorderfocusedErrorBorderfocusedBorderenabledBorderMatrixTransition	animationonTransformtranslationValuesAnimatedDefaultTextStylelabelTextDirection
+prefixText
+suffixTextlabelIsFloatingtextprefixStylesemanticsSortKeysemanticsTagsuffixStyleMouseRegioncursorbasicSystemMouseCursorsPaddingpadding	IconThemedataIconThemeDataCenterwidthFactorheightFactorConstrainedBoxprefixIconConstraintseffectiveConstraintsminWidth	minHeightButtonStyleWidgetStatePropertyAlliconSizesuffixIconConstraintscounterStylesemanticsLabelsemanticCounterTextfromSTEBrightscaletextScalerOffontSizeOutlineInputBorder
+gapPadding
+DeprecatedIcon	ImageIconWidgetStateColorrichWidgetStateTextStyleColorSchemeTextFormField	validatorautoEdgeInsetsGeometry	collapsedAlignstandard
+focusColorWidgetStateInputBordercompactcomfortableSemanticsServicemaintainHintHeightArgumentErrorhashAlljoininputDecorationThemeInheritedThemeDiagnosticableTabBar"dependOnInheritedWidgetOfExactTypeIntPropertyColorPropertyresolveWithcontainsstates	bodySmallbrightnessOfdark
+Brightnesslightwhite70black45ChangeNotifierTweenCustomPainterStatefulWidgetStateTickerProviderStateMixinSingleTickerProviderStateMixin	RenderBox!SlottedContainerRenderObjectMixin#SlottedMultiChildRenderObjectWidgetStatelessWidgetInheritedThemeDiagnosticableInputDecorationThemeDataˆá€‡ˆà(”:&Àû¹ŒI    r   „‡math‡	dart:math­
+lerpDouble    dart:ui  ±   "package:collection/collection.dart  Ş   package:flutter/foundation.dart  ‚   package:flutter/rendering.dart  ‚1   package:flutter/widgets.dart  ‚Y   button_style.dart  ‚u   color_scheme.dart  ‚‘   colors.dart  ‚§   constants.dart  ‚À   icon_button_theme.dart  ‚á   input_border.dart  ‚ı   material.dart  ƒ   material_state.dart  ƒ3   text_theme.dart  ƒM   
+theme.dart  ƒb   theme_data.dartÀİ, À =˜ &p€€€¾€Â€â@gpq¯°İ‚‚0‚W‚X‚t‚‚¦‚¿‚à‚üƒƒ2ƒLƒaƒ{ƒ|ƒ±ƒ²ƒÊƒâ„ „„'„½… …6…]…^…«…Ï†!†=††Å†Æ‡‡O‡ƒ‡„‡çˆDˆEˆˆ‚ˆÄ‰‰3‰}‰~‰Â‰áŠŠ"ŠAŠ^ŠyŠŠ¨Š®Š²Š³ŠËŠë‹‹$‹;‹T‹Z‹^‹_‹k‹Ì‹ïŒŒ$Œ*ŒVŒjŒpŒÇŒËŒÌŒØ9klx§©ªÛ?@LŸ ñ#;Wz”´Ëì	+NTU€¢Êç‘‘%‘I‘s‘t‘Ø‘Ù‘å’’T’„’µ’Û’÷““@“m“É“Ø”<”D”J”K”b”p”‚””º”ã••••••V•’•É•ü–#–D–w–{–|–ˆ–·–¹–º——Q—š—º—ê˜˜˜6˜V˜s˜‘˜¯˜µ˜¶˜Ò˜ï™™0™J™c™d™p™²™´™µššWšXš€š²šÛšı›%›I›J›V›k›‚›³›Ôœ œœœnœ–œ±œÑ R®¯ÿaefr… ÅåŸŸŸŸŸ*Ÿ_Ÿ…Ÿ²   * ? E z Ì¡0¡6¡k¡Š¡³¡Â¡ë¡ó¡ù¡ı¡ş¢
+¢1¢I¢w¢§¢Ã¢Ù¢ú££1£J£u££Á£æ¤¤:¤C¤J¤N¤P¤Q¤“¤Ò¥¥0¥G¥[¥l¥¥—¥°¥À¥Ô¥é¦¦¦¦&¦>¦Z¦z¦—¦®¦É¦è§§§§K§M§N§¨§ğ¨0¨a¨b¨Š¨¨¯¨°¨ı©G©H©T©i©€©Ô©éªª&ªCªcªiª•ª™ªšª¦ª¹ªÔªéªíªî«««G«O«S«T«`«‹«««¬«×¬
+¬7¬l¬”¬Ä¬î­ ­!­i­½®®0®„®…®¢®Ã®á¯¯9¯Y¯x¯·¯Ù¯ø°°&°.°4°8°9°S°“°©°À°İ±(±7±T±f±ˆ±±±Ü²²:²I²R²Y²]²^²w²µ²í³³U³®³´³È³ğ´
+´%´d´…´§´Ñ´ûµ,µNµzµµ²µÊµò¶ ¶Q¶†¶º¶Ï¶Ş¶ë¶ö¶ÿ··
+···>·a·v····Æ·Ş·ô·ü¸¸¸&¸<¸S¸z¸‰¸ ¸¶¸¾¸Ä¸Å¸í¹	¹¹¹8¹U¹[¹\¹q¹…¹¡¹»º
+º&º3ºLºWº`ºfºgº}º‘º­ºÇ»»»» »!»3»7»9»:»p»t»‚»†»Ô¼¼^¼w¼”¼İ¼æ¼ç½-½5½6½k½u½w½x½¿½Õ½Ù½ç½ë¾;¾z¾É¾Ø¾ã¿¿O¿P¿Œ¿Ÿ¿ ¿ì¿òÀ @=À @CÀ @À @İÀ @ŞÀ A$À ArÀ AsÀ AÀ A¢À A£À A¯À AÒÀ AôÀ BÀ BÀ B9À BMÀ BSÀ B‘À B•À B–À B½À BÕÀ CÀ C1À CrÀ CyÀ C}À C~À CŠÀ C±À C³À C´À CîÀ DÀ DÀ DÀ DÀ D'À D1À D;À DIÀ DWÀ DfÀ DqÀ D~À D€À DÀ D¼À DÇÀ DÛÀ DñÀ EÀ E2À EYÀ E‚À E¬À EÆÀ EãÀ F	À F$À F?À F`À F|À F À FÅÀ FÔÀ FäÀ FôÀ GÀ GÀ G%À G:À GOÀ GeÀ GwÀ G‹À G«À G±À G²À GàÀ GúÀ HÀ HDÀ H{À H—À HºÀ HÛÀ HòÀ IÀ I-À IFÀ IeÀ I…À I›À I²À IÉÀ IßÀ I÷À JÀ J+À JGÀ JdÀ J}À J˜À JÎÀ JÏÀ JÛÀ JşÀ K À K3À K9À KeÀ KyÀ KÀ K¢À KÔÀ L À L<À L|À L¾À LàÀ MÀ MBÀ MfÀ MŠÀ MºÀ MàÀ NÀ NNÀ NlÀ NŒÀ N¬À NÊÀ NìÀ OÀ O8À ObÀ OÀ O²À OÚÀ PÀ PÀ PÀ P)À PLÀ P`À PyÀ P”À P°À P¼À PËÀ PãÀ PğÀ PıÀ QÀ QÀ Q4À QKÀ QUÀ Q`À QkÀ QuÀ QÀ QÀ QîÀ QóÀ QõÀ QöÀ RBÀ RŠÀ RÂÀ RâÀ SÀ S(À SDÀ SgÀ SÀ S¥À S«À S¬À SÕÀ SîÀ TÀ T?À TRÀ TTÀ TUÀ T›À TÅÀ UÀ U$À UCÀ UeÀ U†À U¤À UÀÀ UŞÀ UûÀ VÀ VÀ VUÀ V„À V½À VõÀ W-À W.À WkÀ WªÀ WéÀ X&À XgÀ X¨À XñÀ Y:À Y…À YÈÀ ZÀ ZÀ ZCÀ ZOÀ ZtÀ ZÂÀ ZÚÀ ZçÀ ZõÀ [À [À [*À [9À [GÀ [TÀ [hÀ [xÀ [ŠÀ [‘À [•À [–À [ÃÀ [ŞÀ \À \$À \2À \8À \QÀ \hÀ \lÀ \mÀ \¢À \ÂÀ \íÀ ]À ]À ]$À ]@À ]WÀ ][À ]\À ]À ]¬À ]ÕÀ ]÷À ^À ^À ^&À ^=À ^AÀ ^BÀ ^wÀ ^ÃÀ _!À _JÀ _~À _¥À _³À _¹À _şÀ `JÀ `lÀ `zÀ `€À ` À `·À `»À `¼À `àÀ `óÀ aÀ a0À a>À aDÀ a\À a|À a€À aÀ a¡À aºÀ aÖÀ aóÀ bÀ bÀ bÀ b4À b8À b9À b]À bxÀ b–À bµÀ bÃÀ bÉÀ báÀ bøÀ büÀ bıÀ cLÀ cYÀ cxÀ c»À c¿À cÀÀ dÀ dÀ dÀ dYÀ dqÀ d‡À dÀ d§À d¿À dÅÀ dãÀ dÿÀ eÀ eÀ eÀ e6À e<À eTÀ ekÀ eƒÀ e¥À e½À eÅÀ eËÀ eÌÀ eåÀ eüÀ fÀ f À f<À fBÀ f\À ftÀ fzÀ f—À f²À f¸À fÒÀ fíÀ gÀ gÀ gÀ gÀ gMÀ g}À g¹À géÀ h%À hUÀ h—À häÀ i>À iWÀ i[À i\À i¬À j	À jOÀ jSÀ jTÀ j®À j¯À jøÀ jùÀ kQÀ kRÀ k‡À k°À kØÀ lÀ lÀ lVÀ l³À lÓÀ lÚÀ lÛÀ m À mzÀ mÁÀ nÀ n	À ngÀ nhÀ n©À n¼À nÂÀ nÃÀ oÀ o~À o¹À oºÀ pÀ p†À pÕÀ qÀ q6À q–À q¶À r	À r1À r‰À rîÀ ròÀ róÀ s@À sÀ sÒÀ sõÀ tÀ t?À tnÀ tuÀ tÀ t¯À tıÀ u À umÀ u¼À v
+À vSÀ vxÀ vÀ v€À vÀÀ vÁÀ vöÀ wÀ wxÀ wÀÀ wèÀ wïÀ x;À x]À x˜À xÏÀ xØÀ xßÀ y2À yTÀ y±À zÀ zÀ zÀ zÀ zbÀ z‹À zÜÀ {
+À {*À {JÀ {QÀ {RÀ {…À {¸À {ëÀ {ÿÀ |8À |kÀ |À |¸À |ãÀ }À }pÀ }ÒÀ }ÓÀ ~À ~"À ~8À ~UÀ ~sÀ ~®À ~èÀ ~óÀ À .À gÀ ¡À ¨À ©À ÑÀ ÜÀ €À €&À €OÀ €kÀ €„À €ÅÀ )À KÀ uÀ ‚À ¡À ÈÀ äÀ ‚9À ‚‡À ‚À ‚‘À ‚İÀ ƒÀ ƒÀ ƒ>À ƒhÀ ƒrÀ ƒ¹À ƒìÀ ƒõÀ „!À „"À „cÀ „‘À „ßÀ „øÀ …À …À …"À …#À …sÀ …À …çÀ †"À †4À †OÀ †¨À †µÀ †¿À †äÀ †åÀ ‡À ‡5À ‡’À ‡¹À ‡ÍÀ ˆÀ ˆrÀ ˆŸÀ ˆ­À ˆõÀ ˆöÀ ‰9À ‰bÀ ‰³À ‰ËÀ ‰ÒÀ Š"À Š#À Š…À ŠçÀ ŠèÀ ‹6À ‹HÀ ‹À ‹àÀ ŒÀ Œ8À ŒbÀ ŒiÀ ŒµÀ ŒÛÀ À =À FÀ †À À À ÇÀ  À KÀ `À rÀ ‘À «À ÃÀ İÀ ÿÀ À #À ‚À ˜À ¼À À EÀ bÀ ·À ¸À ‘À ‘2À ‘~À ‘³À ‘ÂÀ ‘ÃÀ ’À ’cÀ ’¬À ’ùÀ “GÀ “À “ÍÀ ”À ”mÀ ”˜À ”øÀ ”ùÀ •GÀ •kÀ •ˆÀ •œÀ •¼À •ÙÀ •ùÀ –À –>À –‘À –áÀ —*À —+À —FÀ —cÀ —¶À —¿À —úÀ ˜JÀ ˜…À ˜ÅÀ ˜ÎÀ ™À ™hÀ ™©À ™ÔÀ š8À škÀ š¼À šàÀ šüÀ ›À ›:À ›UÀ ›^À ›kÀ ›ÅÀ œÀ œÀ œ	À œ-À œWÀ œÀ œ™À œÇÀ œÙÀ œ÷À DÀ MÀ TÀ XÀ YÀ §À øÀ GÀ ‘À áÀ Ÿ2À Ÿ@À ŸcÀ ŸuÀ ŸˆÀ Ÿ˜À ŸÁÀ ŸÇÀ  À  XÀ  ŠÀ  °À  ÕÀ ¡À ¡
+À ¡À ¡À ¡JÀ ¡šÀ ¡àÀ ¢À ¢AÀ ¢zÀ ¢À ¢µÀ £À £<À £`À £wÀ £›À £ÃÀ ¤À ¤#À ¤$À ¤0À ¤cÀ ¤³À ¤ùÀ ¥À ¥ZÀ ¥“À ¥©À ¥ÎÀ ¦-À ¦UÀ ¦yÀ ¦À ¦´À ¦ÜÀ §8À §<À §=À §zÀ §À §¯À §ÈÀ §ÚÀ §âÀ ¨À ¨!À ¨4À ¨À ¨²À ¨íÀ ¨ñÀ ¨òÀ ¨şÀ ©1À ©hÀ ©¢À ©£À ©ÑÀ ªÀ ªÀ ª]À ª€À ª‹À ª’À ª“À ªÖÀ «"À «#À «fÀ «²À «³À ¬À ¬À ¬nÀ ¬ªÀ ¬õÀ ­8À ­9À ­~À ­ØÀ ®À ®JÀ ®UÀ ®\À ®µÀ ¯À ¯)À ¯zÀ ¯ÃÀ ¯ıÀ °À °À °?À °À °€À °»À °ûÀ °üÀ ±-À ±zÀ ±…À ±ŒÀ ±ÚÀ ±çÀ ²À ²À ²?À ²RÀ ²fÀ ²zÀ ²’À ²“À ²´À ²ÑÀ ³À ³+À ³KÀ ³fÀ ³“À ³¥À ³ºÀ ³ÒÀ ³êÀ ´À ´MÀ ´¬À ´ÂÀ ´æÀ ´çÀ µ8À µ<À µ=À µIÀ µ|À µ¥À µ©À µªÀ µ¶À µøÀ ¶!À ¶:À ¶LÀ ¶RÀ ¶À ¶ËÀ ¶ÏÀ ¶ĞÀ ¶úÀ ·À ·À ·#À ·À ·¨À ·ÁÀ ·ÓÀ ·ÙÀ ¸À ¸ À ¸UÀ ¸yÀ ¸€À ¸ŸÀ ¸ÉÀ ¸ïÀ ¹GÀ ¹‘À ¹ìÀ º5À ºAÀ ºZÀ º^À º_À ºkÀ º¡À ºÕÀ ºèÀ »À »AÀ »HÀ »wÀ »{À »|À »ˆÀ »¡À »ÚÀ »öÀ ¼*À ¼=À ¼oÀ ¼À ¼—À ¼ÆÀ ½À ½[À ½\À ½À ½À ½ÁÀ ½ŞÀ ¾À ¾BÀ ¾vÀ ¾À ¾ÃÀ ¾óÀ ¿À ¿HÀ ¿QÀ ¿ŠÀ ¿À ¿‘À ¿ÃÀ ¿öÀ ÀFÀ ÀcÀ ÀiÀ ÀjÀ À‚À À²À ÀğÀ ÁÀ ÁÀ Á9À Á?À Á@À ÁjÀ Á·À ÁäÀ ÂHÀ Â¬À Â­À ÂäÀ ÃÀ ÃÀ Ã\À ÃÀ Ã§À ÄÀ Ä]À Ä’À ÄÃÀ ÄûÀ ÅÀ Å%À ÅXÀ ÅÀ ÅÔÀ ÅáÀ ÅëÀ Æ	À ÆUÀ ÆwÀ Æ‘À Æ¬À ÆñÀ ÇÀ Ç]À Ç’À ÇÜÀ ÈÀ ÈÀ È>À ÈqÀ È¢À ÈØÀ ÈåÀ ÈïÀ ÈõÀ ÈöÀ É#À ÉXÀ ÉƒÀ ÉÀ ÉÖÀ ÉßÀ ÉüÀ ÊÀ ÊÀ Ê À Ê>À ÊHÀ ÊlÀ Ê—À ÊçÀ ËÀ Ë!À ËKÀ ËWÀ ËvÀ Ë§À ËèÀ ËıÀ Ì<À ÌJÀ ÌVÀ ÌvÀ ÌÀÀ ÌÌÀ ÌëÀ Í*À Í6À ÍTÀ Í‘À ÍÀ ÍÁÀ ÍèÀ ÎÀ Î@À ÎSÀ Î{À Î‡À Î§À ÎØÀ ÎäÀ ÎõÀ ÎÿÀ ÏÀ Ï'À ÏKÀ ÏvÀ Ï­À ÏÔÀ ÏçÀ ĞÀ ĞÀ Ğ<À ĞmÀ ĞšÀ Ğ¯À ĞÚÀ ĞèÀ ĞôÀ ÑÀ ÑIÀ ÑUÀ ÑtÀ ÑŸÀ Ñ«À ÑÉÀ ÑóÀ ÑÿÀ Ò#À ÒJÀ Ò–À Ò»À ÒÎÀ ÒöÀ ÓÀ Ó"À ÓhÀ ÓtÀ Ó…À ÓÀ Ó•À Ó–À Ó¯À ÓíÀ Ô/À ÔyÀ ÔÄÀ ÕÀ ÕBÀ ÕaÀ ÕÀ Õ©À ÕïÀ ÖQÀ Ö]À ÖÀ ÖÑÀ ×À ×)À ×6À ×7À ×WÀ ×¨À ×ùÀ ØMÀ ØuÀ Ø»À ØæÀ Ù-À ÙBÀ ÙNÀ ÙÀ ÙÁÀ ÚÀ ÚÀ Ú&À Ú.À ÚyÀ Ú†À Ú¯À ÚØÀ ÚŞÀ ÚâÀ ÚãÀ Û À ÛHÀ ÛLÀ ÛMÀ ÛYÀ ÛÀ ÛµÀ ÛĞÀ ÜÀ Ü"À Ü(À Ü)À ÜAÀ ÜBÀ Ü[À Ü›À ÜÔÀ İÀ İMÀ İ—À İ×À ŞÀ ŞRÀ ŞÀ ŞÅÀ ßÀ ßWÀ ßÀ ß·À àÀ à:À àXÀ àÀ àÓÀ à÷À á\À áwÀ á‘À á°À áêÀ â*À âJÀ â£À ãÀ ãÀ ãCÀ ãfÀ ã†À ãßÀ ä@À äLÀ äTÀ ä©À ääÀ å-À åXÀ å“À åÄÀ åéÀ æÀ æÀ æ-À æBÀ ænÀ æwÀ æ„À æ˜À æÀ æŸÀ æ²À æÇÀ æÜÀ æõÀ çÀ ç,À çAÀ çGÀ ç[À çuÀ ç‹À çÀ çÀ çœÀ çàÀ èÀ èUÀ èeÀ èŠÀ èÏÀ èÕÀ éÀ é
+À éÀ éÀ éDÀ éEÀ éQÀ éŸÀ éÍÀ êÀ êMÀ ê{À êªÀ êÔÀ êôÀ ëÀ ëUÀ ë–À ë£À ë°À ëÇÀ ëÑÀ ëãÀ ëëÀ ì%À ìYÀ ìqÀ ìÀ ìÎÀ íÀ íAÀ íLÀ íUÀ íhÀ í}À í…À í‹À íÀ í¡À í¢À ííÀ îÀ î"À îcÀ îdÀ î¬À îÍÀ îşÀ ï3À ïdÀ ï™À ï À ï¡À ïÏÀ ğÀ ğGÀ ğPÀ ğiÀ ğÂÀ ğÑÀ ğıÀ ñÀ ñÀ ñÀ ñMÀ ñiÀ ñmÀ ñnÀ ñzÀ ñÁÀ òÀ òÀ òÀ òÀ òrÀ ò‡À ò¬À òÊÀ òëÀ óÀ ó(À óCÀ óIÀ óJÀ ójÀ óÀ ó²À óàÀ óøÀ ôÀ ôÀ ôÀ ô\À ô]À ôiÀ ô˜À ô³À ôâÀ õÀ õDÀ õsÀ õ¦À õÙÀ öÀ öOÀ öŒÀ öÁÀ öúÀ ÷À ÷À ÷À ÷À ÷QÀ ÷oÀ ÷À ÷±À ÷ÓÀ ÷ÿÀ øÀ ø3À ødÀ økÀ øoÀ øpÀ ø|À øÎÀ øßÀ øÿÀ ùÀ ù7À ùeÀ ù‰À ù°À ù´À ù¶À ù·À ùâÀ ù÷À úÀ ú)À ú9À úIÀ údÀ ú„À úŠÀ ú‹À ú©À ú¿À úÙÀ úğÀ ûÀ û?À û@À ûLÀ ûsÀ û–À ûªÀ ûÆÀ ûêÀ ü
+À ü4À üXÀ üˆÀ ü¤À üËÀ üõÀ ıDÀ ıQÀ ı\À ıeÀ ılÀ ıpÀ ırÀ ısÀ ı¯À ı³À ıÿÀ şNÀ ş˜À şäÀ şèÀ ÿ/À ÿ3À ÿ‚À ÿ´À ÿ¸À 	À TÀ pÀ tÀ ‚À †À ÎÀ	ÀSÀpÀÀàÀùÀÿÀPÀ_ÀxÀ‡À¥À¹ÀÍÀéÀÀ"À<ÀVÀfÀlÀmÀ©À¯ÀşÀ8À\À]À©ÀåÀëÀ3ÀeÀkÀ¶ÀâÀ ÀÀFÀdÀeÀ¢ÀĞÀÑÀúÀ ÀPÀ^ÀdÀ}ÀƒÀ“À™ÀåÀ6ÀFÀ^À_À§À­ÀìÀ	5À	kÀ	qÀ	ŠÀ	£À	¤À	ïÀ	õÀ
+DÀ
+”À
+ À
+¦À
+òÀAÀ~À„ÀÀ³À´ÀÜÀâÀ2À>ÀDÀ]ÀsÀtÀ¤ÀªÀíÀÀÀQÀqÀwÀ¹ÀÀÀÀYÀZÀ¤ÀòÀ>ÀƒÀ¨À®ÀëÀ#À†À¤À¨À©ÀµÀúÀ%ÀyÀÙÀ ÀxÀ»À¿ÀÁÀÂÀÀVÀŒÀÆÀşÀJÀ[À£ÀªÀÉÀÎÀ3À{À‚À¡À¦ÀÀKÀrÀwÀ×ÀÀCÀHÀIÀUÀjÀÀ‚ÀãÀÀKÀsÀ“ÀÂÀÉÀÊÀ*À.À/À;À\ÀÀ À¡ÀËÀ+ÀvÀzÀ{À‡ÀšÀÂÀéÀÀ*ÀKÀ`ÀdÀeÀ~ÀÀËÀÓÀ×ÀØÀÀ%À‡ÀˆÀ¸ÀâÀ4ÀvÀœÀ¿ÀÀÀÀ2ÀWÀŸÀ À¬ÀÙÀùÀ(ÀKÀQÀRÀsÀÌÀÍÀ (À bÀ À À ÉÀ ÑÀ ×À ØÀ!À!GÀ!HÀ!ªÀ!ÈÀ!ŞÀ!óÀ!ùÀ!ıÀ!şÀ"6À"cÀ"»À"ÚÀ"ÿÀ#À#À#DÀ#JÀ#_À#‹À#‘À#¯À#ÑÀ#×À$)À$?À$À$ØÀ$ŞÀ$÷À$ûÀ$üÀ%LÀ%qÀ%¡À%ÂÀ%ÈÀ%ğÀ&@À&FÀ&’À&–À&—À&ÅÀ'À'9À'?À'yÀ'}À'~À'ÎÀ(À(fÀ(jÀ(kÀ(ˆÀ(±À(ØÀ(ŞÀ)3À){À)ÊÀ)ÎÀ)ÏÀ)ìÀ*À*<À*BÀ*—À*ßÀ+.À+2À+3À+oÀ+¸À,	À,À,7À,–À,šÀ,›À,ÛÀ-$À-%À-oÀ-¬À.À.lÀ.mÀ.ÍÀ.ÎÀ.úÀ/À/8À/NÀ/lÀ/pÀ/qÀ/ºÀ/÷À0QÀ0µÀ0¶À1À1À19À1fÀ1–À1·À1ÔÀ1ëÀ1ïÀ1ğÀ2MÀ2À2±À2ÄÀ2ËÀ3À3aÀ3gÀ3–À3ÔÀ3ÛÀ3ÜÀ4À4=À4PÀ4WÀ4XÀ4„À4¥À4ÆÀ4ÜÀ4úÀ4şÀ4ÿÀ5UÀ5À5œÀ5¯À6 À6À6À6ZÀ6„À6 À6³À6×À6ÛÀ6ÜÀ7À7DÀ7lÀ7•À7»À7ÀÀ7ÁÀ8À8:À8ƒÀ8©À8ªÀ8ëÀ9 À9À9À97À9LÀ9RÀ9SÀ9uÀ9•À9ğÀ:À:EÀ:šÀ:³À:ÀÀ:ËÀ:ÚÀ:úÀ;TÀ;_À;gÀ;tÀ;’À;²À;èÀ;ùÀ<%À<`À<‡À<›À<µÀ<ÉÀ<ŞÀ<éÀ<òÀ<øÀ<üÀ<ıÀ="À=#À=rÀ=£À=ÆÀ>À>#À>$À>iÀ>mÀ>nÀ>ÅÀ?À?À?À? À?GÀ?zÀ?×À@À@PÀ@}À@«À@øÀ@ùÀAEÀA…ÀA†ÀAĞÀBÀBAÀBSÀBŠÀBªÀBÇÀB×ÀBîÀCÀCEÀC[ÀCÀCÓÀCõÀD$ÀD1ÀDjÀDˆÀD¥ÀDÒÀE'ÀEOÀEpÀE~ÀEœÀEñÀF$ÀFRÀF˜ÀF§ÀF­ÀF®ÀFÇÀFæÀG5ÀGQÀG¦ÀG³ÀHÀHÀH>ÀH?ÀHnÀH„ÀH›ÀHÈÀHıÀI*ÀIHÀIOÀIPÀIcÀI¡ÀIÁÀIíÀJÀJIÀJhÀJ‹ÀJ±ÀJ¾ÀJûÀK*ÀKsÀK~ÀKÀKÈÀKìÀLÀLHÀLtÀLšÀLıÀMÀM4ÀMJÀMsÀM¦ÀMÎÀNÀN!ÀN.ÀN9ÀNBÀNHÀNIÀN ÀN÷ÀNøÀOÀOgÀOuÀOÀO½ÀPÀPÀP2ÀPHÀPzÀP£ÀQÀQaÀQ‘ÀQ·ÀQÃÀQÓÀQÔÀQùÀRÀRAÀRjÀRÎÀS(ÀSXÀS~ÀSŠÀSšÀS›ÀSÏÀTÀTÀT ÀT`ÀT–ÀT—ÀTÈÀT×ÀTîÀUÀU8ÀU|ÀU¢ÀVÀV+ÀV<ÀVKÀVXÀVYÀV–ÀV¥ÀV·ÀVÕÀVôÀWÀWDÀWiÀW†ÀW¾ÀWöÀX"ÀX^ÀX›ÀX´ÀXËÀXóÀYÀYeÀY‰ÀYÀYÈÀY÷ÀZ!ÀZiÀZ³ÀZÎÀ[À[PÀ[gÀ[À[ÍÀ\À\À\-À\@À\QÀ\`À\mÀ\nÀ\«À\ºÀ\ÌÀ\êÀ]	À])À]YÀ]~À]›À]ÓÀ^À^7À^sÀ^°À^ÉÀ^àÀ_À_/À_zÀ_À_³À_İÀ`À`6À`~À`ÈÀ`ãÀa/ÀaeÀa|Àa¢ÀaâÀbÀb-ÀbBÀbUÀbfÀbuÀb‚ÀbƒÀb°ÀbÌÀbíÀcÀcOÀc€ÀcŸÀcÆÀcıÀd,Àd3Àd4ÀdIÀdoÀd“ÀdäÀdÿÀeÀe7ÀeLÀeoÀe‘Àe¨Àe¾ÀfÀfAÀf{Àf†ÀfÀf•Àf–ÀfåÀgÀgQÀgŠÀg¬ÀgÍÀgÔÀh/ÀhƒÀh’Àh¼ÀiÀi(ÀisÀi—Ài¤Ài¥ÀjÀjÀj"ÀjeÀj“Àj¢ÀjÌÀjçÀkÀkSÀk‚ÀkÀkÒÀl	Àl;ÀlHÀlIÀlyÀlŸÀl ÀlÃÀläÀm3ÀmWÀmªÀmçÀnÀnDÀn]Àn…ÀnŸÀnÃÀoÀoiÀoÀoÚÀp+Àp:Àp‡ÀpÔÀqÀq0ÀqXÀqrÀq–ÀqçÀr8Àr\Àr§ÀröÀrşÀsÀs,ÀsCÀsiÀsÀs£ÀsõÀtHÀtjÀt·ÀuÀuÀuÀu%Àu=ÀugÀuÀuœÀuıÀvÀvÀvÀv.ÀvMÀvuÀv£Àv¿ÀvñÀw5ÀwsÀw‹ÀwªÀwîÀxÀx-ÀxSÀxÀx¸ÀxÌÀxâÀxøÀyÀy$Ày<Ày\Ày|ÀyÀy¸ÀyÖÀzÀzÀzCÀzeÀz˜Àz´ÀzÓÀzÚÀzÛÀ{(À{vÀ{ÃÀ|À|ZÀ|§À|ïÀ}*À}{À}³À}´À~ À~À~AÀ~`À~¦À~¬À~¿À~ÃÀ~ÅÀ~ÆÀÀ#À'ÀvÀ»À€À€À€À€"À€rÀ€¾ÀÀ\À¢À¦À‚À‚À‚PÀ‚™À‚ÀÀ‚ÄÀƒÀƒÀƒ$Àƒ(Àƒ:Àƒ>Àƒ„ÀƒĞÀ„À„À„~À„‚À„ÌÀ…À…<À…@À…‰À…À… À…¤À…¶À…ºÀ†	À†SÀ†šÀ†À‡ À‡À‡NÀ‡—À‡¾À‡ÂÀˆÀˆÀˆ"Àˆ&Àˆ8Àˆ<Àˆ…ÀˆÖÀ‰À‰À‰{À‰À‰ÉÀŠÀŠ9ÀŠ=ÀŠ†ÀŠŠÀŠÀŠ¡ÀŠ³ÀŠ·À‹À‹dÀ‹hÀ‹²À‹ûÀŒ"ÀŒ&ÀŒ|ÀŒ€ÀŒ“ÀŒ—ÀŒ©ÀŒ­ÀÀUÀ–ÀšÀäÀ-ÀTÀXÀ®À²ÀÅÀÉÀ×ÀÛÀÀ3À~À£ÀïÀÀÀ0ÀxÀ¥À«ÀşÀ‘MÀ‘œÀ‘»À‘ÁÀ‘ÿÀ’À’NÀ’hÀ’wÀ’‹À’›À’¯À’ÄÀ’áÀ’şÀ“À“$À“:À“SÀ“fÀ“uÀ“‰À“¥À“¼À“×À“èÀ”À”LÀ”ˆÀ”À”²À”ÔÀ”øÀ•À•À•1À•IÀ•iÀ•ŠÀ• À•²À•ËÀ•àÀ– À–À–&À–<À–VÀ–kÀ–|À–‘À–§À–ÁÀ–áÀ–óÀ—	À— À—1À—EÀ—ZÀ—oÀ—…À—À—ºÀ—ÓÀ—ëÀ—üÀ˜À˜3À˜PÀ˜fÀ˜~À˜À˜­À˜İÀ™À™(À™7À™bÀ™¡À™«À™ºÀ™ìÀš/Àš9ÀšHÀšzÀš½ÀšÇÀšÖÀ›À›KÀ›UÀ›dÀ›”À›ÕÀ›ßÀ›àÀœ,Àœ2Àœ|Àœ‚ÀœĞÀœöÀœüÀ+ÀjÀÀªÀ»ÀÀ?ÀEÀwÀˆÀĞÀŸÀŸÀŸFÀŸZÀŸiÀŸ…ÀŸœÀŸ·ÀŸÈÀŸïÀ ,À hÀ nÀ ’À ´À ØÀ ñÀ¡À¡À¡/À¡SÀ¡lÀ¡‚À¡–À¡¯À¡ÄÀ¡İÀ¡÷À¢À¢;À¢QÀ¢kÀ¢†À¢¤À¢¹À¢ÒÀ¢ìÀ£	À£!À£JÀ£eÀ£À£•À£¯À£ÊÀ£éÀ¤À¤$À¤>À¤XÀ¤sÀ¤’À¤·À¤ÎÀ¤éÀ¥À¥ À¥=À¥_À¥}À¥šÀ¥½À¦)À¦_À¦ËÀ§À§&À§CÀ§hÀ§iÀ§¶À§ÇÀ§ÍÀ¨À¨cÀ¨vÀ¨|À¨´À¨ºÀ©À©JÀ©ˆÀ©®À©´À©ÓÀ©éÀ©êÀª	ÀªÀªPÀªÀª¼ÀªÖÀª×À«À«À«GÀ«”À«áÀ¬.À¬À¬ÑÀ¬èÀ¬ıÀ­À­\À­®À­´À­ÈÀ­ÎÀ®À®oÀ®uÀ®ÁÀ¯À¯5À¯;À¯ŒÀ¯’À¯§À¯­À¯éÀ° À°À°5À°;À°lÀ°rÀ°¿À°ûÀ±À±À±PÀ± À±ºÀ±ÀÀ²À²KÀ²wÀ²}À²ĞÀ³À³À³jÀ³•À³›À³ÚÀ´ À´aÀ´gÀ´{À´À´ÎÀ´õÀ´ûÀµLÀµ˜Àµ«Àµ±ÀµıÀ¶HÀ¶qÀ¶wÀ¶ÔÀ¶ÚÀ¶ïÀ·À·#À·$À·eÀ·®À·êÀ·ğÀ¸=À¸gÀ¸mÀ¸»À¹ À¹,À¹2À¹[À¹aÀ¹ À¹æÀº'Àº-Àº„ÀºÀº¤Àº¸Àº¾À»À»2À»8À»{À»ÊÀ»ğÀ»öÀ¼BÀ¼À¼¶À¼¼À½"À½(À½=À½RÀ½yÀ½zÀ½ªÀ½°À½ùÀ¾$À¾*À¾oÀ¾³À¾÷À¿0À¿[À¿\À¿¡À¿§À¿ùÀÀKÀÀ{ÀÀÀÀ•ÀÀ›ÀÀíÀÁ8ÀÁ>ÀÁŠÀÁÕÀÁşÀÂÀÂVÀÂ\ÀÂqÀÂwÀÂµÀÂÍÀÂÎÀÃÀÃCÀÃIÀÃ—ÀÃâÀÄÀÄÀÄoÀÄuÀÄ³ÀÄÏÀÄĞÀÄıÀÅÀÅJÀÅÀÅ»ÀÅÛÀÅÜÀÆÀÆ!ÀÆoÀÆµÀÇÀÇVÀÇŒÀÇ’ÀÇáÀÈ0ÀÈdÀÈjÀÈ¬ÀÈãÀÈéÀÈùÀÈÿÀÉAÀÉ^ÀÉ_ÀÉÀÉ¤ÀÉõÀÊCÀÊ’ÀÊ¸ÀÊÒÀÊÓÀËÀËÀËOÀËeÀËfÀË‘ÀË—ÀËÜÀÌ!ÀÌMÀÌSÀÌœÀÌéÀÍ#ÀÍ)ÀÍvÀÍ¡ÀÍ¿ÀÍÀÀÍïÀÍõÀÎ>ÀÎiÀÎoÀÎ²ÀÎõÀÏ9ÀÏrÀÏœÀÏÀÏÚÀÏàÀĞÀĞ%ÀĞgÀĞ¼ÀÑÀÑÀÑÀÑcÀÑiÀÑ±ÀÒ ÀÒ$ÀÒ%ÀÒvÀÒÁÀÒÇÀÓÀÓEÀÓKÀÓcÀÓrÀÓ—ÀÓÒÀÔÀÔÀÔ1ÀÔ2ÀÔÀÔßÀÔåÀÕ8ÀÕrÀÕxÀÕÀÕ¯ÀÕ°ÀÕÿÀÖaÀÖgÀÖ¼ÀÖİÀÖãÀ×À×5À×6À×ŠÀ×À×éÀ×ïÀØ+ÀØBÀØCÀØŒÀØ’ÀØàÀØñÀØ÷ÀÙAÀÙwÀÙ}ÀÙÊÀÙĞÀÚÀÚ'ÀÚ(ÀÚaÀÚÀÚ£ÀÚğÀÛÀÛ!ÀÛbÀÛªÀÛùÀÜBÀÜPÀÜeÀÜ„ÀÜ…ÀÜÃÀÜÉÀİÀİ\Àİ¬ÀİıÀŞ3ÀŞ9ÀŞ†ÀŞÔÀßÀßÀßPÀß†ÀßŒÀßœÀß¢ÀßæÀàÀàÀàGÀàÀà…Àà×Àá%ÀáQÀáWÀá¨ÀáÎÀáÔÀâ&ÀâKÀâ`ÀâfÀâ´ÀâºÀâÊÀâĞÀãÀã;ÀãqÀãrÀã·Àã÷ÀãıÀäLÀä–ÀääÀäõÀäûÀåLÀådÀåyÀåÀåÎÀåÔÀåäÀåêÀæ;ÀæLÀæ„Àæ…ÀæàÀæîÀæôÀçÀç$Àç%Àç]ÀçcÀç¤ÀçªÀç÷ÀèÀèÀèXÀè^Àè‹Àè‘ÀèáÀé.Àé}ÀéƒÀéÔÀê"ÀêlÀêrÀê½ÀêÿÀëHÀëNÀë{ÀëÀëÑÀìÀìoÀìuÀìÆÀíÀí`ÀífÀí±ÀíôÀî=ÀîiÀîjÀî¬Àî²Àï Àï&Àï,Àï{Àï–Àï—ÀïáÀğ/Àğ5Àğ†ÀğÒÀğåÀğëÀñ9ÀñƒÀñÒÀò"ÀòmÀò€Àò†Àò”Àò¯ÀòïÀó)Àó1Àó;ÀóAÀó‚ÀóˆÀóäÀóúÀô ÀôÀôÀôsÀô£Àô©ÀôõÀõ@ÀõiÀõoÀõÆÀõÌÀõáÀõçÀõ÷ÀõıÀöFÀöÀöÄÀ÷À÷TÀ÷…À÷¡À÷¢À÷ÍÀ÷ÓÀø#Àø)ÀøxÀøÃÀùÀùZÀù›Àù¡ÀùµÀù»Àú	ÀúXÀú^ÀúÀúÊÀúĞÀûÀû'Àû-ÀûyÀûÄÀûíÀûóÀüVÀü\ÀüqÀü Àü¡ÀüŞÀüäÀı0Àı~ÀıÉÀıÙÀıßÀşÀş#ÀşmÀşsÀşƒÀş‰ÀşÅÀşİÀşŞÀÿ Àÿ&ÀÿwÀÿºÀÿÀÀ À MÀ SÀ ¡À §À ·À ½À ıÀÀÀGÀMÀ”ÀÙÀÀÀ7À=ÀMÀSÀ”À´ÀµÀÜÀâÀ ÀÀMÀÀ¹ÀÙÀÚÀ#ÀpÀvÀÇÀÀ&À,ÀzÀÄÀÀ^À­ÀÄÀÊÀØÀóÀ1ÀjÀrÀ|À‚ÀÎÀÀPÀvÀ|ÀØÀîÀôÀ	À	À	gÀ	—À	À	éÀ
+4À
+]À
+cÀ
+ºÀ
+ÀÀ
+ÕÀ
+ÛÀ
+ëÀ
+ñÀ:ÀƒÀ¸ÀúÀGÀxÀ”À•ÀÑÀ×À'ÀxÀÄÀÊÀÀÀYÀ_ÀoÀuÀ°ÀÈÀÉÀ
+ÀÀaÀ¤ÀªÀùÀ7À=ÀŒÀ’À¢À¨ÀçÀÀÀ1À7ÀƒÀÊÀïÀõÀ!À'À7À=À}ÀÀÀÈÀÎÀìÀòÀ9ÀyÀ¥ÀÅÀÆÀñÀ÷ÀGÀMÀœÀçÀ2À~À¿ÀÅÀÀÀ$À8À>ÀŒÀÛÀáÀ ÀMÀSÀÀªÀ°ÀüÀGÀpÀvÀÙÀßÀôÀ#À$ÀfÀlÀ¹ÀÅÀËÀÀ ÀmÀšÀ·À¸ÀÀOÀ^ÀwÀxÀ¦À¬ÀôÀ9ÀeÀkÀ™ÀºÀ»À ÀÀWÀxÀ~ÀÏÀÕÀÀjÀºÀÀÀ"ÀKÀaÀbÀ¡À§ÀøÀ À À XÀ „À ŠÀ ËÀ åÀ æÀ!6À!<À!vÀ!£À!©À!÷À"?À"ƒÀ"½À"ÃÀ#À#À# À#kÀ#“À#™À#åÀ$À$À$bÀ$•À$›À$ŞÀ$äÀ%%À%@À%AÀ%“À%®À%´À%ÄÀ%ÊÀ&À&5À&‘À&äÀ'9À'yÀ'ÁÀ(À(>À(ŠÀ(¼À)À)CÀ)À)ÂÀ*À*?À*aÀ*bÀ*±À*ÉÀ*ÏÀ*ßÀ*åÀ+8À+PÀ+¬À+ÿÀ,TÀ,”À,ÜÀ-À-YÀ-¤À-ÚÀ.+À.aÀ.®À.àÀ/+À/]À/À/‚À/ÍÀ/åÀ/ëÀ/ûÀ0À0TÀ0lÀ0ÈÀ1À1pÀ1°À1øÀ2;À2uÀ2ÀÀ2öÀ3BÀ3tÀ3ÁÀ3óÀ4>À4pÀ4™À4šÀ4çÀ4ÿÀ5À5À5À5sÀ5ÏÀ6"À6wÀ6·À6ÿÀ7BÀ7|À7ÇÀ7ıÀ8IÀ8{À8ÌÀ9À9MÀ9À9¤À9¥À9ñÀ:	À:À:À:%À:}À:ÙÀ;,À;À;ÁÀ<	À<LÀ<†À<ÑÀ=À=SÀ=…À=ÖÀ>À>YÀ>‹À>¯À>°À>ùÀ>ÿÀ?UÀ?tÀ?•À?³À?ÓÀ?óÀ?ùÀ@MÀ@À@ğÀA>ÀAœÀA¢ÀAîÀB2ÀBrÀB·ÀBÜÀBâÀC/ÀCLÀCRÀCÀCğÀD;ÀD~ÀD¼ÀDöÀDüÀECÀEÀE”ÀE¤ÀEªÀEäÀF*ÀF^ÀF¦ÀFéÀGÀGÀG|ÀG‚ÀGªÀGÀÀGÁÀGïÀGõÀHÀHÀH]ÀH‚ÀHƒÀHÎÀIÀIgÀImÀI†ÀI¨ÀI©ÀIëÀIñÀJ?ÀJ‹ÀJÒÀKÀK*ÀK0ÀK…ÀKÑÀKüÀL!ÀL"ÀL]ÀLcÀL»ÀLéÀLïÀM@ÀMoÀMuÀMÊÀMùÀMÿÀNLÀNsÀNyÀNĞÀOÀOÀO)ÀO/ÀO‡ÀO¢ÀOûÀPÀP;ÀP<ÀP€ÀPÌÀPùÀPÿÀQJÀQ–ÀQâÀR"ÀR(ÀRTÀRZÀRÀR¹ÀRïÀSÀSÀSVÀS¢ÀSïÀT7ÀTsÀTyÀT‡ÀT¤ÀTÇÀUÀU$ÀU.ÀUCÀUIÀU•ÀUãÀUşÀV1ÀV2ÀVÀV˜ÀVµÀVÇÀVİÀVğÀWÀW"ÀWEÀWlÀW€ÀW˜ÀW´ÀWÍÀWãÀWõÀXÀX5ÀXUÀXlÀXŠÀX¦ÀXÃÀXÖÀXíÀYÀY ÀYRÀY†ÀYÀY°ÀYØÀYğÀZÀZÀZGÀZcÀZÀZ—ÀZ«ÀZÃÀZßÀZûÀ[&À[;À[TÀ[qÀ[ƒÀ[™À[°À[ÇÀ[åÀ\À\*À\KÀ\kÀ\„À\—À\¸À\ÖÀ\÷À]À]AÀ]pÀ]wÀ]“À]²À]àÀ^À^0À^aÀ^ªÀ^óÀ_À_IÀ_}À_ºÀ_åÀ`À`2À`xÀ`¯À`òÀa;Àa~ÀaÄÀaæÀbÀbEÀbÀbÑÀc&ÀcZÀc‚Àc¿ÀcğÀdÀdFÀdzÀdºÀeÀe=ÀebÀe“ÀeÇÀfÀfYÀfÀfµÀfìÀgÀg?ÀgpÀg¡ÀgÕÀhÀhXÀh•ÀhÏÀhôÀiÀihÀi±ÀiåÀjÀjqÀjxÀj|Àj}ÀjÉÀkÀk"ÀkmÀk¬ÀkëÀl`Àl™ÀlÖÀlñÀmUÀm^ÀmdÀm¾ÀmâÀnÀn3ÀneÀn¯ÀnäÀo"ÀoQÀo•ÀoÍÀoÿÀp:ÀpÀpãÀqÀqJÀqÀq®ÀqãÀr$ÀrwÀr¬ÀríÀs@ÀsxÀsÀsÍÀsÿÀt1ÀtfÀt¡ÀtëÀu)ÀudÀuŠÀuÔÀv	ÀvDÀv—ÀvÀv¢Àv£Àv¯ÀvÒÀvôÀwÀwÀw9ÀwMÀwSÀwzÀw˜ÀwÀÀwàÀxÀx2ÀxlÀx¦ÀxÈÀxòÀyÀyPÀyvÀy”Ày¼ÀyôÀz"ÀzXÀz’ÀzÈÀ{ À{ À{HÀ{rÀ{¢À{âÀ|$À|HÀ|zÀ|¦À|ĞÀ}À}&À}PÀ}|À}¼À}æÀ~À~<À~fÀ~’À~ÒÀ~öÀ"ÀPÀrÀšÀÄÀîÀ€À€JÀ€„À€¶À€æÀÀ,ÀhÀ¢ÀÎÀşÀ‚<À‚@À‚AÀ‚MÀ‚bÀ‚€À‚ŒÀ‚À‚ªÀ‚»À‚ÕÀ‚ïÀƒÀƒÀƒ!Àƒ4ÀƒJÀƒZÀƒfÀƒwÀƒÀƒ¤Àƒ¼ÀƒÖÀƒîÀ„À„À„%À„7À„LÀ„iÀ„‡À„–À„¬À„¿À„ÍÀ„ŞÀ„ğÀ…À…À…+À…9À…KÀ…^À…{À…À…¤À…²À…ÄÀ…×À…ôÀ†À†À†*À†=À†RÀ†lÀ†‚À†—À†¥À†´À†ÏÀ†éÀ†üÀ‡À‡.À‡5À‡XÀ‡\À‡]À‡iÀ‡À‡¡À‡ÈÀ‡şÀˆ(Àˆ`Àˆ³ÀˆâÀ‰À‰dÀ‰™À‰ÀÀŠÀŠNÀŠŠÀŠÂÀŠúÀ‹&À‹^À‹™À‹İÀŒ7ÀŒ”ÀŒÅÀ
+ÀGÀ€ÀÈÀõÀ.ÀjÀÄÀıÀEÀrÀ«ÀçÀAÀqÀ­ÀìÀ‘À‘MÀ‘†À‘¿À‘ûÀ’=À’À’ÓÀ“À“BÀ“hÀ“¼À”À”IÀ”‹À”åÀ”ìÀ•%À•)À•+À•,À•eÀ•iÀ•¼À–À–EÀ–IÀ–WÀ–[À–­À–ÌÀ—"À—MÀ—•À—àÀ˜À˜#À˜2À˜MÀ˜pÀ˜ŒÀ˜¥À˜¿À˜ßÀ˜öÀ™À™)À™[À™À™¢À™ÊÀ™áÀ™÷ÀšÀš/ÀšZÀšvÀš’Àš½ÀšÚÀšìÀ›À›)À›HÀ›_À›vÀ›”À›´À›ÙÀ›úÀœÀœ3ÀœQÀœrÀœ”Àœ¸ÀœËÀœÚÀœóÀÀ:À^À…À§ÀĞÀõÀÀ>ÀlÀ›À»ÀâÀŸÀŸ(ÀŸLÀŸtÀŸ¢ÀŸÆÀŸîÀ À AÀ `À ‚À °À ÖÀ ùÀ¡À¡@À¡fÀ¡‘À¡¸À¡ŞÀ¡ıÀ¢(À¢LÀ¢sÀ¢ŠÀ¢”À¢µÀ¢æÀ£	À£2À£QÀ£~À££À£ÄÀ£ëÀ¤@À¤™À¤½À¤æÀ¥À¥1À¥TÀ¥À¥¶À¥ÙÀ¦À¦;À¦`À¦‚À¦¡À¦ØÀ¦ÿÀ§ À§AÀ§dÀ§‹À§¼À§åÀ¨À¨%À¨_À¨‚À¨©À¨¾À¨õÀ¨öÀ©À©?À©gÀ©ˆÀ©¦À©ÅÀ©êÀªÀª&ÀªCÀªyÀª±ÀªÈÀªõÀ«À«+À«LÀ«mÀ«À«¾À«ßÀ¬À¬1À¬GÀ¬bÀ¬À¬²À¬ÎÀ¬êÀ­À­2À­\À­‚À­§À­ÅÀ­çÀ®À®4À®5À®yÀ®À®ËÀ¯"À¯qÀ¯rÀ¯¾À¯ÄÀ°À°oÀ°–À°ÜÀ°İÀ±)À±/À±{À±ÓÀ²%À²&À²nÀ²tÀ²ÀÀ³À³pÀ³qÀ³´À³ºÀ´À´\À´¨À´©À´óÀ´ùÀµEÀµ¢À¶À¶À¶IÀ¶OÀ¶›À¶ôÀ·CÀ·DÀ·ˆÀ·À·ÚÀ¸1À¸€À¸À¸ÈÀ¸ÎÀ¹À¹tÀ¹ÆÀ¹ÇÀºÀºÀºhÀºÊÀºÿÀ»KÀ»LÀ»œÀ»¢À»îÀ¼QÀ¼ˆÀ¼ÖÀ¼×À½À½À½jÀ½¾À½şÀ½ÿÀ¾GÀ¾MÀ¾™À¾ôÀ¿XÀ¿YÀ¿À¿¤À¿ğÀÀHÀÀ”ÀÀ•ÀÀØÀÀŞÀÁ*ÀÁ€ÀÁÈÀÁÉÀÂÀÂÀÂ`ÀÂ¸ÀÃ
+ÀÃÀÃTÀÃZÀÃ¦ÀÄÀÄ\ÀÄ]ÀÄ¬ÀÄ²ÀÄşÀÅ`ÀÅÀÅÛÀÅÜÀÆ!ÀÆ'ÀÆsÀÆËÀÇÀÇÀÇgÀÇmÀÇ¹ÀÈÀÈoÀÈpÀÈ¿ÀÈÅÀÉÀÉsÀÉ¢ÀÉîÀÉïÀÊ5ÀÊ;ÀÊ‡ÀÊàÀË5ÀË6ÀËvÀË|ÀËÈÀÌÀÌXÀÌYÀÌœÀÌ¢ÀÌîÀÍDÀÍŒÀÍÀÍÙÀÍßÀÎ+ÀÎÀÎ¸ÀÏÀÏÀÏOÀÏUÀÏ¡ÀÏûÀĞTÀĞUÀĞ™ÀĞŸÀĞëÀÑBÀÑÀÑÀÑÒÀÑØÀÒ$ÀÒ{ÀÒÆÀÒÇÀÓÀÓÀÓ^ÀÓ¶ÀÔ
+ÀÔÀÔRÀÔXÀÔ¤ÀÔşÀÕXÀÕYÀÕ¥ÀÕ«ÀÕ÷ÀÖVÀÖÀÖÅÀÖÆÀ×À×À×`À×»ÀØÀØÀØ`ÀØfÀØ²ÀÙÀÙfÀÙgÀÙ§ÀÙ­ÀÙùÀÚLÀÚ‘ÀÚ’ÀÚŞÀÚäÀÛ0ÀÛÀÛğÀÛñÀÜ6ÀÜ<ÀÜˆÀÜàÀİ7Àİ8ÀİÀİ…ÀİÑÀŞ+ÀŞ‡ÀŞˆÀŞÇÀŞîÀŞıÀßÀß>ÀßoÀß’Àß»ÀßÚÀàÀà,ÀàMÀàtÀà«ÀàäÀàÿÀá(ÀáKÀájÀáÀá¸ÀáïÀâÀâ=ÀâtÀâ™Àâ²ÀâÑÀãÀã/ÀãPÀãqÀã”Àã»ÀãìÀäÀä<ÀäUÀä†Àä©ÀäĞÀäÙÀäÚÀå1Àå7ÀåzÀåªÀå°ÀåÓÀåÙÀåçÀæ0Àæ:ÀæwÀæ¶ÀæûÀçLÀçPÀçQÀç¡Àç³Àç¹ÀèÀèEÀègÀè‚Àè¥ÀèÁÀèÚÀèôÀéÀé+ÀéFÀé^ÀéÀéÄÀé×ÀéÿÀêÀê,ÀêHÀêdÀêÀê«ÀêÇÀêòÀëÀë!Àë7Àë^Àë}Àë”Àë«ÀëÉÀëéÀìÀì/ÀìOÀìhÀì†Àì§ÀìÉÀìĞÀìñÀí"ÀíkÀíŸÀíÜÀî
+ÀîMÀî„ÀîµÀîïÀïAÀï–Àï¾ÀïûÀğ)Àğ]Àğ‘ÀğÑÀñ#ÀñWÀñ—ÀñéÀò ÀòEÀòsÀòÅÀòÿÀó0ÀóaÀó•ÀóÏÀôÀôUÀôÀô´ÀôıÀõ1ÀõkÀõrÀõvÀõwÀõÆÀöÀö:Àö@Àö˜ÀöñÀö÷À÷KÀ÷›À÷×À÷ğÀøÀø	ÀøÀøPÀøšÀøÏÀùÀù<Àù€Àù¸ÀùêÀú%ÀúcÀú’ÀúÇÀûÀû[ÀûÀûÑÀü$Àü\Àü‹ÀüŞÀıÀıKÀı}Àı²ÀıíÀş7ÀşuÀş°ÀşÖÀÿÀÿFÀÿMÀÿQÀÿRÀÿ^Àÿ³Àÿ´ÀÿÀÀÿôÀ /À 3À 5À 6À oÀ sÀ ÆÀÀOÀSÀÀÕÀÙÀçÀëÀAÀlÀwÀ¬ÀüÀ1ÀTÀiÀ†ÀœÀµÀÉÀäÀûÀÀ(ÀeÀ¥À¿ÀØÀöÀ
+À À:ÀZÀpÀŠÀªÀÁÀÚÀîÀÀ&À;ÀPÀfÀ~À›À´ÀÌÀİÀÀÀ0ÀPÀVÀWÀÀ¬À­ÀëÀÀÀLÀRÀ™ÀŞÀ	
+À	*À	+À	zÀ	€À	ÏÀ
+À
+À
+WÀ
+À
+”À
+¤À
+ªÀ
+üÀÀÀUÀ[À ÀåÀÀÀTÀ¤ÀôÀÀÀUÀ€ÀÀŸÀõÀÀÀgÀmÀºÀúÀ ÀBÀ|À—À˜ÀÎÀíÀîÀ<ÀBÀ“ÀĞÀÖÀÀNÀTÀdÀjÀ¾ÀÚÀÛÀÀ"ÀRÀ‡ÀˆÀÊÀĞÀÀ9À:ÀˆÀ¤ÀªÀÃÀÙÀÚÀÀÀXÀÀãÀ#ÀhÀÀ“ÀáÀ0ÀLÀxÀyÀ»ÀÁÀÀHÀbÀcÀšÀ ÀáÀ!ÀMÀSÀ‰À£À¤ÀáÀçÀ.ÀsÀŸÀ¥ÀÑÀñÀòÀ/À5À|À¼ÀèÀîÀ$ÀDÀEÀÀ•À×ÀûÀÀPÀ›ÀæÀ2ÀsÀyÀÄÀĞÀÿÀ À=ÀCÀŠÀÊÀöÀüÀ(ÀHÀIÀ†ÀŒÀÓÀ À ?À EÀ {À ›À œÀ æÀ ìÀ!.À!RÀ!XÀ!§À!òÀ"=À"‰À"ÊÀ"ĞÀ#À#'À#VÀ#WÀ#•À#›À#ãÀ$(À$TÀ$ZÀ$ˆÀ$©À$ªÀ$ïÀ$õÀ%.À%LÀ%RÀ%˜À%ÙÀ&À&	À&2À&GÀ&HÀ&–À&œÀ&ÜÀ&âÀ'(À'iÀ'“À'­À'®À'øÀ(À(À(hÀ(“À(”À(äÀ)À)À)_À)eÀ)«À)ìÀ*À*1À*2À*zÀ*µÀ*»À*şÀ+À+JÀ+‹À+µÀ+»À,À,&À,'À,yÀ,”À,šÀ,ªÀ,°À-À-À-wÀ-ÊÀ.À._À.§À.êÀ/$À/pÀ/¢À/óÀ0)À0vÀ0¨À0óÀ1%À1GÀ1HÀ1—À1¯À1µÀ1ÅÀ1ËÀ2À26À2’À2åÀ3:À3zÀ3ÂÀ4À4?À4ŠÀ4ÀÀ5À5GÀ5”À5ÆÀ6À6CÀ6gÀ6hÀ6³À6ËÀ6ÑÀ6áÀ6çÀ7:À7RÀ7®À8À8VÀ8–À8ŞÀ9!À9[À9¦À9ÜÀ:(À:ZÀ:§À:ÙÀ;$À;VÀ;À;€À;ÍÀ;åÀ;ëÀ;ûÀ<À<YÀ<µÀ=À=]À=À=åÀ>(À>bÀ>­À>ãÀ?/À?aÀ?²À?èÀ@3À@eÀ@ŠÀ@‹À@×À@ïÀ@õÀAÀAÀAcÀA¿ÀBÀBgÀB§ÀBïÀC2ÀClÀC·ÀCíÀD9ÀDkÀD¼ÀDòÀE?ÀEqÀE•ÀE–ÀEßÀEåÀF4ÀF€ÀF–ÀFœÀFèÀG,ÀGlÀG±ÀGÖÀGÜÀH)ÀHFÀHLÀH˜ÀHêÀI5ÀIxÀI¶ÀIğÀIöÀJ=ÀJˆÀJÀJÀJ¤ÀJŞÀK$ÀKXÀK ÀKãÀL ÀLÀLLÀLœÀLåÀMÀMÀMIÀMOÀMÀMéÀN0ÀN{ÀNˆÀNÀNÓÀNşÀOÀOÀOÀOhÀO‚ÀO§ÀO¨ÀOãÀOéÀPAÀPoÀPuÀPÆÀPõÀPûÀQPÀQÀQ…ÀQÒÀQùÀQÿÀR5ÀR;ÀRKÀRQÀR©ÀRÄÀSÀS.ÀSTÀSUÀS–ÀSÉÀSÊÀTÀT,ÀTRÀTmÀTÀT¬ÀTÅÀTßÀTÿÀUÀU1ÀUIÀU{ÀU¯ÀUÂÀUêÀVÀVÀV3ÀVOÀVzÀV–ÀV²ÀVİÀVúÀWÀW"ÀWIÀWhÀWÀW–ÀW´ÀWÔÀWùÀXÀX:ÀXSÀXqÀX’ÀX´ÀXãÀXêÀYÀY@ÀY‰ÀY½ÀYúÀZ(ÀZkÀZ¢ÀZÓÀ[À[_À[´À[ÜÀ\À\GÀ\{À\¯À\ïÀ]AÀ]uÀ]µÀ^À^>À^cÀ^‘À^ãÀ_À_NÀ_À_³À_íÀ`6À`sÀ`­À`ÒÀaÀaOÀa‰ÀaÛÀaâÀaæÀaçÀb:ÀbÀb¶Àb¼ÀbÿÀcFÀcwÀc}ÀcÉÀdÀd/ÀdsÀdŒÀdŸÀd¥ÀdºÀdìÀe6ÀekÀe©ÀeØÀfÀfTÀf†ÀfÁÀfÿÀg.ÀgcÀg¤Àg÷Àh,ÀhmÀhÀÀhøÀi'ÀizÀiµÀiçÀjÀjNÀj‰ÀjÓÀkÀkLÀkrÀk§ÀkâÀl5Àl<Àl@ÀlAÀlMÀlpÀl€Àl˜Àl©Àl½ÀlÌÀlŞÀlîÀmÀmÀm8ÀmEÀmYÀmjÀmyÀmŠÀmŸÀmºÀmËÀmàÀmñÀnÀn"Àn0ÀnAÀn^ÀnsÀn…Àn—ÀnªÀn¿ÀnÙÀnïÀoÀoÀo,Ào?ÀoWÀolÀo‰ÀoÀo•Ào–Ào¢ÀoÅÀoçÀoúÀp Àp,Àp@ÀpFÀpvÀp ÀpÚÀqÀq8Àq`Àq–ÀqÀÀqğÀrÀrFÀrrÀršÀrÆÀrúÀs:ÀsfÀsšÀsÚÀtÀtHÀtŠÀt¬ÀtÔÀuÀuDÀunÀu˜ÀuÄÀuôÀv.Àv`ÀvÀv²ÀvàÀwÀwFÀwvÀw´Àw¸Àw¹ÀwÅÀx
+Àx5ÀxjÀx~Àx¤ÀxºÀxÎÀxıÀyÀyÀy!ÀyGÀyeÀyÀy¸ÀyÁÀyÈÀyÜÀzÀzÀz.Àz^ÀzgÀznÀz‚ÀzâÀzéÀzıÀ{aÀ{hÀ{|À{¡À{½À{×À|À|À|À|0À|ŠÀ|‘À|¥À|ËÀ|áÀ|õÀ}$À}-À}4À}HÀ}¥À}¬À}ÀÀ}òÀ~À~2À~lÀ~uÀ~|À~À~ÃÀ~åÀÀ@ÀIÀPÀdÀ½ÀÄÀØÀ€À€!À€9À€lÀ€uÀ€|À€À€¿À€àÀ€ÿÀ9ÀBÀIÀ]ÀÂÀÉÀİÀ‚=À‚DÀ‚XÀ‚zÀ‚•À‚®À‚âÀ‚ëÀ‚òÀƒÀƒ1ÀƒRÀƒqÀƒ«Àƒ´Àƒ»ÀƒÏÀƒõÀ„À„!À„QÀ„ZÀ„aÀ„uÀ„—À„²À„ËÀ„ÿÀ…À…À…#À…NÀ…oÀ…À…ÈÀ…ÑÀ…ØÀ…ìÀ†À†)À†>À†nÀ†wÀ†~À†’À†¸À†ĞÀ†æÀ‡À‡ À‡'À‡‹À‡ìÀˆ Àˆ'ÀˆHÀˆgÀˆ¡ÀˆªÀˆ±ÀˆÅÀˆìÀ‰À‰À‰NÀ‰WÀ‰^À‰ÂÀŠ&ÀŠ:ÀŠbÀŠyÀŠÀŠ¾ÀŠÇÀŠÎÀŠâÀ‹
+À‹#À‹:À‹qÀ‹zÀ‹À‹•À‹½À‹ÛÀ‹÷ÀŒ.ÀŒ7ÀŒ>ÀŒRÀŒzÀŒ”ÀŒ¬ÀŒßÀŒèÀŒïÀÀ+ÀDÀ[ÀÀ–ÀÀ±ÀÀÀ)ÀJÀhÀ„À»ÀÄÀËÀßÀ
+À!À6ÀfÀoÀvÀŠÀ´ÀÍÀäÀÀÀ&À*À,À-ÀpÀ«À¬ÀÊÀËÀ×À‘2À‘cÀ‘£À‘©À‘ãÀ‘éÀ‘êÀ‘öÀ’RÀ’ƒÀ’ÃÀ’ÉÀ“À“	À“
+À“À“zÀ“«À“ëÀ“ñÀ”À”cÀ”iÀ”™À”ßÀ”åÀ•À•%À•&À•2À•À•ÂÀ•óÀ–DÀ–JÀ–KÀ–›À–¡À–¢À–®À—
+À—=À—nÀ—¿À—ÅÀ˜À˜#À˜$À˜0À˜ƒÀ˜ŞÀ™%À™mÀ™µÀ™şÀšÀšÀšÀšÀškÀšÅÀšóÀšùÀ›)À›]À›cÀ›•À›¾À›èÀ›ïÀ›õÀ›öÀœÀœ[ÀœµÀœãÀœéÀÀMÀSÀ…À®ÀØÀßÀåÀæÀòÀKÀ¥ÀÓÀÙÀŸÀŸ9ÀŸ?ÀŸoÀŸ£ÀŸ©ÀŸÛÀ À .À 5À ;À =   €×/// @docImport 'package:flutter/widgets.dart';
+///
+/// @docImport 'dropdown.dart';
+/// @docImport 'ink_well.dart';
+/// @docImport 'tabs.dart';
+/// @docImport 'text_field.dart';
+/// @docImport 'text_form_field.dart';q‡  ­°  İ  ‚  ‚0  ‚X  ‚t  ‚  ‚¦  ‚¿  ‚à  ‚ü  ƒ  ƒ2  ƒL  ƒa   ƒ|   ŠŠŠ ŠÆŠ¼ŠµŠ¼    Š$Š$Š0    ŠÍŠÍŠØ   ŒÎŒÏŒÎŒÎ€œC    ŠMŠMŠU  ŠCŠCnŠG    ŠøŠøŠÿ  ŠíŠípŠñ    ‹ß‹ß‹æ ‹a‹b‹a‹ai‹Ü   nonn8  ‰á‰áƒÇ‰ç    #      %%+   22	8  ,         __f BCBBZZ  ÛÛ€Ãá   % 8    	  ??N   [[i   ~~Œ   ˜˜¦   ¸¸Æ   ÏÏİ   ğğş      //=  %%.    oW'o  š‚š  ¼¤$¼  âÌâ  ıé!ı  ‘‘‘  ‘8‘' ‘8  ‘c‘K&‘c    ‘v‘va‘€     ‘ò‘ò‘ù   ’’	’ ‘Û‘Ü‘Û‘Ûƒ6‘ì    •4•4•H ••••e•&   –~––~–~8–‘  ññ‡Ç÷   —ò ˜      ˜	˜	˜   ˜#˜#˜1   ˜:˜:˜H   ˜Z˜Z˜h   ˜w˜w˜…   ˜•˜•˜£  —ì—ì€È    ˜Ê˜¸˜Ê  ˜ê˜Ô˜ê  ™	˜ñ$™	  ™%™™%  ™>™2™>  ™W™L™W     ™f™g™f™fK™ˆ  —º—ºù—À   š;šCšTšDšPšRš)šBš)  šsšZ$šs  š›š‚.š›  šÉš´%šÉ  šôšİšô  ›šÿ$›  ›7›' ›7     ›L›M›L›Lƒ›]   hihh€´y    ŸAŸAŸR Ÿ Ÿ!Ÿ Ÿ ‚ÜŸ1    ¢¢¢& ¢ ¢¢ ¢ ‚M¢  ™µ™µŠš™»   ¥8 ¥D    	  ¥K¥K¥P   ¥_¥_¥d   ¥p¥p¥u   ¥…¥…¥Š   ¥›¥›¥    ¥´¥´
+¥¹   ¥Ä¥Ä¥É   ¥Ø¥Ø¥İ   ¥í¥í¥ò  ¥2¥2€Ô   	 ¦¦
+¦  ¦6¦(¦6  ¦N¦@¦N  ¦m¦\¦m  ¦‡¦|¦‡  ¦§¦™¦§  ¦¾¦°¦¾  ¦Ü¦Ë¦Ü  ¦õ¦ê¦õ     §§§§C§%  ¥¥‚H¥
+   ¨N¨V¨W¨]¨^¨F¨2-¨F  ¨}¨d$¨}  ¨”¨Œ¨”  ¨§¨Ÿ¨§    ¨²¨²J¨»    ¨ÿ¨ÿG©    ©J©K©J©JN©[   ªœªªœªœPª­    ªğªğbªõ    «w«w«„ «V«W«V«V„á«g    °;°;‚!°B    ²`²`„©²g    ·&·&·3 ····„)·   §N§N“ê§T   ¿
+¿ ¿"      ¿#¿#¿( ¿.¿4¿L¿@¿8¿5¿;¿<¿F¿C¿I¿¿J¿!   ¿›¿¿› À @½À @ÓÀ @ÔÀ @ÕÀ @ÚÀ @ÖÀ @×À @µ¿¢9À @µ€ä/// Align the floating label on the leading edge of the [InputDecorator].
+///
+/// For left-to-right text ([TextDirection.ltr]), this is the left edge.
+///
+/// For right-to-left text ([TextDirection.rtl]), this is the right edge.À ASÀ AiÀ AjÀ AkÀ AoÀ AlÀ AJÀ @à€À AJC/// Aligns the floating label to the center of an [InputDecorator].  À AuÀ AvÀ AuÀ Au,À A‰     À AÂÀ AÂÀ AÉ À A¥À A¦À A¥À A¥€ïÀ A¿    À B±À B±À B¸  À B˜À B˜€äÀ B¦   À C€À CÀ C€À C€0À C“ ¾Ø¾Ù½x½x†:¾é_/// Defines **where** the floating label should be displayed within an
+/// [InputDecorator].
+///
+/// See also:
+///
+///  * [InputDecoration.floatingLabelAlignment] which defines the alignment for
+///    [InputDecoration.label] or [InputDecoration.labelText].
+///  * [FloatingLabelBehavior] which defines **how** the floating label should
+///    behave.  À Dã À Dî      À DõÀ DõÀ E   À EÀ EÀ E%   À E6À E6!À ED   À E]À E]#À Ek   À E†À E†$À E”   À E°À E°À E¾   À EÊÀ EÊÀ EØ   À EçÀ Eç À Eõ   À FÀ FÀ F   À F(À F(À F6   À FCÀ FCÀ FQ   À FdÀ FdÀ Fr   À F€À F€À F   À F¤À F¤À F²   À FÉÀ FÉ	À FÎ   À FØÀ FØ
+À Fİ   À FèÀ Fè
+À Fí   À FøÀ Fø	À Fı   À GÀ GÀ G   À GÀ GÀ G   À G)À G)À G.   À G>À G>À GC   À GSÀ GSÀ GX   À GiÀ GiÀ Gn   À G{À G{À G€   À GÀ GÀ G”  À DİÀ Dİ‚Ó    À GĞÀ G´*À GĞ  À GíÀ GâÀ Gí  À H	À Gü À H	  À H-À H "À H-  À HcÀ HF3À Hc  À HÀ H}À H  À H¯À H™À H¯  À HÇÀ H¼À HÇ  À HéÀ HİÀ Hé  À HÿÀ HôÀ Hÿ  À IÀ I
+!À I  À I<À I/À I<  À ISÀ IHÀ IS  À IrÀ IgÀ Ir  À I•À I‡À I•  À I«À IÀ I«  À IÂÀ I´À IÂ  À IÙÀ IËÀ IÙ  À IïÀ IáÀ Iï  À JÀ IùÀ J  À JÀ JÀ J  À J;À J-À J;  À JWÀ JIÀ JW  À JtÀ JfÀ Jt  À JÀ JÀ J  À J·À Jš2À J·   À PÀ P À PÀ PÓÀ P3     À JîÀ JîÀ Jõ À JÑÀ JÒÀ JÑÀ JÑ…JÀ Jë À D¼À D½À D¼À D¼8À DÍ   À Rê À S      À SÀ SÀ S   À S,À S,À S:   À SHÀ SHÀ SV   À SkÀ Sk À Sy   À S‘À S‘À SŸ  À RäÀ Rä€Æ    À SÃÀ S®%À SÃ  À SäÀ S×À Sä  À SıÀ SğÀ Sı  À T+À T-À T+  À TLÀ TAÀ TL     À RÂÀ RÂ‘À RÈ   À U À U!      À U(À U(À U6   À UGÀ UGÀ UU   À UiÀ UiÀ Uw   À UŠÀ UŠÀ U˜   À U¨À U¨À U¶   À UÄÀ UÄÀ UÒ   À UâÀ UâÀ Uç  À UÀ U€ğ    À [ÑÀ [ÅÀ [Ñ  À \²À \¤À \²  À ]À ]À ]  À _6À _#%À _6  À `çÀ `âÀ `ç À a³À a¨À a£À a¨ À bqÀ bdÀ b_À bd  À ·À ¶üÀ ·    À V†À V†6À V‘    À V¿À V¿5À VÊ    À V÷À V÷5À W    À W0À W0:À W?    À WmÀ Wm<À W|    À W¬À W¬<À W»    À WëÀ Wë:À Wú    À X(À X(>À X7    À XiÀ Xi>À Xx    À XªÀ XªFÀ X¹    À XóÀ XóFÀ Y    À Y<À Y<HÀ YJ    À Y‡À Y‡@À Y–    À YÊÀ YÊDÀ YÙ   À ZEÀ ZFÀ ZEÀ ZEOÀ Zi    À [˜À [˜*À [¨    À \oÀ \o2À \    À ]^À ]^/À ]o    À ^DÀ ^D~À ^Z    À ^ÅÀ ^Å[À ^Û    À `¾À `¾!À `Ç    À aƒÀ aƒÀ aŒ    À b;À b;!À bD    À c[À c[cÀ cd    À cÂÀ cÂIÀ cÍ    À j±À j±FÀ jË    À jûÀ jûUÀ k    À [ïÀ [ïÀ [û  À [àÀ [à€‹À [ä    À \ÖÀ \ÖÀ \ä  À \ÄÀ \Ä€–À \È    À ]¿À ]¿À ]Ì  À ]®À ]®€’À ]²    À _bÀ _bÀ _u  À _LÀ _LnÀ _P    À aÀ a
+À a  À `õÀ `õ€ŠÀ `ù    À aÈÀ aÈ
+À aÍ  À a¼À a¼{À aÀ    À bˆÀ bˆ
+À b  À bzÀ bz€À b~    À d:À d:À dN À dÀ dÀ dÀ dƒ À d     À g+À g+À g6   À g;À g;À gB  À gÀ giÀ g!    À g—À g—À g¢   À g§À g§À g®  À gÀ giÀ g    À hÀ hÀ h   À hÀ hÀ h  À gëÀ gëiÀ gù    À hlÀ hlÀ hw  À hWÀ hW?À hc    À h´À h´À h¾   À hÃÀ hÃÀ hÒ  À h™À h™€ÁÀ h§    À i|À i|À i†   À i‹À i‹À iš  À i^À i^€ôÀ il    À jzÀ jzÀ j„  À jVÀ jVWÀ jk    À k‹À k‹#À k£   À k´À k´"À kË   À kÜÀ kÜ)À kú  À kTÀ kT‡À ki    À sùÀ sùÀ t   À tÀ t"À t2   À tCÀ tC)À ta  À sÔÀ sÔ©ƒÀ sì    À ŸgÀ ŸgÀ Ÿn   À ŸyÀ ŸyÀ Ÿ€   À ŸŒÀ ŸŒ
+À Ÿ“   À ŸœÀ Ÿœ#À Ÿ®  À ŸBÀ ŸBÇÀ ŸP    À ¡9À ¡9À ¡@ À ¡À ¡À ¡À ¡ƒÀ ¡     À ¤RÀ ¤RÀ ¤Y À ¤&À ¤'À ¤&À ¤&ƒÀ ¤9    À §RÀ §RÀ §Y   À §`À §`À §q  À §?À §?±À §F    À ©!À ©!À ©( À ¨ôÀ ¨õÀ ¨ôÀ ¨ôŒGÀ ©    À µlÀ µlÀ µs À µ?À µ@À µ?À µ?iÀ µR    À µßÀ µßÀ µì À µ¬À µ­À µ¬À µ¬"À µ¿    À ·@À ·@$À ·Y   À ·fÀ ·fÀ ·s À ·À ·À ·À ·ƒDÀ ·-    À ºƒÀ ºƒÀ º’ À ºaÀ ºbÀ ºaÀ ºaÀ ºr   À »~À »À »~À »~ŸcÀ »    À ÚöÀ ÚöÀ Û   À ÛÀ ÛÀ Û  À ÚåÀ ÚåfÀ Úê    À ÛfÀ ÛfÀ Ûv   À ÛÀ ÛÀ Û† À ÛOÀ ÛPÀ ÛOÀ ÛOŒ?À Û`    À ç·À ç·À çÄ   À çËÀ çËÀ çÓ À ç’À ç“À ç’À ç’wÀ ç£    À é*À é*À é1 À éÀ éÀ éÀ é6À é    À éhÀ éhÀ éy   À é‚À é‚À é’ À éGÀ éHÀ éGÀ éG„YÀ éX    À íñÀ íñ)À î  À í¤À í¤ƒÈÀ íÇ    À ñ À ñ À ñ· À ñpÀ ñqÀ ñpÀ ñp€£À ñ  À T›À T›À zÀ T¡   À òz À ò„      À ò‹À ò‹À ò™   À ò°À ò°À ò¾   À òÎÀ òÎÀ òÜ   À òïÀ òïÀ òı   À óÀ óÀ ó   À ó,À ó,À ó:  À òtÀ òt€Ô    À ó^À óLÀ ó^  À ó€À ól!À ó€  À ó¤À ó‘À ó¤  À óÍÀ ó´*À óÍ  À óíÀ óâÀ óí  À ôÀ óúÀ ô   À ôÀ ôÀ ôÀ ôJÀ ô;     À ô€À ô€À ô À ô_À ô`À ô_À ô_‚¥À ôs    À ÷9À ÷9À ÷F À ÷À ÷	À ÷À ÷fÀ ÷&    À ø–À ø–À ø£   À ø¬À ø¬À ø¾ À ørÀ øsÀ ørÀ ørAÀ øƒ  À òÀ ò‡À ò   À ùê À ùô      À ùûÀ ùûÀ ú	   À úÀ ú	À ú#   À ú-À ú-
+À ú2   À ú=À ú=
+À úB   À úMÀ úMÀ úR   À úhÀ úhÀ úv  À ùäÀ ùä€¥    À ú˜À úÀ ú˜  À ú¹À ú«À ú¹  À úÒÀ úÁÀ úÒ  À úéÀ úÛÀ úé  À û
+À úò(À û
+  À û1À ûÀ û1      À û[À û[À ûh À ûBÀ ûCÀ ûBÀ ûB‚-À ûU  À ù·À ù·ƒºÀ ù½   Àg Àu    
+  À|À|	À‚   À‹À‹À™   À©À©À®   À½À½ÀÂ   ÀÑÀÑÀÖ   ÀíÀíÀò   À	À	À   À&À&À+   À@À@ÀE   ÀZÀZ
+À_ ÀşÀÀ5ÀOÀ À Ë €¶/// Creates a widget that displays a border, labels, and icons,
+/// for a [TextField].
+///
+/// The [isFocused], [isHovering], [expands], and [isEmpty] arguments must not
+/// be null. 	 ÀPÀo€ëÀP€Â/// The text and styles to use when decorating the child.
+///
+/// Null [InputDecoration] properties are initialized with the corresponding
+/// values from the ambient [InputDecorationThemeData]. ÀõÀ_ŸÀõt/// The style on which to base the label, hint, counter, and error styles
+/// if the [decoration] does not provide explicit styles.
+///
+/// If null, [baseStyle] defaults to the `titleMedium` style from the
+/// current [Theme], see [ThemeData.textTheme].
+///
+/// The [TextStyle.textBaseline] of the [baseStyle] is used to determine
+/// the baseline used for text alignment. ÀYÀ_ÀYB/// How the text in the decoration should be aligned horizontally. À½ÀggÀ½:/// {@macro cupertino_ui.InputDecorator.textAlignVertical} ÀSÀÓ‰ÀS\/// Whether the input field has focus.
+///
+/// Determines the position of the label text and the color and weight of the
+/// border.
+///
+/// Defaults to false.
+///
+/// See also:
+///
+///  * [InputDecoration.hoverColor], which is also blended into the focus
+///    color and fill color when the [isHovering] is true to produce the final
+///    color. À	—Àa@À	—/// Whether the input field is being hovered over by a mouse pointer.
+///
+/// Determines the container fill color, which is a blend of
+/// [InputDecoration.hoverColor] with [InputDecoration.fillColor] when
+/// true, and [InputDecoration.fillColor] when not.
+///
+/// Defaults to false. ÀªÀ	¦‚Àªâ/// If true, the height of the input field will be as large as possible.
+///
+/// If wrapped in a widget that constrains its child's height, like Expanded
+/// or SizedBox, the input field will only be affected if [expands] is set to
+/// true.
+///
+/// See [TextField.minLines] and [TextField.maxLines] for related ways to
+/// affect the height of an input. When [expands] is true, both must be null
+/// in order to avoid ambiguity in determining the height.
+///
+/// Defaults to false. ÀjÀ¶€»Àj€œ/// Whether the input field is empty.
+///
+/// Determines the position of the label text and whether to display the hint
+/// text.
+///
+/// Defaults to false. ÀıÀv€ŒÀır/// The widget below this widget in the tree.
+///
+/// Typically an [EditableText], [DropdownButton], or [InkWell].   ÀÀÀÄ€«/// Whether the label needs to get out of the way of the input, either by
+/// floating or disappearing.
+///
+/// Will withdraw when not empty or when focused while enabled.   ÀÀÀÀJÀ0    ÀÀÀ  À\À\‚KÀÿ‚/// The RenderBox that defines this decorator's "container". That's the
+/// area which is filled if [InputDecoration.filled] is true. It's the area
+/// adjacent to [InputDecoration.icon] and above the widgets that contain
+/// [InputDecoration.helperText], [InputDecoration.errorText], and
+/// [InputDecoration.counterText].
+///
+/// [TextField] renders ink splashes within the container.   ÀĞÀĞ&Àì À«À¬À«À«‚À¼  À ısÀ ıs•MÀvƒü/// Defines the appearance of a Material Design text field.
+///
+/// [InputDecorator] displays the visual elements of a Material Design text
+/// field around its input [child]. The visual elements themselves are defined
+/// by an [InputDecoration] object and their layout and appearance depend
+/// on the `baseStyle`, `textAlign`, `isFocused`, and `isEmpty` parameters.
+///
+/// [TextField] uses this widget to decorate its [EditableText] child.
+///
+/// [InputDecorator] can be used to create widgets that look and behave like a
+/// [TextField] but support other kinds of input.
+///
+/// Requires one of its ancestors to be a [Material] widget. The [child] widget,
+/// as well as the decorative widgets specified in [decoration], must have
+/// non-negative baselines.
+///
+/// See also:
+///
+///  * [TextField], which uses an [InputDecorator] to display a border,
+///    labels, and icons, around its [EditableText] child.
+///  * [Decoration] and [DecoratedBox], for drawing arbitrary decorations
+///    around other widgets.   À<À7À<  ÀsÀX2Às  À­À6À­ ÀëÀúÀûÀŞÀÈ4ÀŞ À“À¡ÀËÀ§À®À²À´À¼À½ÀÅÀÆÀwÀ]oÀw ÀÀÀ0ÀÀÀÀÀ%À&À.À/ÀêÀĞaÀê ÀkÀyÀ£ÀÀ†ÀŠÀŒÀ”À•ÀÀÀOÀ5oÀO ÀÙÀåÀÀæÀÂÀ¨\ÀÂ À=ÀIÀtÀOÀ"ÀmÀ" ÀªÀ¶ÀÔÀ·À“Ày\À“ ÀÀÀEÀ ÀóÀÙmÀó  ÀëÀÚ%Àë  À=À<ÿ!À=    ÀÀ€ƒÀ    ÀŠÀŠ-À™    ÀºÀº'ÀÃ    ÀäÀäOÀí    À6À6?À?    ÀxÀx#À    ÀÀpÀ§    ÀÀ€ŒÀ    À,À,}À,%    À,İÀ,İFÀ,æ    À6ŞÀ6Ş€áÀ6ó    ÀKÀLÀKÀKâÀ\   À1À2À1À1HÀB   À}À~À}À}€æÀ    ÀgÀgoÀl    ÀÃÀÃÀÒ À¢À£À¢À¢ƒZÀ³    À"À"À")  À" À" ‚úÀ"    À%À%À%   À%'À%'!À%@  À$şÀ$ş—À%    À&®À&®À&¸  À&™À&™€ãÀ&Ÿ    À'”À'”À'   À'©À'©!À'Â  À'€À'€€éÀ'†    À(ŒÀ(Œ#À(    À(µÀ(µ!À(Î  À(mÀ(m`À(s    À)ğÀ)ğ#À*   À*À*!À*2  À)ÑÀ)Ñ`À)×    À-ÍÀ-ÍÀ-×   À-âÀ-â!À-û  À-®À-®ÁÀ-¸    À0À0À0!   À0,À0,!À0E  À/ùÀ/ùõÀ0    À2À2À2   À2(À2(!À2A  À1òÀ1òƒÀ1ü    À5À5À5%   À50À50!À5I  À5À5À5    À6 À6 À6*   À65À65!À6N  À6À6€ÓÀ6    À7áÀ7áÀ7ë   À7öÀ7ö!À8  À7ÃÀ7Ã…8À7Ï    À=EÀ=EÀ=L   À=SÀ=SÀ=e  À=%À=%GÀ=4    À>À>À>–   À>¤À>¤À>±  À>pÀ>p€¢À>~    À?/À?/À?< À?À?À?À?¿¬À?)  ÀÂÀÂÀ lÀÈ   À’V À’e    <  À’lÀ’l	À’q   À’{À’{À’€   À’À’
+À’”   À’ŸÀ’ŸÀ’¤   À’³À’³À’¸   À’ÈÀ’ÈÀ’Í   À’åÀ’åÀ’ê   À“À“À“   À“À“À“   À“(À“(À“-   À“>À“>À“C   À“WÀ“WÀ“\   À“jÀ“j	À“o   À“yÀ“yÀ“~   À“À“À“’   À“©À“©À“®   À“ÀÀ“ÀÀ“Å   À“ÛÀ“Û€ÕÀ”—   À”¶À”¶À”»   À”ØÀ”ØÀ”İ   À”üÀ”ü
+À•   À•À•À•   À• À• À•%   À•5À•5À•:   À•MÀ•MÀ•R   À•mÀ•mÀ•r   À•À•À•“   À•¤À•¤À•©   À•¶À•¶À•»   À•ÏÀ•ÏÀ•Ô   À•äÀ•äÀ•é   À–À–À–	   À–À–À–   À–*À–*À–/   À–@À–@À–E   À–ZÀ–ZÀ–_   À–oÀ–oÀ–t   À–€À–€À–…   À–•À–•À–š   À–«À–«À–°   À–ÅÀ–ÅÀ–Ê   À–åÀ–åÀ–ê   À–÷À–÷À–ü   À—À—À—   À—$À—$À—)   À—5À—5À—:   À—IÀ—IÀ—N   À—^À—^À—c   À—sÀ—sÀ—x   À—‰À—‰À—   À—¡À—¡À—¦   À—¾À—¾À—Ã   À—×À—×À—Ü   À—ïÀ—ïÀ—ô   À˜ À˜ À˜   À˜À˜À˜   À˜7À˜7À˜<   À˜TÀ˜TÀ˜Y   À˜jÀ˜jÀ˜o   À˜‚À˜‚À˜‡ bÀ“ÛÀ“ÜÀ“æÀ”ŒÀ“îÀ”À”RÀ”¬À”ÎÀ”ñÀ˜À˜¥À˜«À˜ÛÀ™%À˜¶À˜·À˜ÚÀ˜ÆÀ˜¾À˜¸À˜ÁÀ˜ÓÀ˜ÉÀ˜ÖÀ˜æÀ™/À™5À™`À™¨À™MÀ™EÀ™@À™HÀ™YÀ™PÀ™\À™kÀ™²À™¸À™êÀš6À™ÃÀ™ÄÀ™éÀ™ÔÀ™ÌÀ™ÅÀ™ÏÀ™âÀ™×À™åÀ™õÀš@ÀšFÀšxÀšÄÀšQÀšRÀšwÀšbÀšZÀšSÀš]ÀšpÀšeÀšsÀšƒÀšÎÀšÔÀ›À›RÀšßÀšàÀ›ÀšğÀšèÀšáÀšëÀšşÀšóÀ›À›À›\À›bÀ›’À›ÜÀ›mÀ›nÀ›‘À›}À›uÀ›oÀ›xÀ›ŠÀ›€À›À›À2À2‹¬ ‚/// Creates a bundle of the border, labels, icons, and styles used to
+/// decorate a Material Design text field.
+///
+/// Unless specified by the ambient [InputDecorationThemeData], [InputDecorator]
+/// defaults [isDense] to false and [filled] to false. The default border is
+/// an instance of [UnderlineInputBorder]. If [border] is [InputBorder.none]
+/// then no border is drawn.
+///
+/// Only one of [prefix] and [prefixText] can be specified.
+///
+/// Similarly, only one of [suffix] and [suffixText] can be specified.  ÀrÀÀ‹      À’À’À    À®À®€ÇÀ`   À{À{€ÉÀŸ.   ÀŸJÀŸJÀŸO   ÀŸ^ÀŸ^	ÀŸc   ÀŸmÀŸmÀŸr   ÀŸ‰ÀŸ‰ÀŸ   ÀŸ ÀŸ ÀŸ¥   ÀŸ»ÀŸ»€ÕÀ w   À –À –À ›   À ¸À ¸À ½   À ÜÀ ÜÀ á   À õÀ õÀ ú   À¡	À¡	À¡   À¡À¡À¡#   À¡3À¡3À¡8   À¡WÀ¡WÀ¡\   À¡pÀ¡pÀ¡u €¡À®À¯À¹ÀCÀÁÀ	À{À|À†ÀŸÀÀÖÀŸ»ÀŸ¼ÀŸÆÀ lÀŸÎÀŸõÀ 2À ŒÀ ®À ÑÀ êÀ¡AÀ¡LÀ¡MÀ¡fÀ¡‰À¡À¡À¡À¡§À¡©À¡¶À¡¼À¡¾À¡ËÀ¡ÕÀ¡×À¡äÀ¡ïÀ¡ñÀ¡şÀ¢À¢À¢ À¢3À¢5À¢BÀ¢IÀ¢KÀ¢XÀ¢cÀ¢eÀ¢rÀ¢~À¢€À¢À¢œÀ¢À¢«À¢±À¢³À¢ÀÀ¢ÊÀ¢ÌÀ¢ÙÀ¢äÀ¢æÀ¢óÀ£À£À£À£À£À£(À£7À£9À£CÀ£DÀ£QÀ£]À£_À£lÀ£wÀ£yÀ£†À£À£À£œÀ£§À£©À£¶À£ÂÀ£ÄÀ£ÑÀ£áÀ£ãÀ£ğÀ¤À¤À¤À¤À¤À¤+À¤6À¤8À¤EÀ¤PÀ¤RÀ¤_À¤kÀ¤mÀ¤zÀ¤ŠÀ¤ŒÀ¤™À¤¯À¤±À¤¾À¤ÆÀ¤ÈÀ¤ÕÀ¤áÀ¤ãÀ¤ğÀ¤ıÀ¤ÿÀ¥À¥À¥À¥'À¥5À¥7À¥DÀ¥WÀ¥YÀ¥fÀ¥uÀ¥wÀ¥„À¥’À¥”À¥¡À¥µÀ¥·À¦0À¦FÀ¦HÀ¦ÒÀ¦éÀ¦ëÀ§
+À§À§À§-À§;À§=À§JÀ§`À§bÀ›âÀ›â‹…À‚w/// Defines an [InputDecorator] that is the same size as the input field.
+///
+/// This type of input decoration does not include a border by default.
+///
+/// A collapsed decoration cannot have [labelText], [errorText], [counter],
+/// [icon], prefixes, and suffixes.
+///
+/// Sets the [isCollapsed] property to true.
+/// Sets the [contentPadding] property to [EdgeInsets.zero]. < À©ãÀ§k‚|À©ã‚K/// An icon to show before the input field and outside of the decoration's
+/// container.
+///
+/// The size and color of the icon is configured automatically using an
+/// [IconTheme] and therefore does not need to be explicitly given in the
+/// icon widget.
+///
+/// The trailing edge of the icon is padded by 16dps.
+///
+/// The decoration's container is the area which is filled if [filled] is
+/// true and bordered per the [border]. It's the area adjacent to
+/// [icon] and above the widgets that contain [helperText],
+/// [errorText], and [counterText].
+///
+/// See [Icon], [ImageIcon]. ÀªËÀ©ì€èÀªË€Ç/// The color of the [icon].
+///
+/// If [iconColor] is a [WidgetStateColor], then the effective
+/// color can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not. À¯ùÀªÙ…%À¯ù„F/// Optional widget that describes the input field.
+///
+/// {@template material_ui.inputDecoration.label}
+/// When the input field is empty and unfocused, the label is displayed on
+/// top of the input field (i.e., at the same location on the screen where
+/// text may be entered in the input field). When the input field receives
+/// focus (or if the field is non-empty), depending on [floatingLabelAlignment],
+/// the label moves above, either vertically adjacent to, or to the center of
+/// the input field.
+/// {@endtemplate}
+///
+/// This can be used, for example, to add multiple [TextStyle]'s to a label that would
+/// otherwise be specified using [labelText], which only takes one [TextStyle].
+///
+/// <callout-box>
+///
+/// This example shows a `TextField` with a [Text.rich] widget as the [label].
+/// The widget contains multiple [Text] widgets with different [TextStyle]'s.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.label.0.dart#body}
+///
+/// </callout-box>
+///
+/// Only one of [label] and [labelText] can be specified. À±À°À±€í/// Optional text that describes the input field.
+///
+/// {@macro material_ui.inputDecoration.label}
+///
+/// If a more elaborate label is required, consider using [label] instead.
+/// Only one of [label] and [labelText] can be specified. À·À±†À·…/// {@template material_ui.inputDecoration.labelStyle}
+/// The style to use for [InputDecoration.labelText] when the label is on top
+/// of the input field.
+///
+/// If [labelStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// When the [InputDecoration.labelText] is above (i.e., vertically adjacent to)
+/// the input field, the text uses the [floatingLabelStyle] instead.
+///
+/// If null, defaults to a value derived from the base [TextStyle] for the
+/// input field and the current [Theme].
+///
+/// Specifying this style will override the default behavior
+/// of [InputDecoration] that changes the color of the label to the
+/// [InputDecoration.errorStyle] color or [ColorScheme.error].
+///
+/// <callout-box>
+///
+/// It's possible to override the label style for just the error state, or
+/// just the default state, or both.
+///
+/// In this example the [labelStyle] is specified with a [WidgetStateProperty]
+/// which resolves to a text style whose color depends on the decorator's
+/// error state.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.label_style_error.0.dart#body}
+///
+/// </callout-box>
+/// {@endtemplate} À½eÀ·&†QÀ½e…P/// {@template material_ui.inputDecoration.floatingLabelStyle}
+/// The style to use for [InputDecoration.labelText] when the label is
+/// above (i.e., vertically adjacent to) the input field.
+///
+/// When the [InputDecoration.labelText] is on top of the input field, the
+/// text uses the [labelStyle] instead.
+///
+/// If [floatingLabelStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to [labelStyle].
+///
+/// Specifying this style will override the default behavior
+/// of [InputDecoration] that changes the color of the label to the
+/// [InputDecoration.errorStyle] color or [ColorScheme.error].
+///
+/// When the input field receives focus, the font size of [InputDecoration.label] is
+/// scaled down by 75%.
+///
+/// <callout-box>
+///
+/// It's possible to override the label style for just the error state, or
+/// just the default state, or both.
+///
+/// In this example the [floatingLabelStyle] is specified with a
+/// [WidgetStateProperty] which resolves to a text style whose color depends
+/// on the decorator's error state.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.floating_label_style_error.0.dart#body}
+///
+/// </callout-box>
+/// {@endtemplate} À¿GÀ½|İÀ¿G£/// The direction to use for the [labelText].
+///
+/// If null, defaults to a value derived from [Directionality] for the
+/// input field and the current context.
+///
+/// This is ignored if [label] is provided instead of [labelText].
+/// If you need to set the direction for a custom [label] widget,
+/// wrap that widget in a [Directionality] widget or use a [Text]
+/// widget with its own [Text.textDirection] property. ÀÂÅÀ¿^ƒmÀÂÅ‚/// Optional widget that appears below the [InputDecorator.child].
+///
+/// If non-null, the [helper] is displayed below the [InputDecorator.child], in
+/// the same location as [error]. If a non-null [error] or [errorText] value is
+/// specified then the [helper] is not shown.
+///
+/// <callout-box>
+///
+/// This example shows a `TextField` with a [Text.rich] widget as the [helper].
+/// The widget contains [Text] and [Icon] widgets with different styles.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.helper.0.dart#body}
+///
+/// </callout-box>
+///
+/// Only one of [helper] and [helperText] can be specified. ÀÄÃÀÂĞıÀÄÃĞ/// Text that provides context about the [InputDecorator.child]'s value, such
+/// as how the value will be used.
+///
+/// If non-null, the text is displayed below the [InputDecorator.child], in
+/// the same location as [errorText]. If a non-null [errorText] value is
+/// specified then the helper text is not shown.
+///
+/// If a more elaborate helper text is required, consider using [helper] instead.
+///
+/// Only one of [helper] and [helperText] can be specified. ÀÅÎÀÄÒÀÅÎ€à/// The style to use for the [helperText].
+///
+/// If [helperStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not. ÀÉNÀÅŞƒ~ÀÉNƒ@/// The maximum number of lines the [helperText] can occupy.
+///
+/// Defaults to null, which means that soft line breaks in [helperText] are
+/// truncated with an ellipse while hard line breaks are respected.
+/// For example, a [helperText] that overflows the width of the field will be
+/// truncated with an ellipse. However, a [helperText] with explicit linebreak
+/// characters (\n) will display on multiple lines.
+///
+/// To cause a long [helperText] to wrap, either set [helperMaxLines] or use
+/// [helper] which offers more flexibility. For instance, it can be set to a
+/// [Text] widget with a specific overflow value.
+///
+/// This value is passed along to the [Text.maxLines] attribute
+/// of the [Text] widget used to display the helper.
+///
+/// See also:
+///
+///  * [errorMaxLines], the equivalent but for the [errorText]. ÀÊÈÀÉaoÀÊÈL/// Text that suggests what sort of input the field accepts.
+///
+/// Displayed on top of the [InputDecorator.child] (i.e., at the same location
+/// on the screen where text may be entered in the [InputDecorator.child]),
+/// when [InputDecorator.isEmpty] is true and either (a) [labelText] is null
+/// or (b) the input has the focus. ÀË_ÀÊÕ€ÀË_u/// The widget to use in place of the [hintText].
+///
+/// Either [hintText] or [hint] can be specified, but not both. ÀÍ´ÀËh‚UÀÍ´‚"/// The style to use for the [hintText].
+///
+/// If [hintStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// Also used for the [labelText] when the [labelText] is displayed on
+/// top of the input field (i.e., at the same location on the screen where
+/// text may be entered in the [InputDecorator.child]).
+///
+/// If null, defaults to a value derived from the base [TextStyle] for the
+/// input field and the current [Theme]. ÀÏ‰ÀÍÂØÀÏ‰Ÿ/// The direction to use for the [hintText].
+///
+/// If null, defaults to a value derived from [Directionality] for the
+/// input field and the current context.
+///
+/// This is ignored if [hint] is provided instead of [hintText].
+/// If you need to set the direction for a custom [hint] widget,
+/// wrap that widget in a [Directionality] widget or use a [Text]
+/// widget with its own [Text.textDirection] property. ÀÑÀÏŸ{ÀÑU/// The maximum number of lines the [hintText] can occupy.
+///
+/// Defaults to the value of [TextField.maxLines] attribute.
+///
+/// This value is passed along to the [Text.maxLines] attribute
+/// of the [Text] widget used to display the hint text. [TextOverflow.ellipsis] is
+/// used to handle the overflow when it is limited to single line. ÀÒÀÑÀÒ€Ú/// The duration of the [hintText] fade in and fade out animations.
+///
+/// If null, defaults to [InputDecorationThemeData.hintFadeDuration].
+/// If [InputDecorationThemeData.hintFadeDuration] is null defaults to 20ms.ÀÓeÀÓfÀÓpÀÔÀÓvÀÓ›ÀÓÖÀÔÀÒ'‚ÀÔ//// Whether the input field's height should always be greater than or equal to
+/// the height of the [hintText], even if the [hintText] is not visible.
+///
+/// The [InputDecorator] widget ignores [hintText] during layout when
+/// it's not visible, if this flag is set to false.
+///
+/// Defaults to true. ÀÕÀÔ4yÀÕO/// Whether the input field's size should always be greater than or equal to
+/// the size of the [hint] or [hintText], even if the [hint] or [hintText] are not visible.
+///
+/// The [InputDecorator] widget ignores [hint] and [hintText] during layout when
+/// they are not visible, if this flag is set to false.
+///
+/// Defaults to true. À×"ÀÕ²À×"V/// Whether the input field's size should always be greater than or equal to
+/// the size of the [label] or [labelText], even if the [label] or [labelText] are not visible.
+///
+/// The [InputDecorator] widget ignores [label] and [labelText] during layout when
+/// this flag is set to false.
+///
+/// Defaults to false for compatibility reason. ÀØ;À×8ÀØ;€ê/// Optional widget that appears below the [InputDecorator.child] and the border.
+///
+/// If non-null, the border's color animates to red and the [helperText] is not shown.
+///
+/// Only one of [error] and [errorText] can be specified. ÀÚÀØEàÀÚ²/// Text that appears below the [InputDecorator.child] and the border.
+///
+/// If non-null, the border's color animates to red and the [helperText] is
+/// not shown.
+///
+/// In a [TextFormField], this is overridden by the value returned from
+/// [TextFormField.validator], if that is not null.
+///
+/// If a more elaborate error is required, consider using [error] instead.
+///
+/// Only one of [error] and [errorText] can be specified. ÀÜxÀÚ*‚XÀÜx‚$/// {@template material_ui.inputDecoration.errorStyle}
+/// The style to use for the [InputDecoration.errorText].
+///
+/// If null, defaults of a value derived from the base [TextStyle] for the
+/// input field and the current [Theme].
+///
+/// By default the color of style will be used by the label of
+/// [InputDecoration] if [InputDecoration.errorText] is not null. See
+/// [InputDecoration.labelStyle] or [InputDecoration.floatingLabelStyle] for
+/// an example of how to replicate this behavior when specifying those
+/// styles.
+/// {@endtemplate} ÀßóÀÜ‡ƒyÀßóƒ</// The maximum number of lines the [errorText] can occupy.
+///
+/// Defaults to null, which means that soft line breaks in [errorText] are
+/// truncated with an ellipse while hard line breaks are respected.
+/// For example, an [errorText] that overflows the width of the field will be
+/// truncated with an ellipse. However, an [errorText] with explicit linebreak
+/// characters (\n) will display on multiple lines.
+///
+/// To cause a long [errorText] to wrap, either set [errorMaxLines] or use
+/// [error] which offers more flexibility. For instance, it can be set to a
+/// [Text] widget with a specific overflow value.
+///
+/// This value is passed along to the [Text.maxLines] attribute
+/// of the [Text] widget used to display the error.
+///
+/// See also:
+///
+///  * [helperMaxLines], the equivalent but for the [helperText]. ÀãZÀàƒjÀãZƒ/// {@template material_ui.inputDecoration.floatingLabelBehavior}
+/// Defines **how** the floating label should behave.
+///
+/// When [FloatingLabelBehavior.auto] the label will float to the top only when
+/// the field is focused or has some text content, otherwise it will appear
+/// in the field in place of the content.
+///
+/// When [FloatingLabelBehavior.always] the label will always float at the top
+/// of the field above the content.
+///
+/// When [FloatingLabelBehavior.never] the label will always appear in an empty
+/// field in place of the content.
+/// {@endtemplate}
+///
+/// If null, [InputDecorationThemeData.floatingLabelBehavior] will be used.
+///
+/// See also:
+///
+///  * [floatingLabelAlignment] which defines **where** the floating label
+///    should be displayed. ÀælÀãtƒÀæl‚µ/// {@template material_ui.inputDecoration.floatingLabelAlignment}
+/// Defines **where** the floating label should be displayed.
+///
+/// [FloatingLabelAlignment.start] aligns the floating label to the leftmost
+/// (when [TextDirection.ltr]) or rightmost (when [TextDirection.rtl]),
+/// possible position, which is vertically adjacent to the label, on top of
+/// the field.
+///
+/// [FloatingLabelAlignment.center] aligns the floating label to the center on
+/// top of the field.
+/// {@endtemplate}
+///
+/// If null, [InputDecorationThemeData.floatingLabelAlignment] will be used.
+///
+/// See also:
+///
+///  * [floatingLabelBehavior] which defines **how** the floating label should
+///    behave. ÀçÀæ‡€›Àç/// Whether the [InputDecorator.child] is part of a dense form (i.e., uses less vertical
+/// space).
+///
+/// Defaults to false. ÀîYÀç'‡@ÀîY†Ï/// The padding for the input decoration's container.
+///
+/// {@macro material_ui.input_decorator.container_description}
+///
+/// By default the [contentPadding] reflects [isDense] and the type of the
+/// [border].
+///
+/// If [isCollapsed] is true then [contentPadding] is [EdgeInsets.zero].
+///
+/// ### Material 3 default content padding
+///
+/// If `isOutline` property of [border] is false and if [filled] is true then
+/// [contentPadding] is `EdgeInsets.fromLTRB(12, 4, 12, 4)` when [isDense]
+/// is true and `EdgeInsets.fromLTRB(12, 8, 12, 8)` when [isDense] is false.
+///
+/// If `isOutline` property of [border] is false and if [filled] is false then
+/// [contentPadding] is `EdgeInsets.fromLTRB(0, 4, 0, 4)` when [isDense] is
+/// true and `EdgeInsets.fromLTRB(0, 8, 0, 8)` when [isDense] is false.
+///
+/// If `isOutline` property of [border] is true then [contentPadding] is
+/// `EdgeInsets.fromLTRB(12, 16, 12, 8)` when [isDense] is true
+/// and `EdgeInsets.fromLTRB(12, 20, 12, 12)` when [isDense] is false.
+///
+/// ### Material 2 default content padding
+///
+/// If `isOutline` property of [border] is false and if [filled] is true then
+/// [contentPadding] is `EdgeInsets.fromLTRB(12, 8, 12, 8)` when [isDense]
+/// is true and `EdgeInsets.fromLTRB(12, 12, 12, 12)` when [isDense] is false.
+///
+/// If `isOutline` property of [border] is false and if [filled] is false then
+/// [contentPadding] is `EdgeInsets.fromLTRB(0, 8, 0, 8)` when [isDense] is
+/// true and `EdgeInsets.fromLTRB(0, 12, 0, 12)` when [isDense] is false.
+///
+/// If `isOutline` property of [border] is true then [contentPadding] is
+/// `EdgeInsets.fromLTRB(12, 20, 12, 12)` when [isDense] is true
+/// and `EdgeInsets.fromLTRB(12, 24, 12, 16)` when [isDense] is false. Àï‰Àîl(Àï‰/// Whether the decoration is the same size as the input field.
+///
+/// A collapsed decoration cannot have [labelText], [errorText], [counter],
+/// [icon], prefixes, and suffixes.
+///
+/// To create a collapsed input decoration, use [InputDecoration.collapsed]. À÷•Àï™ˆÀ÷•†ü/// An icon that appears before the [prefix] or [prefixText] and before
+/// the editable part of the text field, within the decoration's container.
+///
+/// The size and color of the prefix icon is configured automatically using an
+/// [IconTheme] and therefore does not need to be explicitly given in the
+/// icon widget.
+///
+/// The prefix icon is constrained with a minimum size of 48px by 48px, but
+/// can be expanded beyond that. Anything larger than 24px will require
+/// additional padding to ensure it matches the Material Design spec of 12px
+/// padding between the left edge of the input and leading edge of the prefix
+/// icon. The following snippet shows how to pad the leading edge of the
+/// prefix icon:
+///
+/// ```dart
+/// prefixIcon: Padding(
+///   padding: const EdgeInsetsDirectional.only(start: 12.0),
+///   child: _myIcon, // _myIcon is a 48px-wide widget.
+/// )
+/// ```
+///
+/// {@macro material_ui.input_decorator.container_description}
+///
+/// The prefix icon alignment can be changed using [Align] with a fixed `widthFactor` and
+/// `heightFactor`.
+///
+/// <callout-box>
+///
+/// This example shows how the prefix icon alignment can be changed using [Align] with
+/// a fixed `widthFactor` and `heightFactor`.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.prefix_icon.0.dart#body}
+///
+/// </callout-box>
+///
+/// See also:
+///
+///  * [Icon] and [ImageIcon], which are typically used to show icons.
+///  * [prefix] and [prefixText], which are other ways to show content
+///    before the text field (but after the icon).
+///  * [suffixIcon], which is the same but on the trailing edge.
+///  * [Align] A widget that aligns its child within itself and optionally
+///    sizes itself based on the child's size. Àü‰À÷¤„úÀü‰„/// The constraints for the prefix icon.
+///
+/// This can be used to modify the [BoxConstraints] surrounding [prefixIcon].
+///
+/// This property is particularly useful for getting the decoration's height
+/// less than the minimum tappable height (which is 48px when the visual
+/// density is set to [VisualDensity.standard]). This can be achieved by
+/// setting [isDense] to true and setting the constraints' minimum height
+/// and width to a value lower than the minimum tappable size.
+///
+/// <callout-box>
+///
+/// This example shows the differences between two `TextField` widgets when
+/// [prefixIconConstraints] is set to the default value and when one is not.
+///
+/// The [isDense] property must be set to true to be able to
+/// set the constraints smaller than 48px.
+///
+/// If null, [BoxConstraints] with a minimum width and height of 48px is
+/// used.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.prefix_icon_constraints.0.dart#body}
+///
+/// </callout-box> ÀşÕÀü£‚8ÀşÕ‚/// Optional widget to place on the line before the input.
+///
+/// This can be used, for example, to add some padding to text that would
+/// otherwise be specified using [prefixText], or to add a custom widget in
+/// front of the input. The widget's baseline is lined up with the input
+/// baseline.
+///
+/// Only one of [prefix] and [prefixText] can be specified.
+///
+/// The [prefix] appears after the [prefixIcon], if both are specified.
+///
+/// See also:
+///
+///  * [suffix], the equivalent but on the trailing edge. ÀÀşà‚7À‚/// Optional text prefix to place on the line before the input.
+///
+/// Uses the [prefixStyle]. Uses [hintStyle] if [prefixStyle] isn't specified.
+/// The prefix text is not returned as part of the user's input.
+///
+/// If a more elaborate prefix is required, consider using [prefix] instead.
+/// Only one of [prefix] and [prefixText] can be specified.
+///
+/// The [prefixText] appears after the [prefixIcon], if both are specified.
+///
+/// See also:
+///
+///  * [suffixText], the equivalent but on the trailing edge. À§À–À§c/// The style to use for the [prefixText].
+///
+/// If [prefixStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to the [hintStyle].
+///
+/// See also:
+///
+///  * [suffixStyle], the equivalent but on the trailing edge. ÀÈÀ· ÀÈ€õ/// Optional color of the prefixIcon
+///
+/// Defaults to [iconColor]
+///
+/// If [prefixIconColor] is a [WidgetStateColor], then the effective
+/// color can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not. ÀˆÀÜˆ¶Àˆ‡¦/// An icon that appears after the editable part of the text field and
+/// after the [suffix] or [suffixText], within the decoration's container.
+///
+/// The size and color of the suffix icon is configured automatically using an
+/// [IconTheme] and therefore does not need to be explicitly given in the
+/// icon widget.
+///
+/// The suffix icon is constrained with a minimum size of 48px by 48px, but
+/// can be expanded beyond that. Anything larger than 24px will require
+/// additional padding to ensure it matches the Material Design spec of 12px
+/// padding between the right edge of the input and trailing edge of the
+/// prefix icon. The following snippet shows how to pad the trailing edge of
+/// the suffix icon:
+///
+/// ```dart
+/// suffixIcon: Padding(
+///   padding: const EdgeInsetsDirectional.only(end: 12.0),
+///   child: _myIcon, // myIcon is a 48px-wide widget.
+/// )
+/// ```
+///
+/// The decoration's container is the area which is filled if [filled] is
+/// true and bordered per the [border]. It's the area adjacent to
+/// [icon] and above the widgets that contain [helperText],
+/// [errorText], and [counterText].
+///
+/// The suffix icon alignment can be changed using [Align] with a fixed `widthFactor` and
+/// `heightFactor`.
+///
+/// <callout-box>
+///
+/// This example shows how the suffix icon alignment can be changed using [Align] with
+/// a fixed `widthFactor` and `heightFactor`.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.suffix_icon.0.dart#body}
+///
+/// </callout-box>
+///
+/// See also:
+///
+///  * [Icon] and [ImageIcon], which are typically used to show icons.
+///  * [suffix] and [suffixText], which are other ways to show content
+///    after the text field (but before the icon).
+///  * [prefixIcon], which is the same but on the leading edge.
+///  * [Align] A widget that aligns its child within itself and optionally
+///    sizes itself based on the child's size. ÀÀÀ—‚/ÀÀ‚ /// Optional widget to place on the line after the input.
+///
+/// This can be used, for example, to add some padding to the text that would
+/// otherwise be specified using [suffixText], or to add a custom widget after
+/// the input. The widget's baseline is lined up with the input baseline.
+///
+/// Only one of [suffix] and [suffixText] can be specified.
+///
+/// The [suffix] appears before the [suffixIcon], if both are specified.
+///
+/// See also:
+///
+///  * [prefix], the equivalent but on the leading edge. À÷ÀË‚6À÷‚/// Optional text suffix to place on the line after the input.
+///
+/// Uses the [suffixStyle]. Uses [hintStyle] if [suffixStyle] isn't specified.
+/// The suffix text is not returned as part of the user's input.
+///
+/// If a more elaborate suffix is required, consider using [suffix] instead.
+/// Only one of [suffix] and [suffixText] can be specified.
+///
+/// The [suffixText] appears before the [suffixIcon], if both are specified.
+///
+/// See also:
+///
+///  * [prefixText], the equivalent but on the leading edge. ÀÀ•Àb/// The style to use for the [suffixText].
+///
+/// If [suffixStyle] is a [WidgetStateTextStyle], then the effective text
+/// style can depend on the [WidgetState.focused] state, i.e. if the
+/// [TextField] is focused or not.
+///
+/// If null, defaults to the [hintStyle].
+///
+/// See also:
+///
+///  * [prefixStyle], the equivalent but on the leading edge. À´À #À´€ø/// Optional color of the [suffixIcon].
+///
+/// Defaults to [iconColor]
+///
+/// If [suffixIconColor] is a [WidgetStateColor], then the effective
+/// color can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not. ÀÀÈ…YÀ„\/// The constraints for the suffix icon.
+///
+/// This can be used to modify the [BoxConstraints] surrounding [suffixIcon].
+///
+/// This property is particularly useful for getting the decoration's height
+/// less than the minimum tappable height (which is 48px when the visual
+/// density is set to [VisualDensity.standard]). This can be achieved by
+/// setting [isDense] to true and setting the constraints' minimum height
+/// and width to a value lower than the minimum tappable size.
+///
+/// If null, a [BoxConstraints] with a minimum width and height of 48px is
+/// used.
+///
+/// <callout-box>
+///
+/// This example shows the differences between two `TextField` widgets when
+/// [suffixIconConstraints] is set to the default value and when one is not.
+///
+/// The [isDense] property must be set to true to be able to
+/// set the constraints smaller than 48px.
+///
+/// If null, [BoxConstraints] with a minimum width and height of 48px is
+/// used.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.suffix_icon_constraints.0.dart#body}
+///
+/// </callout-box> ÀªÀ&Àªc/// Optional text to place below the line as a character count.
+///
+/// Rendered using [counterStyle]. Uses [helperStyle] if [counterStyle] is
+/// null.
+///
+/// The semantic label can be replaced by providing a [semanticCounterText].
+///
+/// If null or an empty string and [counter] isn't specified, then nothing
+/// will appear in the counter's location. ÀnÀº€»Àn€Ÿ/// Optional custom counter widget to go in the place otherwise occupied by
+/// [counterText]. If this property is non null, then [counterText] is
+/// ignored. À¬Àz>À¬/// The style to use for the [counterText].
+///
+/// If [counterStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to the [helperStyle]. ÀYÀ½‚¢ÀY‚s/// If true the decoration's container is filled with [fillColor].
+///
+/// When [InputDecorator.isHovering] is true, the [hoverColor] is also blended
+/// into the final fill color.
+///
+/// Typically this field set to true if [border] is an [UnderlineInputBorder].
+///
+/// {@template material_ui.input_decorator.container_description}
+/// The decoration's container is the area which is filled if [filled] is true
+/// and bordered per the [border]. It's the area adjacent to [icon] and above
+/// the widgets that contain [helperText], [errorText], and [counterText].
+/// {@endtemplate}
+///
+/// This property is false by default. À ÚÀdÀ ÚV/// The base fill color of the decoration's container color.
+///
+/// When [InputDecorator.isHovering] is true, the [hoverColor] is also blended
+/// into the final fill color.
+///
+/// By default the [fillColor] is based on the current
+/// [InputDecorationThemeData.fillColor].
+///
+/// {@macro material_ui.input_decorator.container_description} À#À è‚5À#‚/// The fill color of the decoration's container when it has the input focus.
+///
+/// By default the [focusColor] is based on the current
+/// [InputDecorationThemeData.focusColor].
+///
+/// This [focusColor] is ignored by [TextField] and [TextFormField] because
+/// they don't respond to focus changes by changing their decorator's
+/// container color, they respond by changing their border to the
+/// [focusedBorder], which you can change the color of.
+///
+/// {@macro material_ui.input_decorator.container_description} À%4À#"‚À%4ì/// The color of the highlight for the decoration shown if the container
+/// is being hovered over by a mouse.
+///
+/// If [filled] is true, the [hoverColor] is blended with [fillColor] and
+/// fills the decoration's container.
+///
+/// If [filled] is false, and [InputDecorator.isFocused] is false, the color
+/// is blended over the [enabledBorder]'s color.
+///
+/// By default the [hoverColor] is based on the current [Theme].
+///
+/// {@macro material_ui.input_decorator.container_description} À*TÀ%C…À*T„Ñ/// The border to display when the [InputDecorator] does not have the focus and
+/// is showing an error.
+///
+/// See also:
+///
+///  * [InputDecorator.isFocused], which is true if the [InputDecorator]'s child
+///    has the focus.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [focusedBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is null.
+///  * [focusedErrorBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is non-null.
+///  * [disabledBorder], displayed when [InputDecoration.enabled] is false
+///    and [InputDecoration.errorText] is null.
+///  * [enabledBorder], displayed when [InputDecoration.enabled] is true
+///    and [InputDecoration.errorText] is null. À/rÀ*d…À/r„Î/// The border to display when the [InputDecorator] has the focus and is not
+/// showing an error.
+///
+/// See also:
+///
+///  * [InputDecorator.isFocused], which is true if the [InputDecorator]'s child
+///    has the focus.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [errorBorder], displayed when [InputDecorator.isFocused] is false
+///    and [InputDecoration.errorText] is non-null.
+///  * [focusedErrorBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is non-null.
+///  * [disabledBorder], displayed when [InputDecoration.enabled] is false
+///    and [InputDecoration.errorText] is null.
+///  * [enabledBorder], displayed when [InputDecoration.enabled] is true
+///    and [InputDecoration.errorText] is null. À4…À/„…À4…„Á/// The border to display when the [InputDecorator] has the focus and is
+/// showing an error.
+///
+/// See also:
+///
+///  * [InputDecorator.isFocused], which is true if the [InputDecorator]'s child
+///    has the focus.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [errorBorder], displayed when [InputDecorator.isFocused] is false
+///    and [InputDecoration.errorText] is non-null.
+///  * [focusedBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is null.
+///  * [disabledBorder], displayed when [InputDecoration.enabled] is false
+///    and [InputDecoration.errorText] is null.
+///  * [enabledBorder], displayed when [InputDecoration.enabled] is true
+///    and [InputDecoration.errorText] is null. À9”À4œ…À9”„º/// The border to display when the [InputDecorator] is disabled and is not
+/// showing an error.
+///
+/// See also:
+///
+///  * [InputDecoration.enabled], which is false if the [InputDecorator] is disabled.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [errorBorder], displayed when [InputDecorator.isFocused] is false
+///    and [InputDecoration.errorText] is non-null.
+///  * [focusedBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is null.
+///  * [focusedErrorBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is non-null.
+///  * [enabledBorder], displayed when [InputDecoration.enabled] is true
+///    and [InputDecoration.errorText] is null. À> À9§…À> „»/// The border to display when the [InputDecorator] is enabled and is not
+/// showing an error.
+///
+/// See also:
+///
+///  * [InputDecoration.enabled], which is false if the [InputDecorator] is disabled.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [errorBorder], displayed when [InputDecorator.isFocused] is false
+///    and [InputDecoration.errorText] is non-null.
+///  * [focusedBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is null.
+///  * [focusedErrorBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is non-null.
+///  * [disabledBorder], displayed when [InputDecoration.enabled] is false
+///    and [InputDecoration.errorText] is null. ÀFşÀ>²ˆRÀFş‡ê/// The shape of the border to draw around the decoration's container.
+///
+/// If [border] is a [WidgetStateInputBorder] then the effective border is resolved
+/// in the following states:
+///  * [WidgetState.disabled].
+///  * [WidgetState.error].
+///  * [WidgetState.focused].
+///  * [WidgetState.hovered].
+///
+/// If [border] derives from [InputBorder] the border's [InputBorder.borderSide],
+/// i.e. the border's color and width, will be overridden to reflect the input
+/// decorator's state. Only the border's shape is used. If custom  [BorderSide]
+/// values are desired for a given state, all five borders â€“ [errorBorder],
+/// [focusedBorder], [enabledBorder], [disabledBorder], [focusedErrorBorder] â€“ must be set.
+///
+/// The decoration's container is the area which is filled if [filled] is
+/// true and bordered per the [border]. It's the area adjacent to
+/// [InputDecoration.icon] and above the widgets that contain
+/// [InputDecoration.helperText], [InputDecoration.errorText], and
+/// [InputDecoration.counterText].
+///
+/// The border's bounds, i.e. the value of `border.getOuterPath()`, define
+/// the area to be filled.
+///
+/// This property is only used when the appropriate one of [errorBorder],
+/// [focusedBorder], [focusedErrorBorder], [disabledBorder], or [enabledBorder]
+/// is not specified. This border's [InputBorder.borderSide] property is
+/// configured by the InputDecorator, depending on the values of
+/// [InputDecoration.errorText], [InputDecoration.enabled],
+/// [InputDecorator.isFocused] and the current [Theme].
+///
+/// Typically one of [UnderlineInputBorder] or [OutlineInputBorder].
+/// If null, InputDecorator's default is `const UnderlineInputBorder()`.
+///
+/// See also:
+///
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [UnderlineInputBorder], which draws a horizontal line at the
+///    bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container. ÀG·ÀG	€µÀG·€œ/// If false the opacity of the visual elements is reduced, including [helperText],[errorText], and [counterText].
+///
+/// This property is true by default. ÀHmÀGÃ€½ÀHm€‘/// A semantic label for the [counterText].
+///
+/// Defaults to null.
+///
+/// If provided, this replaces the semantic label of the [counterText]. ÀI”ÀH…!ÀI”€ø/// Typically set to true when the [InputDecorator] contains a multiline
+/// [TextField] ([TextField.maxLines] is null or > 1) to override the default
+/// behavior of aligning the label with the center of the [TextField].
+///
+/// Defaults to false. ÀLÀI«‚tÀL‚</// Defines minimum and maximum sizes for the [InputDecorator].
+///
+/// Typically the decorator will fill the horizontal space it is given. For
+/// larger screens, it may be useful to have the maximum width clamped to
+/// a given value so it doesn't fill the whole screen. This property
+/// allows you to control how big the decorator will be in its available
+/// space.
+///
+/// If null, then the ambient [InputDecorationThemeData.constraints] will be used.
+/// If that is null then the decorator will fill the available width with
+/// a default height based on text size. ÀP,ÀL$„ÀP,ƒÄ/// Defines how compact the decoration's layout will be.
+///
+/// The vertical aspect of the default or user-specified [contentPadding] is adjusted
+/// automatically based on [visualDensity].
+///
+/// When the visual density is [VisualDensity.compact], the vertical aspect of
+/// [contentPadding] is reduced by 8 pixels.
+///
+/// When the visual density is [VisualDensity.comfortable], the vertical aspect of
+/// [contentPadding] is reduced by 4 pixels.
+///
+/// When the visual density is [VisualDensity.standard] vertical aspect of
+/// [contentPadding] is not changed.
+///
+/// If null, then the ambient [InputDecorationThemeData.visualDensity] will be used.
+/// If that is null then [ThemeData.visualDensity] will be used.
+///
+/// See also:
+///
+///  * [ThemeData.visualDensity], which specifies the [visualDensity] for all widgets
+///    within a [Theme].
+///  * [InputDecorationThemeData.visualDensity], which can override this setting for a
+///    given decorator. ÀVÀP>…ñÀV…/// {@template material_ui.inputDecoration.supportingTextPadding}
+/// The padding around the supporting text row, which contains the helper
+/// text, the error text, and the counter.
+///
+/// The start and end values set the horizontal position of the row, the
+/// same way [InputDecoration.contentPadding] does for the input. The top
+/// value is the gap between the bottom of the decoration's container and
+/// the row, and the bottom value is the space below the row.
+///
+/// If null, the row uses these defaults:
+///
+///  * start and end: the start and end values of
+///    [InputDecoration.contentPadding].
+///  * top: 4.0 for Material 3, 8.0 for Material 2.
+///  * bottom: 0.0.
+///
+/// If non-null, every side of this value is used as is, including sides
+/// that are zero. For example, `EdgeInsetsDirectional.only(start: 24.0)`
+/// sets the top gap to zero, so the supporting text sits directly against
+/// the container. To change the horizontal padding while keeping the
+/// default Material 3 gap, set the top value explicitly:
+///
+/// ```dart
+/// const InputDecoration(
+///   helperText: 'Helper text',
+///   supportingTextPadding: EdgeInsetsDirectional.fromSTEB(24.0, 4.0, 24.0, 0.0),
+/// )
+/// ```
+/// {@endtemplate}
+///
+/// If both this and [InputDecorationThemeData.supportingTextPadding] are
+/// non-null, this value replaces the theme value entirely. The two are not
+/// merged side by side.  À‚CÀ‚DÀ‚CÀ‚C…À‚W   =  ÀV¹ÀV¹ÀVÁ   ÀVËÀVËÀVÒ   ÀVáÀVáÀVé   ÀVôÀVôÀVü   ÀWÀWÀW   ÀW&ÀW&ÀW1   ÀWIÀWI!ÀWX   ÀWpÀWpÀWx   ÀW„ÀW„ÀWŒ   ÀWœÀWœÀW§   ÀW¸ÀW¸ÀW½   ÀWÑÀWÑÀWÙ   ÀWçÀWçÀWï   ÀWùÀWùÀX   ÀXÀX ÀX"   ÀX9ÀX9ÀXC   ÀXYÀXYÀX^   ÀXpÀXpÀXv   ÀXÀXÀX”   ÀXªÀXªÀX°   ÀXÇÀXÇÀXÏ   ÀXÚÀXÚÀXâ   ÀXñÀXñÀXü   ÀYÀYÀY   ÀY$ÀY$,ÀY;   ÀYVÀYV.ÀYn   ÀYŠÀYŠÀY   ÀY¡ÀY¡ÀY§   ÀY´ÀY´"ÀYÈ   ÀYÜÀYÜÀYä   ÀYôÀYôÀYü   ÀZÀZÀZ   ÀZ ÀZ %ÀZ0   ÀZKÀZKÀZV   ÀZgÀZgÀZn   ÀZƒÀZƒÀZ‹   ÀZ›ÀZ›ÀZ£   ÀZ¯ÀZ¯ÀZ·   ÀZÇÀZÇÀZÒ   ÀZãÀZãÀZê   ÀZÿÀZÿ%À[   À[*À[*À[2   À[?À[?À[G   À[XÀ[XÀ[c   À[uÀ[uÀ[{   À[‡À[‡À[   À[À[À[¤   À[´À[´À[»   À[ËÀ[ËÀ[Ø   À[éÀ[éÀ[ö   À\	À\	À\   À\.À\.À\;   À\OÀ\OÀ\\   À\oÀ\oÀ\|   À\ˆÀ\ˆÀ\   À\›À\›À\£   À\¼À\¼À\Â   À\ÚÀ\ÚÀ\ê   À\ûÀ\ûÀ]
+   À]À]"À]/   À]EÀ]E)À]Y  ÀV4ÀV4”GÀVªa/// Creates a copy of this input decoration with the given fields replaced
+/// by the new values.   ÀkÌÀkÌÀkÓ  ÀjÀjŒ"Àk¾$/// Used by widgets like [TextField] and [InputDecorator] to create a new
+/// [InputDecoration] with default values taken from the [inputDecorationTheme].
+///
+/// Only null valued properties from this [InputDecoration] are replaced
+/// by the corresponding values from [inputDecorationTheme].   ÀvÂÀvÂÀvÉ Àv¥Àv¦Àv¥Àv¥‹šÀv¿   À‡_À‡`À‡_À‡_ÉÀ‡r ÀÀÀ~ÆÀ~ÆÀdÀÔ/// The border, labels, icons, and styles used to decorate a Material
+/// Design text field.
+///
+/// The [TextField] and [InputDecorator] classes use [InputDecoration] objects
+/// to describe their decoration. (In fact, this class is merely the
+/// configuration of an [InputDecorator], which does all the heavy lifting.)
+///
+/// <callout-box>
+///
+/// This sample shows how to style a `TextField` using an `InputDecorator`. The
+/// TextField displays a "send message" icon to the left of the input area,
+/// which is surrounded by a border an all sides. It displays the `hintText`
+/// inside the input area to help the user understand what input is required. It
+/// displays the `helperText` and `counterText` below the input area.
+///
+/// ![](https://flutter.github.io/assets-for-api-docs/assets/material/input_decoration.png)
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.0.dart#body}
+///
+/// </callout-box>
+///
+/// <callout-box>
+///
+/// This sample shows how to style a "collapsed" `TextField` using an
+/// `InputDecorator`. The collapsed `TextField` surrounds the hint text and
+/// input area with a border, but does not add padding around them.
+///
+/// ![](https://flutter.github.io/assets-for-api-docs/assets/material/input_decoration_collapsed.png)
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.1.dart#body}
+///
+/// </callout-box>
+///
+/// <callout-box>
+///
+/// This sample shows how to create a `TextField` with hint text, a red border
+/// on all sides, and an error message. To display a red border and error
+/// message, provide `errorText` to the [InputDecoration] constructor.
+///
+/// ![](https://flutter.github.io/assets-for-api-docs/assets/material/input_decoration_error.png)
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.2.dart#body}
+///
+/// </callout-box>
+///
+/// <callout-box>
+///
+/// This sample shows how to style a `TextField` with a round border and
+/// additional text before and after the input area. It displays "Prefix" before
+/// the input area, and "Suffix" after the input area.
+///
+/// ![](https://flutter.github.io/assets-for-api-docs/assets/material/input_decoration_prefix_suffix.png)
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.3.dart#body}
+///
+/// </callout-box>
+///
+/// <callout-box>
+///
+/// This sample shows how to style a `TextField` with a prefixIcon that changes color
+/// based on the `WidgetState`. The color defaults to gray and is green while focused.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.widget_state.0.dart#body}
+///
+/// </callout-box>
+///
+/// <callout-box>
+///
+/// This sample shows how to style a `TextField` with a prefixIcon that changes color
+/// based on the `WidgetState` through the use of `ThemeData`. The color defaults
+/// to gray, be blue while focused and red if in an error state.
+///
+/// {@macro material_ui.dartpad_guide}
+///
+/// {@example /example/lib/input_decorator/input_decoration.widget_state.1.dart#body}
+///
+/// </callout-box>
+///
+/// See also:
+///
+///  * [TextField], which is a text input widget that uses an
+///    [InputDecoration].
+///  * [InputDecorator], which is a widget that draws an [InputDecoration]
+///    around an input child widget.
+///  * [Decoration] and [DecoratedBox], for drawing borders and backgrounds
+///    around a child widget.  À˜ À˜     (  À˜'À˜'	À˜-   À˜6À˜6À˜A   À˜QÀ˜QÀ˜\   À˜tÀ˜tÀ˜   À˜À˜À˜•   À˜©À˜©À˜´   À˜ÃÀ˜ÃÀ˜Í   À˜ãÀ˜ãÀ˜è   À˜úÀ˜úÀ™   À™À™À™   À™-À™-,À™D   À™_À™_.À™w   À™“À™“À™™   À™¦À™¦"À™º   À™ÎÀ™ÎÀ™Ô   À™åÀ™åÀ™ì   À™ûÀ™ûÀš   ÀšÀšÀš   Àš3Àš3%ÀšC   Àš^Àš^Àši   ÀšzÀšzÀš   Àš–Àš–%Àš¦   ÀšÁÀšÁÀšÌ   ÀšŞÀšŞÀšä   ÀšğÀšğÀš÷   À›À›!À›   À›-À›-À›9   À›LÀ›LÀ›S   À›cÀ›cÀ›j   À›zÀ›zÀ›‡   À›˜À›˜À›¥   À›¸À›¸À›Å   À›İÀ›İÀ›ê   À›şÀ›şÀœ   ÀœÀœÀœ+   Àœ7Àœ7Àœ=   ÀœUÀœUÀœe   ÀœvÀœvÀœ…   Àœ˜Àœ˜Àœ²   Àœ¼Àœ¼ÀœÄ €ãÀœÒÀœØÀ¢‘ÀœğÀœèÀœãÀœëÀ¢pÀ À¢nÀ¢IÀ¢%À¡úÀ¡ÛÀ¡µÀ¡À¡cÀ¡=À¡À öÀ ÓÀ ­À À ]À >À ÀŸëÀŸÃÀŸŸÀŸqÀŸIÀŸ%ÀŸÀßÀ¸À˜ÀiÀ;ÀÀòÀÍÀ¤À‚À[À7ÀÀÀ$ÀOÀsÀšÀ¼ÀåÀ
+À-ÀSÀÀ°ÀĞÀ÷ÀŸÀŸ=ÀŸaÀŸ‰ÀŸ·ÀŸÛÀ À 1À VÀ uÀ —À ÅÀ ëÀ¡À¡1À¡UÀ¡{À¡¦À¡ÍÀ¡óÀ¢À¢=À¢aÀ¢„À¢›À¢§À¢©À¢¼À¢ĞÀ¢ÒÀ¢íÀ¢úÀ¢üÀ£À£ À£"À£9À£DÀ£FÀ£XÀ£jÀ£lÀ£…À£“À£•À£ªÀ£¶À£¸À£ËÀ£ÚÀ£ÜÀ£òÀ¤	À¤!À¤À¤$À¤9À¤:À¤GÀ¤_À¤xÀ¤aÀ¤{À¤‘À¤’À¤ À¤©À¤³À¤«À¤¶À¤ÄÀ¤ÔÀ¤ÖÀ¤íÀ¤úÀ¥À¤üÀ¥À¥À¥$À¥&À¥8À¥EÀ¥GÀ¥[À¥lÀ¥nÀ¥†À¥À¥ŸÀ¥½À¥ÊÀ¥ÌÀ¥àÀ¥ñÀ¥óÀ¦À¦"À¦$À¦BÀ¦PÀ¦RÀ¦gÀ¦oÀ¦xÀ¦qÀ¦{À¦‰À¦”À¦–À¦¨À¦¿À¦ÁÀ¦ßÀ¦îÀ¦ğÀ§À§À§À§'À§3À§5À§HÀ§UÀ§WÀ§kÀ§zÀ§|À§’À§¦À§¨À§ÃÀ§ÓÀ§ÕÀ§ìÀ§ûÀ§ıÀ¨À¨À¨À¨,À¨@À¨UÀ¨BÀ¨XÀ¨fÀ¨sÀ¨uÀ¨‰À¨˜À¨šÀ¨°À¨¶À¨¸À¨ÅÀ¨ÊÀ¨òÀ¨ËÀ¨ĞÀ¨ØÀ¨ÒÀ¨ÛÀ¨áÀ¨éÀ¨êÀ¨ğÀ¨ñÀ——À——‘] j/// Creates a [InputDecorationTheme] that controls visual parameters for
+/// descendant [InputDecorator]s. & À©À¨ø%À©  À©2À©!À©2  À©RÀ©A$À©R  À©zÀ©iÀ©z  À©•À©ŠÀ©•  À©¹À©¨À©¹  À©×À©Ç!À©×  À©÷À©ìÀ©÷  ÀªÀªÀª  Àª3Àª(Àª3  ÀªaÀªE2Àªa  Àª˜Àª{4Àª˜  Àª¾Àª³Àª¾  ÀªäÀªÊ)Àªä  À«Àª÷À«  À«À«À«  À«>À«-À«>  À«[À«NÀ«[  À«…À«o,À«…  À«°À«ŸÀ«°  À«ÍÀ«ÀÀ«Í  À«÷À«á,À«÷  À¬"À¬À¬"  À¬>À¬3À¬>  À¬VÀ¬IÀ¬V  À¬vÀ¬d(À¬v  À¬¢À¬ À¬¢  À¬ÁÀ¬´À¬Á  À¬İÀ¬ĞÀ¬İ  À¬ÿÀ¬ìÀ¬ÿ  À­"À­!À­"  À­GÀ­4&À­G  À­qÀ­^"À­q  À­—À­„!À­—  À­¼À­©À­¼  À­ÒÀ­ÇÀ­Ò  À­ÿÀ­é"À­ÿ  À®$À®#À®$ &   À®7À®79À¯3€ä/// Overrides the default value for [InputDecoration.labelStyle].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.labelStyle] property in [data] instead.   À¯tÀ¯tgÀ°€€ô/// Overrides the default value for [InputDecoration.floatingLabelStyle].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.floatingLabelStyle] property in [data] instead.   À°ßÀ°ßEÀ±ä€í/// Overrides the default value for [InputDecoration.floatingLabelStyle].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.helperStyle] property in [data] instead.   À²(À²(GÀ³&€ì/// Overrides the default value for [InputDecoration.helperMaxLines].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.helperMaxLines] property in [data] instead.   À³sÀ³s4À´m€â/// Overrides the default value for [InputDecoration.hintStyle].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.hintStyle] property in [data] instead.   À´«À´«VÀµ²€ğ/// Overrides the default value for [InputDecoration.hintFadeDuration].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.hintFadeDuration] property in [data] instead.   À¶À¶=À¶ÿ€è/// Overrides the default value for [InputDecoration.hintMaxLines].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.hintMaxLines] property in [data] instead.   À·FÀ·F9À¸B€ä/// Overrides the default value for [InputDecoration.errorStyle].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.errorStyle] property in [data] instead.   À¸ƒÀ¸ƒBÀ¹€ê/// Overrides the default value for [InputDecoration.errorMaxLines].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.errorMaxLines] property in [data] instead.   À¹ÉÀ¹ÉÀºæ€ú/// Overrides the default value for [InputDecoration.floatingLabelBehavior].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.floatingLabelBehavior] property in [data] instead.   À»NÀ»N‡À¼n€ü/// Overrides the default value for [InputDecoration.floatingLabelAlignment].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.floatingLabelAlignment] property in [data] instead.   À¼ÙÀ¼Ù$À½É€Ş/// Overrides the default value for [InputDecoration.isDense].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.isDense] property in [data] instead.   À¾À¾VÀ¿€ì/// Overrides the default value for [InputDecoration.contentPadding].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.contentPadding] property in [data] instead.   À¿[À¿[8ÀÀS€æ/// Overrides the default value for [InputDecoration.isCollapsed].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.isCollapsed] property in [data] instead.   ÀÀ—ÀÀ—0ÀÁ€â/// Overrides the default value for [InputDecoration.iconColor].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.iconColor] property in [data] instead.   ÀÁËÀÁË>ÀÂÉ€æ/// Overrides the default value for [InputDecoration.prefixStyle].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.prefixStyle] property in [data] instead.   ÀÃÀÃNÀÄ€î/// Overrides the default value for [InputDecoration.prefixIconColor].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.prefixIconColor] property in [data] instead.   ÀÄ_ÀÄ_{ÀÅv€ú/// Overrides the default value for [InputDecoration.prefixIconConstraints].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.prefixIconConstraints] property in [data] instead.   ÀÅŞÀÅŞ>ÀÆÜ€æ/// Overrides the default value for [InputDecoration.suffixStyle].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.suffixStyle] property in [data] instead.   ÀÇ ÀÇ NÀÈ"€î/// Overrides the default value for [InputDecoration.suffixIconColor].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.suffixIconColor] property in [data] instead.   ÀÈrÀÈr{ÀÉ‰€ú/// Overrides the default value for [InputDecoration.suffixIconConstraints].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.suffixIconConstraints] property in [data] instead.   ÀÉñÀÉñCÀÊñ€è/// Overrides the default value for [InputDecoration.counterStyle].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.counterStyle] property in [data] instead.   ÀË8ÀË8ÀÌ&€Ü/// Overrides the default value for [InputDecoration.filled].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.filled] property in [data] instead.   ÀÌ[ÀÌ[0ÀÍQ€â/// Overrides the default value for [InputDecoration.fillColor].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.fillColor] property in [data] instead.   ÀÍÀÍtÀÎŸ€÷/// The borderSide of the UnderlineInputBorder with `color` and `weight`.
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.activeIndicatorBorder] property in [data] instead.   ÀÏÀÏLÀĞ€í/// The borderSide of the OutlineInputBorder with `color` and `weight`.
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.outlineBorder] property in [data] instead.   ÀĞWÀĞW5ÀÑO€ä/// Overrides the default value for [InputDecoration.focusColor].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.focusColor] property in [data] instead.   ÀÑÀÑ5ÀÒˆ€ä/// Overrides the default value for [InputDecoration.hoverColor].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.hoverColor] property in [data] instead.   ÀÒÉÀÒÉ@ÀÓÉ€æ/// Overrides the default value for [InputDecoration.errorBorder].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.errorBorder] property in [data] instead.   ÀÔÀÔJÀÕ€ê/// Overrides the default value for [InputDecoration.focusedBorder].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.focusedBorder] property in [data] instead.   ÀÕ[ÀÕ[iÀÖi€ô/// Overrides the default value for [InputDecoration.focusedErrorBorder].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.focusedErrorBorder] property in [data] instead.   ÀÖÈÀÖÈOÀ×Î€ì/// Overrides the default value for [InputDecoration.disabledBorder].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.disabledBorder] property in [data] instead.   ÀØÀØJÀÙ€ê/// Overrides the default value for [InputDecoration.enabledBorder].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.enabledBorder] property in [data] instead.   ÀÙiÀÙi'ÀÚ_€Ü/// Overrides the default value for [InputDecoration.border].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.border] property in [data] instead.   ÀÚ”ÀÚ”[ÀÛš€ô/// Overrides the default value for [InputDecoration.alignLabelWithHint].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.alignLabelWithHint] property in [data] instead.   ÀÛóÀÛóCÀÜö€æ/// Overrides the default value for [InputDecoration.constraints].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.constraints] property in [data] instead.   Àİ:Àİ:LÀŞ@€ê/// Overrides the default value for [InputDecoration.visualDensity].
+///
+/// This property is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.visualDensity] property in [data] instead.   ÀŞŠÀŞŠ†NÀŞæ</// The properties used for all descendant [TabBar] widgets.    Àæ_Àæ_Àæl  ÀäÜÀäÜ‚sÀæ\K/// Returns the closest [InputDecorationThemeData] instance given the build context.
+///
+/// If there is no enclosing [InputDecorationTheme] widget, then
+/// [ThemeData.inputDecorationTheme] is used.
+///
+/// Typical usage is as follows:
+///
+/// ```dart
+/// InputDecorationThemeData theme = InputDecorationTheme.of(context);
+/// ``` %  ÀèkÀèkÀèv   Àè†Àè†Àè‘   Àè©Àè©Àè´   ÀèÅÀèÅÀèÊ   ÀèŞÀèŞÀèé   ÀèøÀèøÀé   ÀéÀéÀé   Àé/Àé/Àé:   ÀéJÀéJÀéO   ÀébÀéb,Àéy   Àé”Àé”.Àé¬   ÀéÈÀéÈÀéÎ   ÀéÛÀéÛ"Àéï   ÀêÀêÀê	   ÀêÀêÀê!   Àê0Àê0Àê;   ÀêLÀêLÀêS   ÀêhÀêh%Àêx   Àê“Àê“Àê   Àê¯Àê¯Àê¶   ÀêËÀêË%ÀêÛ   ÀêöÀêöÀë   ÀëÀëÀë   Àë%Àë%Àë,   Àë;Àë;!ÀëG   ÀëbÀëbÀën   ÀëÀëÀëˆ   Àë˜Àë˜ÀëŸ   Àë¯Àë¯Àë¼   ÀëÍÀëÍÀëÚ   ÀëíÀëíÀëú   ÀìÀìÀì   Àì3Àì3Àì@   ÀìSÀìSÀì`   ÀìlÀìlÀìr   ÀìŠÀìŠÀìš   Àì«Àì«Àìº  ÀçSÀçS"Àè\€é/// Creates a copy of this object but with the given fields replaced with the
+/// new values.
+///
+/// This method is obsolete and will be deprecated in a future release:
+/// please use the [InputDecorationThemeData.copyWith] instead.   À÷¸À÷¸À÷Î  ÀõyÀõy‰×À÷²‚/// Returns a copy of this InputDecorationTheme where the non-null fields in
+/// the given InputDecorationTheme override the corresponding nullable fields
+/// in this InputDecorationTheme.
+///
+/// The non-nullable fields of InputDecorationTheme, such as [floatingLabelBehavior],
+/// [isDense], [isCollapsed], [filled], and [alignLabelWithHint] cannot be overridden.
+///
+/// In other words, the fields of the provided [InputDecorationTheme] are used to
+/// fill in the unspecified and nullable fields of this InputDecorationTheme.   ÀÿxÀÿxÀÿ ÀÿTÀÿUÀÿTÀÿT^Àÿe    ÀÿÎÀÿÎÀÿÛ   ÀÿäÀÿäÀÿë Àÿ¶Àÿ·Àÿ¶Àÿ¶|ÀÿÉ  À•,À•,À kÀ—S‚ /// Defines the default appearance of [InputDecorator]s.
+///
+/// Descendant widgets obtain the current theme's [InputDecorationThemeData] using
+/// [InputDecorationTheme.of]. When a widget uses [InputDecorationTheme.of], it is
+/// automatically rebuilt if the theme later changes.
+///
+/// See also:
+///
+///  * [InputDecorationThemeData], which describes the actual configuration of an
+///    input decoration theme.
+///  * [ThemeData.inputDecorationTheme], which specifies an input decoration theme as
+///    part of the overall Material theme.  À9 ÀQ    &  ÀXÀXÀ]   ÀmÀmÀr   ÀŠÀŠÀ   À À À¥   À¹À¹À¾   ÀÍÀÍÀÒ   ÀèÀèÀí   ÀÿÀÿÀ   ÀÀÀ   À,À,7À1   ÀiÀi:Àn   À©À©À®   ÀÃÀÃÀÈ   ÀÜÀÜÀá   ÀúÀúÀÿ   ÀÀÀ   À$À$À)   À>À>ÀC   À^À^Àc   ÀtÀtÀy   ÀÀÀ“   À®À®À³   ÀÅÀÅÀÊ   ÀŞÀŞÀã   ÀòÀòÀ÷   ÀÀÀ   À*À*À/   À?À?ÀD   ÀTÀTÀY   ÀjÀjÀo   À‚À‚À‡   ÀŸÀŸÀ¤   À¸À¸À½   ÀĞÀĞÀÕ   ÀáÀáÀæ   ÀÀÀ   ÀÀÀ!   À4À4À9 
+ÀIÀ^À_À‡ÀÀÀ¸ÀïÀÓÀûÀ®À®„§ €€/// Creates a [InputDecorationThemeData] that can be used to override default
+/// properties in a [InputDecorationTheme] widget. & À ÀYQÀ 3/// {@macro material_ui.inputDecoration.labelStyle} ÀşÀ¯aÀş;/// {@macro material_ui.inputDecoration.floatingLabelStyle} À	ÀÀ	€ì/// The style to use for [InputDecoration.helperText].
+///
+/// If [helperStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not. À	À	-êÀ	º/// The maximum number of lines the [InputDecoration.helperText] can occupy.
+///
+/// Defaults to null, which means that the [InputDecoration.helperText] will
+/// be limited to a single line with [TextOverflow.ellipsis].
+///
+/// This value is passed along to the [Text.maxLines] attribute
+/// of the [Text] widget used to display the helper.
+///
+/// See also:
+///
+///  * [errorMaxLines], the equivalent but for the [InputDecoration.errorText]. À“À‚€À“‚K/// The style to use for the [InputDecoration.hintText].
+///
+/// If [hintStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// Also used for the [InputDecoration.labelText] when the
+/// [InputDecoration.labelText] is displayed on top of the input field (i.e.,
+/// at the same location on the screen where text may be entered in the input
+/// field).
+///
+/// If null, defaults to a value derived from the base [TextStyle] for the
+/// input field and the current [Theme]. ÀÀ¡vÀS/// The duration of the [InputDecoration.hintText] fade in and fade out animations. À‰ÀyÀ‰S/// The maximum number of lines the [InputDecoration.hintText] can occupy.
+///
+/// Defaults to null, which means that the [InputDecoration.hintText] will
+/// be limited to a single line with [TextOverflow.ellipsis].
+///
+/// This value is passed along to the [Text.maxLines] attribute
+/// of the [Text] widget used to display the hint text. ÀáÀšQÀá3/// {@macro material_ui.inputDecoration.errorStyle} ÀËÀğèÀË¹/// The maximum number of lines the [InputDecoration.errorText] can occupy.
+///
+/// Defaults to null, which means that the [InputDecoration.errorText] will be
+/// limited to a single line with [TextOverflow.ellipsis].
+///
+/// This value is passed along to the [Text.maxLines] attribute
+/// of the [Text] widget used to display the error.
+///
+/// See also:
+///
+///  * [helperMaxLines], the equivalent but for the [InputDecoration.helperText]. ÀpÀİ€¨Àpp/// {@macro material_ui.inputDecoration.floatingLabelBehavior}
+///
+/// Defaults to [FloatingLabelBehavior.auto]. À!ÀŠ€­À!s/// {@macro material_ui.inputDecoration.floatingLabelAlignment}
+///
+/// Defaults to [FloatingLabelAlignment.start]. ÀĞÀ<€›ÀĞ€€/// Whether the input decorator's child is part of a dense form (i.e., uses
+/// less vertical space).
+///
+/// Defaults to false. ÀhÀÜ‚šÀh‚Y/// The padding for the input decoration's container.
+///
+/// The decoration's container is the area which is filled if
+/// [InputDecoration.filled] is true and bordered per the [border].
+/// It's the area adjacent to [InputDecoration.icon] and above the
+/// [InputDecoration.icon] and above the widgets that contain
+/// [InputDecoration.helperText], [InputDecoration.errorText], and
+/// [InputDecoration.counterText].
+///
+/// By default the [contentPadding] reflects [visualDensity], [isDense] and
+/// the type of the [border]. If [isCollapsed] is true then [contentPadding]
+/// is [EdgeInsets.zero]. ÀUÀ{€åÀU€Æ/// Whether the decoration is the same size as the input field.
+///
+/// A collapsed decoration cannot have [InputDecoration.labelText],
+/// [InputDecoration.errorText], or an [InputDecoration.icon]. À˜Àe<À˜/// The Color to use for the [InputDecoration.icon].
+///
+/// If [iconColor] is a [WidgetStateColor], then the effective
+/// color can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to the [ColorScheme.primary]. ÀäÀ¦IÀä/// The style to use for the [InputDecoration.prefixText].
+///
+/// If [prefixStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to the [hintStyle]. À3ÀôNÀ3#/// The Color to use for the [InputDecoration.prefixIcon].
+///
+/// If [prefixIconColor] is a [WidgetStateColor], then the effective
+/// color can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to the [ColorScheme.primary]. ÀèÀG‚¶Àè‚p/// The constraints to use for [InputDecoration.prefixIconConstraints].
+///
+/// This can be used to modify the [BoxConstraints] surrounding
+/// [InputDecoration.prefixIcon].
+///
+/// This property is particularly useful for getting the decoration's height
+/// less than the minimum tappable height (which is 48px when the visual
+/// density is set to [VisualDensity.standard]). This can be achieved by
+/// setting [isDense] to true and setting the constraints' minimum height
+/// and width to a value lower than the minimum tappable size.
+///
+/// If null, [BoxConstraints] with a minimum width and height of 48px is
+/// used. À;ÀDÀ;/// The style to use for the [InputDecoration.suffixText].
+///
+/// If [suffixStyle] is a [WidgetStateTextStyle], then the effective
+/// color can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to the [hintStyle]. À ŠÀKNÀ Š#/// The Color to use for the [InputDecoration.suffixIcon].
+///
+/// If [suffixIconColor] is a [WidgetStateColor], then the effective
+/// color can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to the [ColorScheme.primary]. À#?À ‚¶À#?‚p/// The constraints to use for [InputDecoration.suffixIconConstraints].
+///
+/// This can be used to modify the [BoxConstraints] surrounding
+/// [InputDecoration.suffixIcon].
+///
+/// This property is particularly useful for getting the decoration's height
+/// less than the minimum tappable height (which is 48px when the visual
+/// density is set to [VisualDensity.standard]). This can be achieved by
+/// setting [isDense] to true and setting the constraints' minimum height
+/// and width to a value lower than the minimum tappable size.
+///
+/// If null, [BoxConstraints] with a minimum width and height of 48px is
+/// used. À$›À#YNÀ$›"/// The style to use for the [InputDecoration.counterText].
+///
+/// If [counterStyle] is a [WidgetStateTextStyle], then the effective
+/// text style can depend on the [WidgetState.focused] state, i.e.
+/// if the [TextField] is focused or not.
+///
+/// If null, defaults to the [helperStyle]. À&?À$¬™À&?s/// If true the decoration's container is filled with [fillColor].
+///
+/// Typically this field set to true if [border] is an
+/// [UnderlineInputBorder].
+///
+/// The decoration's container is the area, defined by the border's
+/// [InputBorder.getOuterPath], which is filled if [filled] is
+/// true and bordered per the [border].
+///
+/// This property is false by default. À'¢À&JaÀ'¢</// The color to fill the decoration's container with, if [filled] is true.
+///
+/// By default the fillColor is based on the current [Theme].
+///
+/// The decoration's container is the area, defined by the border's
+/// [InputBorder.getOuterPath], which is filled if [filled] is
+/// true and bordered per the [border]. À(À'°iÀ(G/// The borderSide of the OutlineInputBorder with `color` and `weight`. À(|À(sÀ(|I/// The borderSide of the UnderlineInputBorder with `color` and `weight`. À*%À(–™À*%q/// The color to blend with the decoration's [fillColor] with, if [filled] is
+/// true and the container has the input focus.
+///
+/// By default the [focusColor] is based on the current [Theme].
+///
+/// The decoration's container is the area, defined by the border's
+/// [InputBorder.getOuterPath], which is filled if [filled] is
+/// true and bordered per the [border]. À,À*4ğÀ,Ä/// The color to blend with the decoration's [fillColor] with, if the
+/// decoration is being hovered over by a mouse pointer.
+///
+/// By default the [hoverColor] is based on the current [Theme].
+///
+/// The decoration's container is the area, defined by the border's
+/// [InputBorder.getOuterPath], which is filled if [filled] is
+/// true and bordered per the [border].
+///
+/// The container will be filled when hovered over even if [filled] is false. À1:À,)…À1:„Ñ/// The border to display when the [InputDecorator] does not have the focus and
+/// is showing an error.
+///
+/// See also:
+///
+///  * [InputDecorator.isFocused], which is true if the [InputDecorator]'s child
+///    has the focus.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [focusedBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is null.
+///  * [focusedErrorBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is non-null.
+///  * [disabledBorder], displayed when [InputDecoration.enabled] is false
+///    and [InputDecoration.errorText] is null.
+///  * [enabledBorder], displayed when [InputDecoration.enabled] is true
+///    and [InputDecoration.errorText] is null. À6XÀ1J…À6X„Î/// The border to display when the [InputDecorator] has the focus and is not
+/// showing an error.
+///
+/// See also:
+///
+///  * [InputDecorator.isFocused], which is true if the [InputDecorator]'s child
+///    has the focus.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [errorBorder], displayed when [InputDecorator.isFocused] is false
+///    and [InputDecoration.errorText] is non-null.
+///  * [focusedErrorBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is non-null.
+///  * [disabledBorder], displayed when [InputDecoration.enabled] is false
+///    and [InputDecoration.errorText] is null.
+///  * [enabledBorder], displayed when [InputDecoration.enabled] is true
+///    and [InputDecoration.errorText] is null. À;kÀ6j…À;k„Á/// The border to display when the [InputDecorator] has the focus and is
+/// showing an error.
+///
+/// See also:
+///
+///  * [InputDecorator.isFocused], which is true if the [InputDecorator]'s child
+///    has the focus.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [errorBorder], displayed when [InputDecorator.isFocused] is false
+///    and [InputDecoration.errorText] is non-null.
+///  * [focusedBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is null.
+///  * [disabledBorder], displayed when [InputDecoration.enabled] is false
+///    and [InputDecoration.errorText] is null.
+///  * [enabledBorder], displayed when [InputDecoration.enabled] is true
+///    and [InputDecoration.errorText] is null. À@zÀ;‚…À@z„º/// The border to display when the [InputDecorator] is disabled and is not
+/// showing an error.
+///
+/// See also:
+///
+///  * [InputDecoration.enabled], which is false if the [InputDecorator] is disabled.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [errorBorder], displayed when [InputDecorator.isFocused] is false
+///    and [InputDecoration.errorText] is non-null.
+///  * [focusedBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is null.
+///  * [focusedErrorBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is non-null.
+///  * [enabledBorder], displayed when [InputDecoration.enabled] is true
+///    and [InputDecoration.errorText] is null. ÀE†À@…ÀE†„»/// The border to display when the [InputDecorator] is enabled and is not
+/// showing an error.
+///
+/// See also:
+///
+///  * [InputDecoration.enabled], which is false if the [InputDecorator] is disabled.
+///  * [InputDecoration.errorText], the error shown by the [InputDecorator], if non-null.
+///  * [border], for a description of where the [InputDecorator] border appears.
+///  * [UnderlineInputBorder], an [InputDecorator] border which draws a horizontal
+///    line at the bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container.
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [errorBorder], displayed when [InputDecorator.isFocused] is false
+///    and [InputDecoration.errorText] is non-null.
+///  * [focusedBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is null.
+///  * [focusedErrorBorder], displayed when [InputDecorator.isFocused] is true
+///    and [InputDecoration.errorText] is non-null.
+///  * [disabledBorder], displayed when [InputDecoration.enabled] is false
+///    and [InputDecoration.errorText] is null. ÀKøÀE˜†fÀKø†/// The shape of the border to draw around the decoration's container.
+///
+/// If [border] is a [WidgetStateInputBorder], then the effective border can
+/// depend on the [WidgetState.focused] state, i.e. if the [TextField] is
+/// focused or not.
+///
+/// The decoration's container is the area which is filled if [filled] is
+/// true and bordered per the [border]. It's the area adjacent to
+/// [InputDecoration.icon] and above the widgets that contain
+/// [InputDecoration.helperText], [InputDecoration.errorText], and
+/// [InputDecoration.counterText].
+///
+/// The border's bounds, i.e. the value of `border.getOuterPath()`, define
+/// the area to be filled.
+///
+/// This property is only used when the appropriate one of [errorBorder],
+/// [focusedBorder], [focusedErrorBorder], [disabledBorder], or [enabledBorder]
+/// is not specified. This border's [InputBorder.borderSide] property is
+/// configured by the InputDecorator, depending on the values of
+/// [InputDecoration.errorText], [InputDecoration.enabled],
+/// [InputDecorator.isFocused] and the current [Theme].
+///
+/// Typically one of [UnderlineInputBorder] or [OutlineInputBorder].
+/// If null, InputDecorator's default is `const UnderlineInputBorder()`.
+///
+/// See also:
+///
+///  * [InputBorder.none], which doesn't draw a border.
+///  * [UnderlineInputBorder], which draws a horizontal line at the
+///    bottom of the input decorator's container.
+///  * [OutlineInputBorder], an [InputDecorator] border which draws a
+///    rounded rectangle around the input decorator's container. ÀLòÀLÀLò€İ/// Typically set to true when the [InputDecorator] contains a multiline
+/// [TextField] ([TextField.maxLines] is null or > 1) to override the default
+/// behavior of aligning the label with the center of the [TextField]. ÀOšÀM	‚œÀOš‚\/// Defines minimum and maximum sizes for the [InputDecorator].
+///
+/// Typically the decorator will fill the horizontal space it is given. For
+/// larger screens, it may be useful to have the maximum width clamped to
+/// a given value so it doesn't fill the whole screen. This property
+/// allows you to control how big the decorator will be in its available
+/// space.
+///
+/// If null, then the decorator will fill the available width with
+/// a default height based on text size.
+///
+/// See also:
+///
+///  * [InputDecoration.constraints], which can override this setting for a
+///    given decorator. ÀSEÀOªƒ¨ÀSEƒY/// Defines how compact the decoration's layout will be.
+///
+/// The vertical aspect of the default or user-specified [contentPadding] is adjusted
+/// automatically based on [visualDensity].
+///
+/// When the visual density is [VisualDensity.compact], the vertical aspect of
+/// [contentPadding] is reduced by 8 pixels.
+///
+/// When the visual density is [VisualDensity.comfortable], the vertical aspect of
+/// [contentPadding] is reduced by 4 pixels.
+///
+/// When the visual density is [VisualDensity.standard] vertical aspect of
+/// [contentPadding] is not changed.
+///
+/// If null, defaults to [ThemeData.visualDensity].
+///
+/// See also:
+///
+///  * [ThemeData.visualDensity], which specifies the [visualDensity] for all widgets
+///    within a [Theme].
+///  * [InputDecoration.visualDensity], which can override this setting for a
+///    given decorator. ÀS²ÀSWpÀS²>/// {@macro material_ui.inputDecoration.supportingTextPadding}  ÀlCÀlDÀlCÀlCƒQÀlW   &  ÀTVÀTVÀTa   ÀTqÀTqÀT|   ÀT”ÀT”ÀTŸ   ÀT°ÀT°ÀTµ   ÀTÉÀTÉÀTÔ   ÀTãÀTãÀTí   ÀUÀUÀU   ÀUÀUÀU%   ÀU5ÀU5ÀU:   ÀUMÀUM,ÀUd   ÀUÀU.ÀU—   ÀU³ÀU³ÀU¹   ÀUÆÀUÆ"ÀUÚ   ÀUîÀUîÀUô   ÀVÀVÀV   ÀVÀVÀV&   ÀV7ÀV7ÀV>   ÀVSÀVS%ÀVc   ÀV~ÀV~ÀV‰   ÀVšÀVšÀV¡   ÀV¶ÀV¶%ÀVÆ   ÀVáÀVáÀVì   ÀVşÀVşÀW   ÀWÀWÀW   ÀW&ÀW&!ÀW2   ÀWMÀWMÀWY   ÀWlÀWlÀWs   ÀWƒÀWƒÀWŠ   ÀWšÀWšÀW§   ÀW¸ÀW¸ÀWÅ   ÀWØÀWØÀWå   ÀWıÀWıÀX
+   ÀXÀXÀX+   ÀX>ÀX>ÀXK   ÀXWÀXWÀX]   ÀXuÀXuÀX…   ÀX–ÀX–ÀX¥   ÀX¸ÀX¸)ÀXÌ  ÀSÌÀSÌÀTG]/// Creates a copy of this object but with the given fields replaced with the
+/// new values.   ÀdPÀdPÀdj  ÀaéÀaéŠVÀdJ‚1/// Returns a copy of this InputDecorationThemeData where the non-null fields in
+/// the given InputDecorationThemeData override the corresponding nullable fields
+/// in this InputDecorationThemeData.
+///
+/// The non-nullable fields of InputDecorationThemeData, such as
+/// [floatingLabelBehavior], [isDense], [isCollapsed], [filled], and
+/// [alignLabelWithHint] cannot be overridden.
+///
+/// In other words, the fields of the provided [InputDecorationThemeData]
+/// are used to fill in the unspecified and nullable fields of this
+/// InputDecorationThemeData.   ÀoµÀoµÀo¼ Ào˜Ào™Ào˜Ào˜ˆÀo²    ÀwàÀwà&Àwü Àw»Àw¼Àw»Àw»˜nÀwÌ ÀlÀmÀ 6À 6À õÀ}‚5/// Defines the default appearance of [InputDecorator]s.
+///
+/// Descendant widgets obtain the current theme's [InputDecorationThemeData] using
+/// [InputDecorationTheme.of]. When a widget uses [InputDecorationTheme.of], it is
+/// automatically rebuilt if the theme later changes.
+///
+/// The [InputDecoration.applyDefaults] method is used to combine an input
+/// decoration theme with an [InputDecoration] object.
+///
+/// See also:
+///
+///  * [ThemeData.inputDecorationTheme], which specifies an input decoration theme as
+///    part of the overall Material theme.  Àx À‘      À’À’À— À¢À§À¨ÀrÀr8    ÀÁÀ®ÀÁ 	  ÀÍÀÎÀÍÀÍÀè   À‘ìÀ‘íÀ‘ìÀ‘ìÀ’   À“À“À“À“‚À“'   À•(À•)À•(À•(xÀ•C   À–¤À–¥À–¤À–¤~À–¿   À˜&À˜'À˜&À˜&äÀ˜=   ÀšÀšÀšÀšæÀš%   À›øÀ›ùÀ›øÀ›øìÀœ   ÀèÀéÀèÀè‚RÀÿ    À-À-À3     ¼–¼–N¼ßF/// The label will always be positioned within the content, or hidden. ¼é¼éJ½/C/// The label will float when the input is focused, or has content. ½8½8;½m2/// The label will always float above the content.    »:»:‚<¼|</// Defines **how** the floating label should behave.
+///
+/// See also:
+///
+///  * [InputDecoration.floatingLabelBehavior] which defines the behavior for
+///    [InputDecoration.label] or [InputDecoration.labelText].
+///  * [FloatingLabelAlignment] which defines **where** the floating label
+///    should displayed.   À DÀ DÀ D  À DÀ DÀ D  À DÀ DÀ D  À D!À D!À D!  À D)À D)À D)  À D3À D3À D3  À D=À D=
+À D=  À DKÀ DK
+À DK  À DYÀ DYÀ DY  À DhÀ DhÀ Dh  À DsÀ Ds	À Ds     À CîÀ Cî€‘À Có       „ã„ë„ı„ì„ø„ú„Ì„½A„Ì … …&…'…… 4… …W…C…6%…C †À†ª†&†ª ‡}‡\‡O2‡\ ‰a‰i‰z‰j‰v‰x‰B‰3H‰B   ‡„‡„b‡Œ   ‡ç‡ç\‡ï    €˜  package:flutter/widgets.dart  €Ë  dropdown.dart  €ë  ink_well.dart    	tabs.dart  '  text_field.dart  I  text_form_field.dart ˜ &p€€€¾€Â€â@gpq¯°İ‚‚0‚W‚X‚t‚‚¦‚¿‚à‚üƒƒ2ƒLƒaƒ{ƒ|ƒ±ƒ²ƒÊƒâ„ „„'„½… …6…]…^…«…Ï†!†=††Å†Æ‡‡O‡ƒ‡„‡çˆDˆEˆˆ‚ˆÄ‰‰3‰}‰~‰Â‰áŠŠ"ŠAŠ^ŠyŠŠ¨Š®Š²Š³ŠËŠë‹‹$‹;‹T‹Z‹^‹_‹k‹Ì‹ïŒŒ$Œ*ŒVŒjŒpŒÇŒËŒÌŒØ9klx§©ªÛ?@LŸ ñ#;Wz”´Ëì	+NTU€¢Êç‘‘%‘I‘s‘t‘Ø‘Ù‘å’’T’„’µ’Û’÷““@“m“É“Ø”<”D”J”K”b”p”‚””º”ã••••••V•’•É•ü–#–D–w–{–|–ˆ–·–¹–º——Q—š—º—ê˜˜˜6˜V˜s˜‘˜¯˜µ˜¶˜Ò˜ï™™0™J™c™d™p™²™´™µššWšXš€š²šÛšı›%›I›J›V›k›‚›³›Ôœ œœœnœ–œ±œÑ R®¯ÿaefr… ÅåŸŸŸŸŸ*Ÿ_Ÿ…Ÿ²   * ? E z Ì¡0¡6¡k¡Š¡³¡Â¡ë¡ó¡ù¡ı¡ş¢
+¢1¢I¢w¢§¢Ã¢Ù¢ú££1£J£u££Á£æ¤¤:¤C¤J¤N¤P¤Q¤“¤Ò¥¥0¥G¥[¥l¥¥—¥°¥À¥Ô¥é¦¦¦¦&¦>¦Z¦z¦—¦®¦É¦è§§§§K§M§N§¨§ğ¨0¨a¨b¨Š¨¨¯¨°¨ı©G©H©T©i©€©Ô©éªª&ªCªcªiª•ª™ªšª¦ª¹ªÔªéªíªî«««G«O«S«T«`«‹«««¬«×¬
+¬7¬l¬”¬Ä¬î­ ­!­i­½®®0®„®…®¢®Ã®á¯¯9¯Y¯x¯·¯Ù¯ø°°&°.°4°8°9°S°“°©°À°İ±(±7±T±f±ˆ±±±Ü²²:²I²R²Y²]²^²w²µ²í³³U³®³´³È³ğ´
+´%´d´…´§´Ñ´ûµ,µNµzµµ²µÊµò¶ ¶Q¶†¶º¶Ï¶Ş¶ë¶ö¶ÿ··
+···>·a·v····Æ·Ş·ô·ü¸¸¸&¸<¸S¸z¸‰¸ ¸¶¸¾¸Ä¸Å¸í¹	¹¹¹8¹U¹[¹\¹q¹…¹¡¹»º
+º&º3ºLºWº`ºfºgº}º‘º­ºÇ»»»» »!»3»7»9»:»p»t»‚»†»Ô¼¼^¼w¼”¼İ¼æ¼ç½-½5½6½k½u½w½x½¿½Õ½Ù½ç½ë¾;¾z¾É¾Ø¾ã¿¿O¿P¿Œ¿Ÿ¿ ¿ì¿òÀ @=À @CÀ @À @İÀ @ŞÀ A$À ArÀ AsÀ AÀ A¢À A£À A¯À AÒÀ AôÀ BÀ BÀ B9À BMÀ BSÀ B‘À B•À B–À B½À BÕÀ CÀ C1À CrÀ CyÀ C}À C~À CŠÀ C±À C³À C´À CîÀ DÀ DÀ DÀ DÀ D'À D1À D;À DIÀ DWÀ DfÀ DqÀ D~À D€À DÀ D¼À DÇÀ DÛÀ DñÀ EÀ E2À EYÀ E‚À E¬À EÆÀ EãÀ F	À F$À F?À F`À F|À F À FÅÀ FÔÀ FäÀ FôÀ GÀ GÀ G%À G:À GOÀ GeÀ GwÀ G‹À G«À G±À G²À GàÀ GúÀ HÀ HDÀ H{À H—À HºÀ HÛÀ HòÀ IÀ I-À IFÀ IeÀ I…À I›À I²À IÉÀ IßÀ I÷À JÀ J+À JGÀ JdÀ J}À J˜À JÎÀ JÏÀ JÛÀ JşÀ K À K3À K9À KeÀ KyÀ KÀ K¢À KÔÀ L À L<À L|À L¾À LàÀ MÀ MBÀ MfÀ MŠÀ MºÀ MàÀ NÀ NNÀ NlÀ NŒÀ N¬À NÊÀ NìÀ OÀ O8À ObÀ OÀ O²À OÚÀ PÀ PÀ PÀ P)À PLÀ P`À PyÀ P”À P°À P¼À PËÀ PãÀ PğÀ PıÀ QÀ QÀ Q4À QKÀ QUÀ Q`À QkÀ QuÀ QÀ QÀ QîÀ QóÀ QõÀ QöÀ RBÀ RŠÀ RÂÀ RâÀ SÀ S(À SDÀ SgÀ SÀ S¥À S«À S¬À SÕÀ SîÀ TÀ T?À TRÀ TTÀ TUÀ T›À TÅÀ UÀ U$À UCÀ UeÀ U†À U¤À UÀÀ UŞÀ UûÀ VÀ VÀ VUÀ V„À V½À VõÀ W-À W.À WkÀ WªÀ WéÀ X&À XgÀ X¨À XñÀ Y:À Y…À YÈÀ ZÀ ZÀ ZCÀ ZOÀ ZtÀ ZÂÀ ZÚÀ ZçÀ ZõÀ [À [À [*À [9À [GÀ [TÀ [hÀ [xÀ [ŠÀ [‘À [•À [–À [ÃÀ [ŞÀ \À \$À \2À \8À \QÀ \hÀ \lÀ \mÀ \¢À \ÂÀ \íÀ ]À ]À ]$À ]@À ]WÀ ][À ]\À ]À ]¬À ]ÕÀ ]÷À ^À ^À ^&À ^=À ^AÀ ^BÀ ^wÀ ^ÃÀ _!À _JÀ _~À _¥À _³À _¹À _şÀ `JÀ `lÀ `zÀ `€À ` À `·À `»À `¼À `àÀ `óÀ aÀ a0À a>À aDÀ a\À a|À a€À aÀ a¡À aºÀ aÖÀ aóÀ bÀ bÀ bÀ b4À b8À b9À b]À bxÀ b–À bµÀ bÃÀ bÉÀ báÀ bøÀ büÀ bıÀ cLÀ cYÀ cxÀ c»À c¿À cÀÀ dÀ dÀ dÀ dYÀ dqÀ d‡À dÀ d§À d¿À dÅÀ dãÀ dÿÀ eÀ eÀ eÀ e6À e<À eTÀ ekÀ eƒÀ e¥À e½À eÅÀ eËÀ eÌÀ eåÀ eüÀ fÀ f À f<À fBÀ f\À ftÀ fzÀ f—À f²À f¸À fÒÀ fíÀ gÀ gÀ gÀ gÀ gMÀ g}À g¹À géÀ h%À hUÀ h—À häÀ i>À iWÀ i[À i\À i¬À j	À jOÀ jSÀ jTÀ j®À j¯À jøÀ jùÀ kQÀ kRÀ k‡À k°À kØÀ lÀ lÀ lVÀ l³À lÓÀ lÚÀ lÛÀ m À mzÀ mÁÀ nÀ n	À ngÀ nhÀ n©À n¼À nÂÀ nÃÀ oÀ o~À o¹À oºÀ pÀ p†À pÕÀ qÀ q6À q–À q¶À r	À r1À r‰À rîÀ ròÀ róÀ s@À sÀ sÒÀ sõÀ tÀ t?À tnÀ tuÀ tÀ t¯À tıÀ u À umÀ u¼À v
+À vSÀ vxÀ vÀ v€À vÀÀ vÁÀ vöÀ wÀ wxÀ wÀÀ wèÀ wïÀ x;À x]À x˜À xÏÀ xØÀ xßÀ y2À yTÀ y±À zÀ zÀ zÀ zÀ zbÀ z‹À zÜÀ {
+À {*À {JÀ {QÀ {RÀ {…À {¸À {ëÀ {ÿÀ |8À |kÀ |À |¸À |ãÀ }À }pÀ }ÒÀ }ÓÀ ~À ~"À ~8À ~UÀ ~sÀ ~®À ~èÀ ~óÀ À .À gÀ ¡À ¨À ©À ÑÀ ÜÀ €À €&À €OÀ €kÀ €„À €ÅÀ )À KÀ uÀ ‚À ¡À ÈÀ äÀ ‚9À ‚‡À ‚À ‚‘À ‚İÀ ƒÀ ƒÀ ƒ>À ƒhÀ ƒrÀ ƒ¹À ƒìÀ ƒõÀ „!À „"À „cÀ „‘À „ßÀ „øÀ …À …À …"À …#À …sÀ …À …çÀ †"À †4À †OÀ †¨À †µÀ †¿À †äÀ †åÀ ‡À ‡5À ‡’À ‡¹À ‡ÍÀ ˆÀ ˆrÀ ˆŸÀ ˆ­À ˆõÀ ˆöÀ ‰9À ‰bÀ ‰³À ‰ËÀ ‰ÒÀ Š"À Š#À Š…À ŠçÀ ŠèÀ ‹6À ‹HÀ ‹À ‹àÀ ŒÀ Œ8À ŒbÀ ŒiÀ ŒµÀ ŒÛÀ À =À FÀ †À À À ÇÀ  À KÀ `À rÀ ‘À «À ÃÀ İÀ ÿÀ À #À ‚À ˜À ¼À À EÀ bÀ ·À ¸À ‘À ‘2À ‘~À ‘³À ‘ÂÀ ‘ÃÀ ’À ’cÀ ’¬À ’ùÀ “GÀ “À “ÍÀ ”À ”mÀ ”˜À ”øÀ ”ùÀ •GÀ •kÀ •ˆÀ •œÀ •¼À •ÙÀ •ùÀ –À –>À –‘À –áÀ —*À —+À —FÀ —cÀ —¶À —¿À —úÀ ˜JÀ ˜…À ˜ÅÀ ˜ÎÀ ™À ™hÀ ™©À ™ÔÀ š8À škÀ š¼À šàÀ šüÀ ›À ›:À ›UÀ ›^À ›kÀ ›ÅÀ œÀ œÀ œ	À œ-À œWÀ œÀ œ™À œÇÀ œÙÀ œ÷À DÀ MÀ TÀ XÀ YÀ §À øÀ GÀ ‘À áÀ Ÿ2À Ÿ@À ŸcÀ ŸuÀ ŸˆÀ Ÿ˜À ŸÁÀ ŸÇÀ  À  XÀ  ŠÀ  °À  ÕÀ ¡À ¡
+À ¡À ¡À ¡JÀ ¡šÀ ¡àÀ ¢À ¢AÀ ¢zÀ ¢À ¢µÀ £À £<À £`À £wÀ £›À £ÃÀ ¤À ¤#À ¤$À ¤0À ¤cÀ ¤³À ¤ùÀ ¥À ¥ZÀ ¥“À ¥©À ¥ÎÀ ¦-À ¦UÀ ¦yÀ ¦À ¦´À ¦ÜÀ §8À §<À §=À §zÀ §À §¯À §ÈÀ §ÚÀ §âÀ ¨À ¨!À ¨4À ¨À ¨²À ¨íÀ ¨ñÀ ¨òÀ ¨şÀ ©1À ©hÀ ©¢À ©£À ©ÑÀ ªÀ ªÀ ª]À ª€À ª‹À ª’À ª“À ªÖÀ «"À «#À «fÀ «²À «³À ¬À ¬À ¬nÀ ¬ªÀ ¬õÀ ­8À ­9À ­~À ­ØÀ ®À ®JÀ ®UÀ ®\À ®µÀ ¯À ¯)À ¯zÀ ¯ÃÀ ¯ıÀ °À °À °?À °À °€À °»À °ûÀ °üÀ ±-À ±zÀ ±…À ±ŒÀ ±ÚÀ ±çÀ ²À ²À ²?À ²RÀ ²fÀ ²zÀ ²’À ²“À ²´À ²ÑÀ ³À ³+À ³KÀ ³fÀ ³“À ³¥À ³ºÀ ³ÒÀ ³êÀ ´À ´MÀ ´¬À ´ÂÀ ´æÀ ´çÀ µ8À µ<À µ=À µIÀ µ|À µ¥À µ©À µªÀ µ¶À µøÀ ¶!À ¶:À ¶LÀ ¶RÀ ¶À ¶ËÀ ¶ÏÀ ¶ĞÀ ¶úÀ ·À ·À ·#À ·À ·¨À ·ÁÀ ·ÓÀ ·ÙÀ ¸À ¸ À ¸UÀ ¸yÀ ¸€À ¸ŸÀ ¸ÉÀ ¸ïÀ ¹GÀ ¹‘À ¹ìÀ º5À ºAÀ ºZÀ º^À º_À ºkÀ º¡À ºÕÀ ºèÀ »À »AÀ »HÀ »wÀ »{À »|À »ˆÀ »¡À »ÚÀ »öÀ ¼*À ¼=À ¼oÀ ¼À ¼—À ¼ÆÀ ½À ½[À ½\À ½À ½À ½ÁÀ ½ŞÀ ¾À ¾BÀ ¾vÀ ¾À ¾ÃÀ ¾óÀ ¿À ¿HÀ ¿QÀ ¿ŠÀ ¿À ¿‘À ¿ÃÀ ¿öÀ ÀFÀ ÀcÀ ÀiÀ ÀjÀ À‚À À²À ÀğÀ ÁÀ ÁÀ Á9À Á?À Á@À ÁjÀ Á·À ÁäÀ ÂHÀ Â¬À Â­À ÂäÀ ÃÀ ÃÀ Ã\À ÃÀ Ã§À ÄÀ Ä]À Ä’À ÄÃÀ ÄûÀ ÅÀ Å%À ÅXÀ ÅÀ ÅÔÀ ÅáÀ ÅëÀ Æ	À ÆUÀ ÆwÀ Æ‘À Æ¬À ÆñÀ ÇÀ Ç]À Ç’À ÇÜÀ ÈÀ ÈÀ È>À ÈqÀ È¢À ÈØÀ ÈåÀ ÈïÀ ÈõÀ ÈöÀ É#À ÉXÀ ÉƒÀ ÉÀ ÉÖÀ ÉßÀ ÉüÀ ÊÀ ÊÀ Ê À Ê>À ÊHÀ ÊlÀ Ê—À ÊçÀ ËÀ Ë!À ËKÀ ËWÀ ËvÀ Ë§À ËèÀ ËıÀ Ì<À ÌJÀ ÌVÀ ÌvÀ ÌÀÀ ÌÌÀ ÌëÀ Í*À Í6À ÍTÀ Í‘À ÍÀ ÍÁÀ ÍèÀ ÎÀ Î@À ÎSÀ Î{À Î‡À Î§À ÎØÀ ÎäÀ ÎõÀ ÎÿÀ ÏÀ Ï'À ÏKÀ ÏvÀ Ï­À ÏÔÀ ÏçÀ ĞÀ ĞÀ Ğ<À ĞmÀ ĞšÀ Ğ¯À ĞÚÀ ĞèÀ ĞôÀ ÑÀ ÑIÀ ÑUÀ ÑtÀ ÑŸÀ Ñ«À ÑÉÀ ÑóÀ ÑÿÀ Ò#À ÒJÀ Ò–À Ò»À ÒÎÀ ÒöÀ ÓÀ Ó"À ÓhÀ ÓtÀ Ó…À ÓÀ Ó•À Ó–À Ó¯À ÓíÀ Ô/À ÔyÀ ÔÄÀ ÕÀ ÕBÀ ÕaÀ ÕÀ Õ©À ÕïÀ ÖQÀ Ö]À ÖÀ ÖÑÀ ×À ×)À ×6À ×7À ×WÀ ×¨À ×ùÀ ØMÀ ØuÀ Ø»À ØæÀ Ù-À ÙBÀ ÙNÀ ÙÀ ÙÁÀ ÚÀ ÚÀ Ú&À Ú.À ÚyÀ Ú†À Ú¯À ÚØÀ ÚŞÀ ÚâÀ ÚãÀ Û À ÛHÀ ÛLÀ ÛMÀ ÛYÀ ÛÀ ÛµÀ ÛĞÀ ÜÀ Ü"À Ü(À Ü)À ÜAÀ ÜBÀ Ü[À Ü›À ÜÔÀ İÀ İMÀ İ—À İ×À ŞÀ ŞRÀ ŞÀ ŞÅÀ ßÀ ßWÀ ßÀ ß·À àÀ à:À àXÀ àÀ àÓÀ à÷À á\À áwÀ á‘À á°À áêÀ â*À âJÀ â£À ãÀ ãÀ ãCÀ ãfÀ ã†À ãßÀ ä@À äLÀ äTÀ ä©À ääÀ å-À åXÀ å“À åÄÀ åéÀ æÀ æÀ æ-À æBÀ ænÀ æwÀ æ„À æ˜À æÀ æŸÀ æ²À æÇÀ æÜÀ æõÀ çÀ ç,À çAÀ çGÀ ç[À çuÀ ç‹À çÀ çÀ çœÀ çàÀ èÀ èUÀ èeÀ èŠÀ èÏÀ èÕÀ éÀ é
+À éÀ éÀ éDÀ éEÀ éQÀ éŸÀ éÍÀ êÀ êMÀ ê{À êªÀ êÔÀ êôÀ ëÀ ëUÀ ë–À ë£À ë°À ëÇÀ ëÑÀ ëãÀ ëëÀ ì%À ìYÀ ìqÀ ìÀ ìÎÀ íÀ íAÀ íLÀ íUÀ íhÀ í}À í…À í‹À íÀ í¡À í¢À ííÀ îÀ î"À îcÀ îdÀ î¬À îÍÀ îşÀ ï3À ïdÀ ï™À ï À ï¡À ïÏÀ ğÀ ğGÀ ğPÀ ğiÀ ğÂÀ ğÑÀ ğıÀ ñÀ ñÀ ñÀ ñMÀ ñiÀ ñmÀ ñnÀ ñzÀ ñÁÀ òÀ òÀ òÀ òÀ òrÀ ò‡À ò¬À òÊÀ òëÀ óÀ ó(À óCÀ óIÀ óJÀ ójÀ óÀ ó²À óàÀ óøÀ ôÀ ôÀ ôÀ ô\À ô]À ôiÀ ô˜À ô³À ôâÀ õÀ õDÀ õsÀ õ¦À õÙÀ öÀ öOÀ öŒÀ öÁÀ öúÀ ÷À ÷À ÷À ÷À ÷QÀ ÷oÀ ÷À ÷±À ÷ÓÀ ÷ÿÀ øÀ ø3À ødÀ økÀ øoÀ øpÀ ø|À øÎÀ øßÀ øÿÀ ùÀ ù7À ùeÀ ù‰À ù°À ù´À ù¶À ù·À ùâÀ ù÷À úÀ ú)À ú9À úIÀ údÀ ú„À úŠÀ ú‹À ú©À ú¿À úÙÀ úğÀ ûÀ û?À û@À ûLÀ ûsÀ û–À ûªÀ ûÆÀ ûêÀ ü
+À ü4À üXÀ üˆÀ ü¤À üËÀ üõÀ ıDÀ ıQÀ ı\À ıeÀ ılÀ ıpÀ ırÀ ısÀ ı¯À ı³À ıÿÀ şNÀ ş˜À şäÀ şèÀ ÿ/À ÿ3À ÿ‚À ÿ´À ÿ¸À 	À TÀ pÀ tÀ ‚À †À ÎÀ	ÀSÀpÀÀàÀùÀÿÀPÀ_ÀxÀ‡À¥À¹ÀÍÀéÀÀ"À<ÀVÀfÀlÀmÀ©À¯ÀşÀ8À\À]À©ÀåÀëÀ3ÀeÀkÀ¶ÀâÀ ÀÀFÀdÀeÀ¢ÀĞÀÑÀúÀ ÀPÀ^ÀdÀ}ÀƒÀ“À™ÀåÀ6ÀFÀ^À_À§À­ÀìÀ	5À	kÀ	qÀ	ŠÀ	£À	¤À	ïÀ	õÀ
+DÀ
+”À
+ À
+¦À
+òÀAÀ~À„ÀÀ³À´ÀÜÀâÀ2À>ÀDÀ]ÀsÀtÀ¤ÀªÀíÀÀÀQÀqÀwÀ¹ÀÀÀÀYÀZÀ¤ÀòÀ>ÀƒÀ¨À®ÀëÀ#À†À¤À¨À©ÀµÀúÀ%ÀyÀÙÀ ÀxÀ»À¿ÀÁÀÂÀÀVÀŒÀÆÀşÀJÀ[À£ÀªÀÉÀÎÀ3À{À‚À¡À¦ÀÀKÀrÀwÀ×ÀÀCÀHÀIÀUÀjÀÀ‚ÀãÀÀKÀsÀ“ÀÂÀÉÀÊÀ*À.À/À;À\ÀÀ À¡ÀËÀ+ÀvÀzÀ{À‡ÀšÀÂÀéÀÀ*ÀKÀ`ÀdÀeÀ~ÀÀËÀÓÀ×ÀØÀÀ%À‡ÀˆÀ¸ÀâÀ4ÀvÀœÀ¿ÀÀÀÀ2ÀWÀŸÀ À¬ÀÙÀùÀ(ÀKÀQÀRÀsÀÌÀÍÀ (À bÀ À À ÉÀ ÑÀ ×À ØÀ!À!GÀ!HÀ!ªÀ!ÈÀ!ŞÀ!óÀ!ùÀ!ıÀ!şÀ"6À"cÀ"»À"ÚÀ"ÿÀ#À#À#DÀ#JÀ#_À#‹À#‘À#¯À#ÑÀ#×À$)À$?À$À$ØÀ$ŞÀ$÷À$ûÀ$üÀ%LÀ%qÀ%¡À%ÂÀ%ÈÀ%ğÀ&@À&FÀ&’À&–À&—À&ÅÀ'À'9À'?À'yÀ'}À'~À'ÎÀ(À(fÀ(jÀ(kÀ(ˆÀ(±À(ØÀ(ŞÀ)3À){À)ÊÀ)ÎÀ)ÏÀ)ìÀ*À*<À*BÀ*—À*ßÀ+.À+2À+3À+oÀ+¸À,	À,À,7À,–À,šÀ,›À,ÛÀ-$À-%À-oÀ-¬À.À.lÀ.mÀ.ÍÀ.ÎÀ.úÀ/À/8À/NÀ/lÀ/pÀ/qÀ/ºÀ/÷À0QÀ0µÀ0¶À1À1À19À1fÀ1–À1·À1ÔÀ1ëÀ1ïÀ1ğÀ2MÀ2À2±À2ÄÀ2ËÀ3À3aÀ3gÀ3–À3ÔÀ3ÛÀ3ÜÀ4À4=À4PÀ4WÀ4XÀ4„À4¥À4ÆÀ4ÜÀ4úÀ4şÀ4ÿÀ5UÀ5À5œÀ5¯À6 À6À6À6ZÀ6„À6 À6³À6×À6ÛÀ6ÜÀ7À7DÀ7lÀ7•À7»À7ÀÀ7ÁÀ8À8:À8ƒÀ8©À8ªÀ8ëÀ9 À9À9À97À9LÀ9RÀ9SÀ9uÀ9•À9ğÀ:À:EÀ:šÀ:³À:ÀÀ:ËÀ:ÚÀ:úÀ;TÀ;_À;gÀ;tÀ;’À;²À;èÀ;ùÀ<%À<`À<‡À<›À<µÀ<ÉÀ<ŞÀ<éÀ<òÀ<øÀ<üÀ<ıÀ="À=#À=rÀ=£À=ÆÀ>À>#À>$À>iÀ>mÀ>nÀ>ÅÀ?À?À?À? À?GÀ?zÀ?×À@À@PÀ@}À@«À@øÀ@ùÀAEÀA…ÀA†ÀAĞÀBÀBAÀBSÀBŠÀBªÀBÇÀB×ÀBîÀCÀCEÀC[ÀCÀCÓÀCõÀD$ÀD1ÀDjÀDˆÀD¥ÀDÒÀE'ÀEOÀEpÀE~ÀEœÀEñÀF$ÀFRÀF˜ÀF§ÀF­ÀF®ÀFÇÀFæÀG5ÀGQÀG¦ÀG³ÀHÀHÀH>ÀH?ÀHnÀH„ÀH›ÀHÈÀHıÀI*ÀIHÀIOÀIPÀIcÀI¡ÀIÁÀIíÀJÀJIÀJhÀJ‹ÀJ±ÀJ¾ÀJûÀK*ÀKsÀK~ÀKÀKÈÀKìÀLÀLHÀLtÀLšÀLıÀMÀM4ÀMJÀMsÀM¦ÀMÎÀNÀN!ÀN.ÀN9ÀNBÀNHÀNIÀN ÀN÷ÀNøÀOÀOgÀOuÀOÀO½ÀPÀPÀP2ÀPHÀPzÀP£ÀQÀQaÀQ‘ÀQ·ÀQÃÀQÓÀQÔÀQùÀRÀRAÀRjÀRÎÀS(ÀSXÀS~ÀSŠÀSšÀS›ÀSÏÀTÀTÀT ÀT`ÀT–ÀT—ÀTÈÀT×ÀTîÀUÀU8ÀU|ÀU¢ÀVÀV+ÀV<ÀVKÀVXÀVYÀV–ÀV¥ÀV·ÀVÕÀVôÀWÀWDÀWiÀW†ÀW¾ÀWöÀX"ÀX^ÀX›ÀX´ÀXËÀXóÀYÀYeÀY‰ÀYÀYÈÀY÷ÀZ!ÀZiÀZ³ÀZÎÀ[À[PÀ[gÀ[À[ÍÀ\À\À\-À\@À\QÀ\`À\mÀ\nÀ\«À\ºÀ\ÌÀ\êÀ]	À])À]YÀ]~À]›À]ÓÀ^À^7À^sÀ^°À^ÉÀ^àÀ_À_/À_zÀ_À_³À_İÀ`À`6À`~À`ÈÀ`ãÀa/ÀaeÀa|Àa¢ÀaâÀbÀb-ÀbBÀbUÀbfÀbuÀb‚ÀbƒÀb°ÀbÌÀbíÀcÀcOÀc€ÀcŸÀcÆÀcıÀd,Àd3Àd4ÀdIÀdoÀd“ÀdäÀdÿÀeÀe7ÀeLÀeoÀe‘Àe¨Àe¾ÀfÀfAÀf{Àf†ÀfÀf•Àf–ÀfåÀgÀgQÀgŠÀg¬ÀgÍÀgÔÀh/ÀhƒÀh’Àh¼ÀiÀi(ÀisÀi—Ài¤Ài¥ÀjÀjÀj"ÀjeÀj“Àj¢ÀjÌÀjçÀkÀkSÀk‚ÀkÀkÒÀl	Àl;ÀlHÀlIÀlyÀlŸÀl ÀlÃÀläÀm3ÀmWÀmªÀmçÀnÀnDÀn]Àn…ÀnŸÀnÃÀoÀoiÀoÀoÚÀp+Àp:Àp‡ÀpÔÀqÀq0ÀqXÀqrÀq–ÀqçÀr8Àr\Àr§ÀröÀrşÀsÀs,ÀsCÀsiÀsÀs£ÀsõÀtHÀtjÀt·ÀuÀuÀuÀu%Àu=ÀugÀuÀuœÀuıÀvÀvÀvÀv.ÀvMÀvuÀv£Àv¿ÀvñÀw5ÀwsÀw‹ÀwªÀwîÀxÀx-ÀxSÀxÀx¸ÀxÌÀxâÀxøÀyÀy$Ày<Ày\Ày|ÀyÀy¸ÀyÖÀzÀzÀzCÀzeÀz˜Àz´ÀzÓÀzÚÀzÛÀ{(À{vÀ{ÃÀ|À|ZÀ|§À|ïÀ}*À}{À}³À}´À~ À~À~AÀ~`À~¦À~¬À~¿À~ÃÀ~ÅÀ~ÆÀÀ#À'ÀvÀ»À€À€À€À€"À€rÀ€¾ÀÀ\À¢À¦À‚À‚À‚PÀ‚™À‚ÀÀ‚ÄÀƒÀƒÀƒ$Àƒ(Àƒ:Àƒ>Àƒ„ÀƒĞÀ„À„À„~À„‚À„ÌÀ…À…<À…@À…‰À…À… À…¤À…¶À…ºÀ†	À†SÀ†šÀ†À‡ À‡À‡NÀ‡—À‡¾À‡ÂÀˆÀˆÀˆ"Àˆ&Àˆ8Àˆ<Àˆ…ÀˆÖÀ‰À‰À‰{À‰À‰ÉÀŠÀŠ9ÀŠ=ÀŠ†ÀŠŠÀŠÀŠ¡ÀŠ³ÀŠ·À‹À‹dÀ‹hÀ‹²À‹ûÀŒ"ÀŒ&ÀŒ|ÀŒ€ÀŒ“ÀŒ—ÀŒ©ÀŒ­ÀÀUÀ–ÀšÀäÀ-ÀTÀXÀ®À²ÀÅÀÉÀ×ÀÛÀÀ3À~À£ÀïÀÀÀ0ÀxÀ¥À«ÀşÀ‘MÀ‘œÀ‘»À‘ÁÀ‘ÿÀ’À’NÀ’hÀ’wÀ’‹À’›À’¯À’ÄÀ’áÀ’şÀ“À“$À“:À“SÀ“fÀ“uÀ“‰À“¥À“¼À“×À“èÀ”À”LÀ”ˆÀ”À”²À”ÔÀ”øÀ•À•À•1À•IÀ•iÀ•ŠÀ• À•²À•ËÀ•àÀ– À–À–&À–<À–VÀ–kÀ–|À–‘À–§À–ÁÀ–áÀ–óÀ—	À— À—1À—EÀ—ZÀ—oÀ—…À—À—ºÀ—ÓÀ—ëÀ—üÀ˜À˜3À˜PÀ˜fÀ˜~À˜À˜­À˜İÀ™À™(À™7À™bÀ™¡À™«À™ºÀ™ìÀš/Àš9ÀšHÀšzÀš½ÀšÇÀšÖÀ›À›KÀ›UÀ›dÀ›”À›ÕÀ›ßÀ›àÀœ,Àœ2Àœ|Àœ‚ÀœĞÀœöÀœüÀ+ÀjÀÀªÀ»ÀÀ?ÀEÀwÀˆÀĞÀŸÀŸÀŸFÀŸZÀŸiÀŸ…ÀŸœÀŸ·ÀŸÈÀŸïÀ ,À hÀ nÀ ’À ´À ØÀ ñÀ¡À¡À¡/À¡SÀ¡lÀ¡‚À¡–À¡¯À¡ÄÀ¡İÀ¡÷À¢À¢;À¢QÀ¢kÀ¢†À¢¤À¢¹À¢ÒÀ¢ìÀ£	À£!À£JÀ£eÀ£À£•À£¯À£ÊÀ£éÀ¤À¤$À¤>À¤XÀ¤sÀ¤’À¤·À¤ÎÀ¤éÀ¥À¥ À¥=À¥_À¥}À¥šÀ¥½À¦)À¦_À¦ËÀ§À§&À§CÀ§hÀ§iÀ§¶À§ÇÀ§ÍÀ¨À¨cÀ¨vÀ¨|À¨´À¨ºÀ©À©JÀ©ˆÀ©®À©´À©ÓÀ©éÀ©êÀª	ÀªÀªPÀªÀª¼ÀªÖÀª×À«À«À«GÀ«”À«áÀ¬.À¬À¬ÑÀ¬èÀ¬ıÀ­À­\À­®À­´À­ÈÀ­ÎÀ®À®oÀ®uÀ®ÁÀ¯À¯5À¯;À¯ŒÀ¯’À¯§À¯­À¯éÀ° À°À°5À°;À°lÀ°rÀ°¿À°ûÀ±À±À±PÀ± À±ºÀ±ÀÀ²À²KÀ²wÀ²}À²ĞÀ³À³À³jÀ³•À³›À³ÚÀ´ À´aÀ´gÀ´{À´À´ÎÀ´õÀ´ûÀµLÀµ˜Àµ«Àµ±ÀµıÀ¶HÀ¶qÀ¶wÀ¶ÔÀ¶ÚÀ¶ïÀ·À·#À·$À·eÀ·®À·êÀ·ğÀ¸=À¸gÀ¸mÀ¸»À¹ À¹,À¹2À¹[À¹aÀ¹ À¹æÀº'Àº-Àº„ÀºÀº¤Àº¸Àº¾À»À»2À»8À»{À»ÊÀ»ğÀ»öÀ¼BÀ¼À¼¶À¼¼À½"À½(À½=À½RÀ½yÀ½zÀ½ªÀ½°À½ùÀ¾$À¾*À¾oÀ¾³À¾÷À¿0À¿[À¿\À¿¡À¿§À¿ùÀÀKÀÀ{ÀÀÀÀ•ÀÀ›ÀÀíÀÁ8ÀÁ>ÀÁŠÀÁÕÀÁşÀÂÀÂVÀÂ\ÀÂqÀÂwÀÂµÀÂÍÀÂÎÀÃÀÃCÀÃIÀÃ—ÀÃâÀÄÀÄÀÄoÀÄuÀÄ³ÀÄÏÀÄĞÀÄıÀÅÀÅJÀÅÀÅ»ÀÅÛÀÅÜÀÆÀÆ!ÀÆoÀÆµÀÇÀÇVÀÇŒÀÇ’ÀÇáÀÈ0ÀÈdÀÈjÀÈ¬ÀÈãÀÈéÀÈùÀÈÿÀÉAÀÉ^ÀÉ_ÀÉÀÉ¤ÀÉõÀÊCÀÊ’ÀÊ¸ÀÊÒÀÊÓÀËÀËÀËOÀËeÀËfÀË‘ÀË—ÀËÜÀÌ!ÀÌMÀÌSÀÌœÀÌéÀÍ#ÀÍ)ÀÍvÀÍ¡ÀÍ¿ÀÍÀÀÍïÀÍõÀÎ>ÀÎiÀÎoÀÎ²ÀÎõÀÏ9ÀÏrÀÏœÀÏÀÏÚÀÏàÀĞÀĞ%ÀĞgÀĞ¼ÀÑÀÑÀÑÀÑcÀÑiÀÑ±ÀÒ ÀÒ$ÀÒ%ÀÒvÀÒÁÀÒÇÀÓÀÓEÀÓKÀÓcÀÓrÀÓ—ÀÓÒÀÔÀÔÀÔ1ÀÔ2ÀÔÀÔßÀÔåÀÕ8ÀÕrÀÕxÀÕÀÕ¯ÀÕ°ÀÕÿÀÖaÀÖgÀÖ¼ÀÖİÀÖãÀ×À×5À×6À×ŠÀ×À×éÀ×ïÀØ+ÀØBÀØCÀØŒÀØ’ÀØàÀØñÀØ÷ÀÙAÀÙwÀÙ}ÀÙÊÀÙĞÀÚÀÚ'ÀÚ(ÀÚaÀÚÀÚ£ÀÚğÀÛÀÛ!ÀÛbÀÛªÀÛùÀÜBÀÜPÀÜeÀÜ„ÀÜ…ÀÜÃÀÜÉÀİÀİ\Àİ¬ÀİıÀŞ3ÀŞ9ÀŞ†ÀŞÔÀßÀßÀßPÀß†ÀßŒÀßœÀß¢ÀßæÀàÀàÀàGÀàÀà…Àà×Àá%ÀáQÀáWÀá¨ÀáÎÀáÔÀâ&ÀâKÀâ`ÀâfÀâ´ÀâºÀâÊÀâĞÀãÀã;ÀãqÀãrÀã·Àã÷ÀãıÀäLÀä–ÀääÀäõÀäûÀåLÀådÀåyÀåÀåÎÀåÔÀåäÀåêÀæ;ÀæLÀæ„Àæ…ÀæàÀæîÀæôÀçÀç$Àç%Àç]ÀçcÀç¤ÀçªÀç÷ÀèÀèÀèXÀè^Àè‹Àè‘ÀèáÀé.Àé}ÀéƒÀéÔÀê"ÀêlÀêrÀê½ÀêÿÀëHÀëNÀë{ÀëÀëÑÀìÀìoÀìuÀìÆÀíÀí`ÀífÀí±ÀíôÀî=ÀîiÀîjÀî¬Àî²Àï Àï&Àï,Àï{Àï–Àï—ÀïáÀğ/Àğ5Àğ†ÀğÒÀğåÀğëÀñ9ÀñƒÀñÒÀò"ÀòmÀò€Àò†Àò”Àò¯ÀòïÀó)Àó1Àó;ÀóAÀó‚ÀóˆÀóäÀóúÀô ÀôÀôÀôsÀô£Àô©ÀôõÀõ@ÀõiÀõoÀõÆÀõÌÀõáÀõçÀõ÷ÀõıÀöFÀöÀöÄÀ÷À÷TÀ÷…À÷¡À÷¢À÷ÍÀ÷ÓÀø#Àø)ÀøxÀøÃÀùÀùZÀù›Àù¡ÀùµÀù»Àú	ÀúXÀú^ÀúÀúÊÀúĞÀûÀû'Àû-ÀûyÀûÄÀûíÀûóÀüVÀü\ÀüqÀü Àü¡ÀüŞÀüäÀı0Àı~ÀıÉÀıÙÀıßÀşÀş#ÀşmÀşsÀşƒÀş‰ÀşÅÀşİÀşŞÀÿ Àÿ&ÀÿwÀÿºÀÿÀÀ À MÀ SÀ ¡À §À ·À ½À ıÀÀÀGÀMÀ”ÀÙÀÀÀ7À=ÀMÀSÀ”À´ÀµÀÜÀâÀ ÀÀMÀÀ¹ÀÙÀÚÀ#ÀpÀvÀÇÀÀ&À,ÀzÀÄÀÀ^À­ÀÄÀÊÀØÀóÀ1ÀjÀrÀ|À‚ÀÎÀÀPÀvÀ|ÀØÀîÀôÀ	À	À	gÀ	—À	À	éÀ
+4À
+]À
+cÀ
+ºÀ
+ÀÀ
+ÕÀ
+ÛÀ
+ëÀ
+ñÀ:ÀƒÀ¸ÀúÀGÀxÀ”À•ÀÑÀ×À'ÀxÀÄÀÊÀÀÀYÀ_ÀoÀuÀ°ÀÈÀÉÀ
+ÀÀaÀ¤ÀªÀùÀ7À=ÀŒÀ’À¢À¨ÀçÀÀÀ1À7ÀƒÀÊÀïÀõÀ!À'À7À=À}ÀÀÀÈÀÎÀìÀòÀ9ÀyÀ¥ÀÅÀÆÀñÀ÷ÀGÀMÀœÀçÀ2À~À¿ÀÅÀÀÀ$À8À>ÀŒÀÛÀáÀ ÀMÀSÀÀªÀ°ÀüÀGÀpÀvÀÙÀßÀôÀ#À$ÀfÀlÀ¹ÀÅÀËÀÀ ÀmÀšÀ·À¸ÀÀOÀ^ÀwÀxÀ¦À¬ÀôÀ9ÀeÀkÀ™ÀºÀ»À ÀÀWÀxÀ~ÀÏÀÕÀÀjÀºÀÀÀ"ÀKÀaÀbÀ¡À§ÀøÀ À À XÀ „À ŠÀ ËÀ åÀ æÀ!6À!<À!vÀ!£À!©À!÷À"?À"ƒÀ"½À"ÃÀ#À#À# À#kÀ#“À#™À#åÀ$À$À$bÀ$•À$›À$ŞÀ$äÀ%%À%@À%AÀ%“À%®À%´À%ÄÀ%ÊÀ&À&5À&‘À&äÀ'9À'yÀ'ÁÀ(À(>À(ŠÀ(¼À)À)CÀ)À)ÂÀ*À*?À*aÀ*bÀ*±À*ÉÀ*ÏÀ*ßÀ*åÀ+8À+PÀ+¬À+ÿÀ,TÀ,”À,ÜÀ-À-YÀ-¤À-ÚÀ.+À.aÀ.®À.àÀ/+À/]À/À/‚À/ÍÀ/åÀ/ëÀ/ûÀ0À0TÀ0lÀ0ÈÀ1À1pÀ1°À1øÀ2;À2uÀ2ÀÀ2öÀ3BÀ3tÀ3ÁÀ3óÀ4>À4pÀ4™À4šÀ4çÀ4ÿÀ5À5À5À5sÀ5ÏÀ6"À6wÀ6·À6ÿÀ7BÀ7|À7ÇÀ7ıÀ8IÀ8{À8ÌÀ9À9MÀ9À9¤À9¥À9ñÀ:	À:À:À:%À:}À:ÙÀ;,À;À;ÁÀ<	À<LÀ<†À<ÑÀ=À=SÀ=…À=ÖÀ>À>YÀ>‹À>¯À>°À>ùÀ>ÿÀ?UÀ?tÀ?•À?³À?ÓÀ?óÀ?ùÀ@MÀ@À@ğÀA>ÀAœÀA¢ÀAîÀB2ÀBrÀB·ÀBÜÀBâÀC/ÀCLÀCRÀCÀCğÀD;ÀD~ÀD¼ÀDöÀDüÀECÀEÀE”ÀE¤ÀEªÀEäÀF*ÀF^ÀF¦ÀFéÀGÀGÀG|ÀG‚ÀGªÀGÀÀGÁÀGïÀGõÀHÀHÀH]ÀH‚ÀHƒÀHÎÀIÀIgÀImÀI†ÀI¨ÀI©ÀIëÀIñÀJ?ÀJ‹ÀJÒÀKÀK*ÀK0ÀK…ÀKÑÀKüÀL!ÀL"ÀL]ÀLcÀL»ÀLéÀLïÀM@ÀMoÀMuÀMÊÀMùÀMÿÀNLÀNsÀNyÀNĞÀOÀOÀO)ÀO/ÀO‡ÀO¢ÀOûÀPÀP;ÀP<ÀP€ÀPÌÀPùÀPÿÀQJÀQ–ÀQâÀR"ÀR(ÀRTÀRZÀRÀR¹ÀRïÀSÀSÀSVÀS¢ÀSïÀT7ÀTsÀTyÀT‡ÀT¤ÀTÇÀUÀU$ÀU.ÀUCÀUIÀU•ÀUãÀUşÀV1ÀV2ÀVÀV˜ÀVµÀVÇÀVİÀVğÀWÀW"ÀWEÀWlÀW€ÀW˜ÀW´ÀWÍÀWãÀWõÀXÀX5ÀXUÀXlÀXŠÀX¦ÀXÃÀXÖÀXíÀYÀY ÀYRÀY†ÀYÀY°ÀYØÀYğÀZÀZÀZGÀZcÀZÀZ—ÀZ«ÀZÃÀZßÀZûÀ[&À[;À[TÀ[qÀ[ƒÀ[™À[°À[ÇÀ[åÀ\À\*À\KÀ\kÀ\„À\—À\¸À\ÖÀ\÷À]À]AÀ]pÀ]wÀ]“À]²À]àÀ^À^0À^aÀ^ªÀ^óÀ_À_IÀ_}À_ºÀ_åÀ`À`2À`xÀ`¯À`òÀa;Àa~ÀaÄÀaæÀbÀbEÀbÀbÑÀc&ÀcZÀc‚Àc¿ÀcğÀdÀdFÀdzÀdºÀeÀe=ÀebÀe“ÀeÇÀfÀfYÀfÀfµÀfìÀgÀg?ÀgpÀg¡ÀgÕÀhÀhXÀh•ÀhÏÀhôÀiÀihÀi±ÀiåÀjÀjqÀjxÀj|Àj}ÀjÉÀkÀk"ÀkmÀk¬ÀkëÀl`Àl™ÀlÖÀlñÀmUÀm^ÀmdÀm¾ÀmâÀnÀn3ÀneÀn¯ÀnäÀo"ÀoQÀo•ÀoÍÀoÿÀp:ÀpÀpãÀqÀqJÀqÀq®ÀqãÀr$ÀrwÀr¬ÀríÀs@ÀsxÀsÀsÍÀsÿÀt1ÀtfÀt¡ÀtëÀu)ÀudÀuŠÀuÔÀv	ÀvDÀv—ÀvÀv¢Àv£Àv¯ÀvÒÀvôÀwÀwÀw9ÀwMÀwSÀwzÀw˜ÀwÀÀwàÀxÀx2ÀxlÀx¦ÀxÈÀxòÀyÀyPÀyvÀy”Ày¼ÀyôÀz"ÀzXÀz’ÀzÈÀ{ À{ À{HÀ{rÀ{¢À{âÀ|$À|HÀ|zÀ|¦À|ĞÀ}À}&À}PÀ}|À}¼À}æÀ~À~<À~fÀ~’À~ÒÀ~öÀ"ÀPÀrÀšÀÄÀîÀ€À€JÀ€„À€¶À€æÀÀ,ÀhÀ¢ÀÎÀşÀ‚<À‚@À‚AÀ‚MÀ‚bÀ‚€À‚ŒÀ‚À‚ªÀ‚»À‚ÕÀ‚ïÀƒÀƒÀƒ!Àƒ4ÀƒJÀƒZÀƒfÀƒwÀƒÀƒ¤Àƒ¼ÀƒÖÀƒîÀ„À„À„%À„7À„LÀ„iÀ„‡À„–À„¬À„¿À„ÍÀ„ŞÀ„ğÀ…À…À…+À…9À…KÀ…^À…{À…À…¤À…²À…ÄÀ…×À…ôÀ†À†À†*À†=À†RÀ†lÀ†‚À†—À†¥À†´À†ÏÀ†éÀ†üÀ‡À‡.À‡5À‡XÀ‡\À‡]À‡iÀ‡À‡¡À‡ÈÀ‡şÀˆ(Àˆ`Àˆ³ÀˆâÀ‰À‰dÀ‰™À‰ÀÀŠÀŠNÀŠŠÀŠÂÀŠúÀ‹&À‹^À‹™À‹İÀŒ7ÀŒ”ÀŒÅÀ
+ÀGÀ€ÀÈÀõÀ.ÀjÀÄÀıÀEÀrÀ«ÀçÀAÀqÀ­ÀìÀ‘À‘MÀ‘†À‘¿À‘ûÀ’=À’À’ÓÀ“À“BÀ“hÀ“¼À”À”IÀ”‹À”åÀ”ìÀ•%À•)À•+À•,À•eÀ•iÀ•¼À–À–EÀ–IÀ–WÀ–[À–­À–ÌÀ—"À—MÀ—•À—àÀ˜À˜#À˜2À˜MÀ˜pÀ˜ŒÀ˜¥À˜¿À˜ßÀ˜öÀ™À™)À™[À™À™¢À™ÊÀ™áÀ™÷ÀšÀš/ÀšZÀšvÀš’Àš½ÀšÚÀšìÀ›À›)À›HÀ›_À›vÀ›”À›´À›ÙÀ›úÀœÀœ3ÀœQÀœrÀœ”Àœ¸ÀœËÀœÚÀœóÀÀ:À^À…À§ÀĞÀõÀÀ>ÀlÀ›À»ÀâÀŸÀŸ(ÀŸLÀŸtÀŸ¢ÀŸÆÀŸîÀ À AÀ `À ‚À °À ÖÀ ùÀ¡À¡@À¡fÀ¡‘À¡¸À¡ŞÀ¡ıÀ¢(À¢LÀ¢sÀ¢ŠÀ¢”À¢µÀ¢æÀ£	À£2À£QÀ£~À££À£ÄÀ£ëÀ¤@À¤™À¤½À¤æÀ¥À¥1À¥TÀ¥À¥¶À¥ÙÀ¦À¦;À¦`À¦‚À¦¡À¦ØÀ¦ÿÀ§ À§AÀ§dÀ§‹À§¼À§åÀ¨À¨%À¨_À¨‚À¨©À¨¾À¨õÀ¨öÀ©À©?À©gÀ©ˆÀ©¦À©ÅÀ©êÀªÀª&ÀªCÀªyÀª±ÀªÈÀªõÀ«À«+À«LÀ«mÀ«À«¾À«ßÀ¬À¬1À¬GÀ¬bÀ¬À¬²À¬ÎÀ¬êÀ­À­2À­\À­‚À­§À­ÅÀ­çÀ®À®4À®5À®yÀ®À®ËÀ¯"À¯qÀ¯rÀ¯¾À¯ÄÀ°À°oÀ°–À°ÜÀ°İÀ±)À±/À±{À±ÓÀ²%À²&À²nÀ²tÀ²ÀÀ³À³pÀ³qÀ³´À³ºÀ´À´\À´¨À´©À´óÀ´ùÀµEÀµ¢À¶À¶À¶IÀ¶OÀ¶›À¶ôÀ·CÀ·DÀ·ˆÀ·À·ÚÀ¸1À¸€À¸À¸ÈÀ¸ÎÀ¹À¹tÀ¹ÆÀ¹ÇÀºÀºÀºhÀºÊÀºÿÀ»KÀ»LÀ»œÀ»¢À»îÀ¼QÀ¼ˆÀ¼ÖÀ¼×À½À½À½jÀ½¾À½şÀ½ÿÀ¾GÀ¾MÀ¾™À¾ôÀ¿XÀ¿YÀ¿À¿¤À¿ğÀÀHÀÀ”ÀÀ•ÀÀØÀÀŞÀÁ*ÀÁ€ÀÁÈÀÁÉÀÂÀÂÀÂ`ÀÂ¸ÀÃ
+ÀÃÀÃTÀÃZÀÃ¦ÀÄÀÄ\ÀÄ]ÀÄ¬ÀÄ²ÀÄşÀÅ`ÀÅÀÅÛÀÅÜÀÆ!ÀÆ'ÀÆsÀÆËÀÇÀÇÀÇgÀÇmÀÇ¹ÀÈÀÈoÀÈpÀÈ¿ÀÈÅÀÉÀÉsÀÉ¢ÀÉîÀÉïÀÊ5ÀÊ;ÀÊ‡ÀÊàÀË5ÀË6ÀËvÀË|ÀËÈÀÌÀÌXÀÌYÀÌœÀÌ¢ÀÌîÀÍDÀÍŒÀÍÀÍÙÀÍßÀÎ+ÀÎÀÎ¸ÀÏÀÏÀÏOÀÏUÀÏ¡ÀÏûÀĞTÀĞUÀĞ™ÀĞŸÀĞëÀÑBÀÑÀÑÀÑÒÀÑØÀÒ$ÀÒ{ÀÒÆÀÒÇÀÓÀÓÀÓ^ÀÓ¶ÀÔ
+ÀÔÀÔRÀÔXÀÔ¤ÀÔşÀÕXÀÕYÀÕ¥ÀÕ«ÀÕ÷ÀÖVÀÖÀÖÅÀÖÆÀ×À×À×`À×»ÀØÀØÀØ`ÀØfÀØ²ÀÙÀÙfÀÙgÀÙ§ÀÙ­ÀÙùÀÚLÀÚ‘ÀÚ’ÀÚŞÀÚäÀÛ0ÀÛÀÛğÀÛñÀÜ6ÀÜ<ÀÜˆÀÜàÀİ7Àİ8ÀİÀİ…ÀİÑÀŞ+ÀŞ‡ÀŞˆÀŞÇÀŞîÀŞıÀßÀß>ÀßoÀß’Àß»ÀßÚÀàÀà,ÀàMÀàtÀà«ÀàäÀàÿÀá(ÀáKÀájÀáÀá¸ÀáïÀâÀâ=ÀâtÀâ™Àâ²ÀâÑÀãÀã/ÀãPÀãqÀã”Àã»ÀãìÀäÀä<ÀäUÀä†Àä©ÀäĞÀäÙÀäÚÀå1Àå7ÀåzÀåªÀå°ÀåÓÀåÙÀåçÀæ0Àæ:ÀæwÀæ¶ÀæûÀçLÀçPÀçQÀç¡Àç³Àç¹ÀèÀèEÀègÀè‚Àè¥ÀèÁÀèÚÀèôÀéÀé+ÀéFÀé^ÀéÀéÄÀé×ÀéÿÀêÀê,ÀêHÀêdÀêÀê«ÀêÇÀêòÀëÀë!Àë7Àë^Àë}Àë”Àë«ÀëÉÀëéÀìÀì/ÀìOÀìhÀì†Àì§ÀìÉÀìĞÀìñÀí"ÀíkÀíŸÀíÜÀî
+ÀîMÀî„ÀîµÀîïÀïAÀï–Àï¾ÀïûÀğ)Àğ]Àğ‘ÀğÑÀñ#ÀñWÀñ—ÀñéÀò ÀòEÀòsÀòÅÀòÿÀó0ÀóaÀó•ÀóÏÀôÀôUÀôÀô´ÀôıÀõ1ÀõkÀõrÀõvÀõwÀõÆÀöÀö:Àö@Àö˜ÀöñÀö÷À÷KÀ÷›À÷×À÷ğÀøÀø	ÀøÀøPÀøšÀøÏÀùÀù<Àù€Àù¸ÀùêÀú%ÀúcÀú’ÀúÇÀûÀû[ÀûÀûÑÀü$Àü\Àü‹ÀüŞÀıÀıKÀı}Àı²ÀıíÀş7ÀşuÀş°ÀşÖÀÿÀÿFÀÿMÀÿQÀÿRÀÿ^Àÿ³Àÿ´ÀÿÀÀÿôÀ /À 3À 5À 6À oÀ sÀ ÆÀÀOÀSÀÀÕÀÙÀçÀëÀAÀlÀwÀ¬ÀüÀ1ÀTÀiÀ†ÀœÀµÀÉÀäÀûÀÀ(ÀeÀ¥À¿ÀØÀöÀ
+À À:ÀZÀpÀŠÀªÀÁÀÚÀîÀÀ&À;ÀPÀfÀ~À›À´ÀÌÀİÀÀÀ0ÀPÀVÀWÀÀ¬À­ÀëÀÀÀLÀRÀ™ÀŞÀ	
+À	*À	+À	zÀ	€À	ÏÀ
+À
+À
+WÀ
+À
+”À
+¤À
+ªÀ
+üÀÀÀUÀ[À ÀåÀÀÀTÀ¤ÀôÀÀÀUÀ€ÀÀŸÀõÀÀÀgÀmÀºÀúÀ ÀBÀ|À—À˜ÀÎÀíÀîÀ<ÀBÀ“ÀĞÀÖÀÀNÀTÀdÀjÀ¾ÀÚÀÛÀÀ"ÀRÀ‡ÀˆÀÊÀĞÀÀ9À:ÀˆÀ¤ÀªÀÃÀÙÀÚÀÀÀXÀÀãÀ#ÀhÀÀ“ÀáÀ0ÀLÀxÀyÀ»ÀÁÀÀHÀbÀcÀšÀ ÀáÀ!ÀMÀSÀ‰À£À¤ÀáÀçÀ.ÀsÀŸÀ¥ÀÑÀñÀòÀ/À5À|À¼ÀèÀîÀ$ÀDÀEÀÀ•À×ÀûÀÀPÀ›ÀæÀ2ÀsÀyÀÄÀĞÀÿÀ À=ÀCÀŠÀÊÀöÀüÀ(ÀHÀIÀ†ÀŒÀÓÀ À ?À EÀ {À ›À œÀ æÀ ìÀ!.À!RÀ!XÀ!§À!òÀ"=À"‰À"ÊÀ"ĞÀ#À#'À#VÀ#WÀ#•À#›À#ãÀ$(À$TÀ$ZÀ$ˆÀ$©À$ªÀ$ïÀ$õÀ%.À%LÀ%RÀ%˜À%ÙÀ&À&	À&2À&GÀ&HÀ&–À&œÀ&ÜÀ&âÀ'(À'iÀ'“À'­À'®À'øÀ(À(À(hÀ(“À(”À(äÀ)À)À)_À)eÀ)«À)ìÀ*À*1À*2À*zÀ*µÀ*»À*şÀ+À+JÀ+‹À+µÀ+»À,À,&À,'À,yÀ,”À,šÀ,ªÀ,°À-À-À-wÀ-ÊÀ.À._À.§À.êÀ/$À/pÀ/¢À/óÀ0)À0vÀ0¨À0óÀ1%À1GÀ1HÀ1—À1¯À1µÀ1ÅÀ1ËÀ2À26À2’À2åÀ3:À3zÀ3ÂÀ4À4?À4ŠÀ4ÀÀ5À5GÀ5”À5ÆÀ6À6CÀ6gÀ6hÀ6³À6ËÀ6ÑÀ6áÀ6çÀ7:À7RÀ7®À8À8VÀ8–À8ŞÀ9!À9[À9¦À9ÜÀ:(À:ZÀ:§À:ÙÀ;$À;VÀ;À;€À;ÍÀ;åÀ;ëÀ;ûÀ<À<YÀ<µÀ=À=]À=À=åÀ>(À>bÀ>­À>ãÀ?/À?aÀ?²À?èÀ@3À@eÀ@ŠÀ@‹À@×À@ïÀ@õÀAÀAÀAcÀA¿ÀBÀBgÀB§ÀBïÀC2ÀClÀC·ÀCíÀD9ÀDkÀD¼ÀDòÀE?ÀEqÀE•ÀE–ÀEßÀEåÀF4ÀF€ÀF–ÀFœÀFèÀG,ÀGlÀG±ÀGÖÀGÜÀH)ÀHFÀHLÀH˜ÀHêÀI5ÀIxÀI¶ÀIğÀIöÀJ=ÀJˆÀJÀJÀJ¤ÀJŞÀK$ÀKXÀK ÀKãÀL ÀLÀLLÀLœÀLåÀMÀMÀMIÀMOÀMÀMéÀN0ÀN{ÀNˆÀNÀNÓÀNşÀOÀOÀOÀOhÀO‚ÀO§ÀO¨ÀOãÀOéÀPAÀPoÀPuÀPÆÀPõÀPûÀQPÀQÀQ…ÀQÒÀQùÀQÿÀR5ÀR;ÀRKÀRQÀR©ÀRÄÀSÀS.ÀSTÀSUÀS–ÀSÉÀSÊÀTÀT,ÀTRÀTmÀTÀT¬ÀTÅÀTßÀTÿÀUÀU1ÀUIÀU{ÀU¯ÀUÂÀUêÀVÀVÀV3ÀVOÀVzÀV–ÀV²ÀVİÀVúÀWÀW"ÀWIÀWhÀWÀW–ÀW´ÀWÔÀWùÀXÀX:ÀXSÀXqÀX’ÀX´ÀXãÀXêÀYÀY@ÀY‰ÀY½ÀYúÀZ(ÀZkÀZ¢ÀZÓÀ[À[_À[´À[ÜÀ\À\GÀ\{À\¯À\ïÀ]AÀ]uÀ]µÀ^À^>À^cÀ^‘À^ãÀ_À_NÀ_À_³À_íÀ`6À`sÀ`­À`ÒÀaÀaOÀa‰ÀaÛÀaâÀaæÀaçÀb:ÀbÀb¶Àb¼ÀbÿÀcFÀcwÀc}ÀcÉÀdÀd/ÀdsÀdŒÀdŸÀd¥ÀdºÀdìÀe6ÀekÀe©ÀeØÀfÀfTÀf†ÀfÁÀfÿÀg.ÀgcÀg¤Àg÷Àh,ÀhmÀhÀÀhøÀi'ÀizÀiµÀiçÀjÀjNÀj‰ÀjÓÀkÀkLÀkrÀk§ÀkâÀl5Àl<Àl@ÀlAÀlMÀlpÀl€Àl˜Àl©Àl½ÀlÌÀlŞÀlîÀmÀmÀm8ÀmEÀmYÀmjÀmyÀmŠÀmŸÀmºÀmËÀmàÀmñÀnÀn"Àn0ÀnAÀn^ÀnsÀn…Àn—ÀnªÀn¿ÀnÙÀnïÀoÀoÀo,Ào?ÀoWÀolÀo‰ÀoÀo•Ào–Ào¢ÀoÅÀoçÀoúÀp Àp,Àp@ÀpFÀpvÀp ÀpÚÀqÀq8Àq`Àq–ÀqÀÀqğÀrÀrFÀrrÀršÀrÆÀrúÀs:ÀsfÀsšÀsÚÀtÀtHÀtŠÀt¬ÀtÔÀuÀuDÀunÀu˜ÀuÄÀuôÀv.Àv`ÀvÀv²ÀvàÀwÀwFÀwvÀw´Àw¸Àw¹ÀwÅÀx
+Àx5ÀxjÀx~Àx¤ÀxºÀxÎÀxıÀyÀyÀy!ÀyGÀyeÀyÀy¸ÀyÁÀyÈÀyÜÀzÀzÀz.Àz^ÀzgÀznÀz‚ÀzâÀzéÀzıÀ{aÀ{hÀ{|À{¡À{½À{×À|À|À|À|0À|ŠÀ|‘À|¥À|ËÀ|áÀ|õÀ}$À}-À}4À}HÀ}¥À}¬À}ÀÀ}òÀ~À~2À~lÀ~uÀ~|À~À~ÃÀ~åÀÀ@ÀIÀPÀdÀ½ÀÄÀØÀ€À€!À€9À€lÀ€uÀ€|À€À€¿À€àÀ€ÿÀ9ÀBÀIÀ]ÀÂÀÉÀİÀ‚=À‚DÀ‚XÀ‚zÀ‚•À‚®À‚âÀ‚ëÀ‚òÀƒÀƒ1ÀƒRÀƒqÀƒ«Àƒ´Àƒ»ÀƒÏÀƒõÀ„À„!À„QÀ„ZÀ„aÀ„uÀ„—À„²À„ËÀ„ÿÀ…À…À…#À…NÀ…oÀ…À…ÈÀ…ÑÀ…ØÀ…ìÀ†À†)À†>À†nÀ†wÀ†~À†’À†¸À†ĞÀ†æÀ‡À‡ À‡'À‡‹À‡ìÀˆ Àˆ'ÀˆHÀˆgÀˆ¡ÀˆªÀˆ±ÀˆÅÀˆìÀ‰À‰À‰NÀ‰WÀ‰^À‰ÂÀŠ&ÀŠ:ÀŠbÀŠyÀŠÀŠ¾ÀŠÇÀŠÎÀŠâÀ‹
+À‹#À‹:À‹qÀ‹zÀ‹À‹•À‹½À‹ÛÀ‹÷ÀŒ.ÀŒ7ÀŒ>ÀŒRÀŒzÀŒ”ÀŒ¬ÀŒßÀŒèÀŒïÀÀ+ÀDÀ[ÀÀ–ÀÀ±ÀÀÀ)ÀJÀhÀ„À»ÀÄÀËÀßÀ
+À!À6ÀfÀoÀvÀŠÀ´ÀÍÀäÀÀÀ&À*À,À-ÀpÀ«À¬ÀÊÀËÀ×À‘2À‘cÀ‘£À‘©À‘ãÀ‘éÀ‘êÀ‘öÀ’RÀ’ƒÀ’ÃÀ’ÉÀ“À“	À“
+À“À“zÀ“«À“ëÀ“ñÀ”À”cÀ”iÀ”™À”ßÀ”åÀ•À•%À•&À•2À•À•ÂÀ•óÀ–DÀ–JÀ–KÀ–›À–¡À–¢À–®À—
+À—=À—nÀ—¿À—ÅÀ˜À˜#À˜$À˜0À˜ƒÀ˜ŞÀ™%À™mÀ™µÀ™şÀšÀšÀšÀšÀškÀšÅÀšóÀšùÀ›)À›]À›cÀ›•À›¾À›èÀ›ïÀ›õÀ›öÀœÀœ[ÀœµÀœãÀœéÀÀMÀSÀ…À®ÀØÀßÀåÀæÀòÀKÀ¥ÀÓÀÙÀŸÀŸ9ÀŸ?ÀŸoÀŸ£ÀŸ©ÀŸÛÀ À .À 5À ;À = ƒ|,generated/input_decorator_defaults_m3.g.dart  _kTransitionDuration_kTransitionCurve_kFinalLabelScale_kInputExtraPadding_kSupportingTextCounterPadding_kHintFadeTransitionDuration_InputBorderGap_InputBorderTween_InputBorderPainter_BorderContainer_BorderContainerState_HelperError_HelperErrorStateFloatingLabelBehaviorFloatingLabelAlignment_DecorationSlot_Decoration_RenderDecorationLayout_RenderDecoration
+_Decorator
+_AffixTextInputDecorator_InputDecoratorStateInputDecorationInputDecorationThemeInputDecorationThemeData_InputDecoratorDefaultsM2!material_ui.inputDecoration.label|When the input field is empty and unfocused, the label is displayed on
+top of the input field (i.e., at the same location on the screen where
+text may be entered in the input field). When the input field receives
+focus (or if the field is non-empty), depending on [floatingLabelAlignment],
+the label moves above, either vertically adjacent to, or to the center of
+the input field.&material_ui.inputDecoration.labelStyle„WThe style to use for [InputDecoration.labelText] when the label is on top
+of the input field.
+
+If [labelStyle] is a [WidgetStateTextStyle], then the effective
+text style can depend on the [WidgetState.focused] state, i.e.
+if the [TextField] is focused or not.
+
+When the [InputDecoration.labelText] is above (i.e., vertically adjacent to)
+the input field, the text uses the [floatingLabelStyle] instead.
+
+If null, defaults to a value derived from the base [TextStyle] for the
+input field and the current [Theme].
+
+Specifying this style will override the default behavior
+of [InputDecoration] that changes the color of the label to the
+[InputDecoration.errorStyle] color or [ColorScheme.error].
+
+<callout-box>
+
+It's possible to override the label style for just the error state, or
+just the default state, or both.
+
+In this example the [labelStyle] is specified with a [WidgetStateProperty]
+which resolves to a text style whose color depends on the decorator's
+error state.
+
+{@macro material_ui.dartpad_guide}
+
+{@example /example/lib/input_decorator/input_decoration.label_style_error.0.dart#body}
+
+</callout-box>.material_ui.inputDecoration.floatingLabelStyle„…The style to use for [InputDecoration.labelText] when the label is
+above (i.e., vertically adjacent to) the input field.
+
+When the [InputDecoration.labelText] is on top of the input field, the
+text uses the [labelStyle] instead.
+
+If [floatingLabelStyle] is a [WidgetStateTextStyle], then the effective
+text style can depend on the [WidgetState.focused] state, i.e.
+if the [TextField] is focused or not.
+
+If null, defaults to [labelStyle].
+
+Specifying this style will override the default behavior
+of [InputDecoration] that changes the color of the label to the
+[InputDecoration.errorStyle] color or [ColorScheme.error].
+
+When the input field receives focus, the font size of [InputDecoration.label] is
+scaled down by 75%.
+
+<callout-box>
+
+It's possible to override the label style for just the error state, or
+just the default state, or both.
+
+In this example the [floatingLabelStyle] is specified with a
+[WidgetStateProperty] which resolves to a text style whose color depends
+on the decorator's error state.
+
+{@macro material_ui.dartpad_guide}
+
+{@example /example/lib/input_decorator/input_decoration.floating_label_style_error.0.dart#body}
+
+</callout-box>&material_ui.inputDecoration.errorStyle´The style to use for the [InputDecoration.errorText].
+
+If null, defaults of a value derived from the base [TextStyle] for the
+input field and the current [Theme].
+
+By default the color of style will be used by the label of
+[InputDecoration] if [InputDecoration.errorText] is not null. See
+[InputDecoration.labelStyle] or [InputDecoration.floatingLabelStyle] for
+an example of how to replicate this behavior when specifying those
+styles.1material_ui.inputDecoration.floatingLabelBehaviorÄDefines **how** the floating label should behave.
+
+When [FloatingLabelBehavior.auto] the label will float to the top only when
+the field is focused or has some text content, otherwise it will appear
+in the field in place of the content.
+
+When [FloatingLabelBehavior.always] the label will always float at the top
+of the field above the content.
+
+When [FloatingLabelBehavior.never] the label will always appear in an empty
+field in place of the content.2material_ui.inputDecoration.floatingLabelAlignmentxDefines **where** the floating label should be displayed.
+
+[FloatingLabelAlignment.start] aligns the floating label to the leftmost
+(when [TextDirection.ltr]) or rightmost (when [TextDirection.rtl]),
+possible position, which is vertically adjacent to the label, on top of
+the field.
+
+[FloatingLabelAlignment.center] aligns the floating label to the center on
+top of the field.1material_ui.input_decorator.container_description€ÛThe decoration's container is the area which is filled if [filled] is true
+and bordered per the [border]. It's the area adjacent to [icon] and above
+the widgets that contain [helperText], [errorText], and [counterText].1material_ui.inputDecoration.supportingTextPadding„The padding around the supporting text row, which contains the helper
+text, the error text, and the counter.
+
+The start and end values set the horizontal position of the row, the
+same way [InputDecoration.contentPadding] does for the input. The top
+value is the gap between the bottom of the decoration's container and
+the row, and the bottom value is the space below the row.
+
+If null, the row uses these defaults:
+
+ * start and end: the start and end values of
+   [InputDecoration.contentPadding].
+ * top: 4.0 for Material 3, 8.0 for Material 2.
+ * bottom: 0.0.
+
+If non-null, every side of this value is used as is, including sides
+that are zero. For example, `EdgeInsetsDirectional.only(start: 24.0)`
+sets the top gap to zero, so the supporting text sits directly against
+the container. To change the horizontal padding while keeping the
+default Material 3 gap, set the top value explicitly:
+
+```dart
+const InputDecoration(
+  helperText: 'Helper text',
+  supportingTextPadding: EdgeInsetsDirectional.fromSTEB(24.0, 4.0, 24.0, 0.0),
+)
+``` 'ó

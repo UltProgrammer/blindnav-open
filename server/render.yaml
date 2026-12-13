@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: blindnav-open-server
+    runtime: node
+    rootDir: server
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 8080
